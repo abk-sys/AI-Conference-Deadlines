@@ -1,5 +1,90 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "todos": []
+  "updated_at": "2026-10-25T11:39:00+00:00",
+  "todos": [
+    {
+      "id": "aaai-2027",
+      "website": "https://aaai.org/conference/aaai/aaai-27/",
+      "description": "robots.txt requests a crawl delay longer than this collector supports",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "colt-2027",
+      "website": "https://learningtheory.org/colt2027/",
+      "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "facct-2027",
+      "website": "https://facctconference.org/",
+      "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "iccv-2027",
+      "website": "https://iccv.thecvf.com/",
+      "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "icml-2027",
+      "website": "https://icml.cc/",
+      "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "neurips-2027",
+      "website": "https://neurips.cc/",
+      "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "uai-2027",
+      "website": "https://www.auai.org/",
+      "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    }
+  ]
 }

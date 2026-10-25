@@ -1,6 +1,212 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "directory_sources": [],
-  "websites": []
+  "updated_at": "2026-10-25T11:39:00+00:00",
+  "directory_sources": [
+    {
+      "id": "opencurious",
+      "adapter": "opencurious_directory",
+      "url": "https://www.opencurious.com/ai-conference-deadlines",
+      "enabled": true
+    }
+  ],
+  "websites": [
+    {
+      "id": "aaai-2027",
+      "website": "https://aaai.org/conference/aaai/aaai-27/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "acl-2027",
+      "website": "https://2027.aclweb.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "aistats-2027",
+      "website": "https://aistats.org/aistats2027/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "colt-2027",
+      "website": "https://learningtheory.org/colt2027/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "cvpr-2027",
+      "website": "https://cvpr.thecvf.com/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "ecai-2027",
+      "website": "https://ecai2027.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "eccv-2026",
+      "website": "https://eccv.ecva.net/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "emnlp-2026",
+      "website": "https://2026.emnlp.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "facct-2027",
+      "website": "https://facctconference.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "icassp-2027",
+      "website": "https://2027.ieeeicassp.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "iccv-2027",
+      "website": "https://iccv.thecvf.com/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "iclr-2027",
+      "website": "https://iclr.cc/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "icml-2027",
+      "website": "https://icml.cc/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "ijcai-2027",
+      "website": "https://2027.ijcai.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "kdd-2027",
+      "website": "https://kdd2027.kdd.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "neurips-2027",
+      "website": "https://neurips.cc/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "uai-2027",
+      "website": "https://www.auai.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    },
+    {
+      "id": "wacv-2027",
+      "website": "https://wacv.thecvf.com/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+        }
+      ]
+    }
+  ]
 }
