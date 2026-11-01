@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-25T11:39:00+00:00",
+  "updated_at": "2026-11-01T13:32:00+00:00",
   "directory_sources": [
     {
       "id": "opencurious",
@@ -17,7 +17,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -28,7 +28,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -39,7 +39,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -50,7 +50,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -61,7 +61,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -72,7 +72,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -83,7 +83,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -94,7 +94,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -105,7 +105,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -116,7 +116,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -127,7 +127,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -138,7 +138,18 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "icme-2027",
+      "website": "https://2027.ieeeicme.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -149,7 +160,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -160,7 +171,29 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "ijcnn-2027",
+      "website": "https://ijcnn.org/2027",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "interspeech-2027",
+      "website": "https://interspeech2027.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -171,7 +204,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -182,7 +215,29 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "rss-2027",
+      "website": "https://roboticsconference.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "sigir-2027",
+      "website": "https://sigir2027.org/",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -193,7 +248,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -204,7 +259,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-25T11:39:00+00:00",
+  "updated_at": "2026-11-01T13:32:00+00:00",
   "todos": [
     {
       "id": "aaai-2027",
@@ -10,19 +10,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
-        }
-      ]
-    },
-    {
-      "id": "colt-2027",
-      "website": "https://learningtheory.org/colt2027/",
-      "description": "Official site did not provide a verified paper deadline",
-      "directory_sources": [
-        {
-          "id": "opencurious",
-          "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -34,7 +22,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -46,7 +34,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -58,7 +46,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -70,7 +58,7 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     },
@@ -82,7 +70,19 @@
         {
           "id": "opencurious",
           "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/2d6opb3h8e549.js"
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "wacv-2027",
+      "website": "https://wacv.thecvf.com/",
+      "description": "Deadline evidence is missing from the fetched official pages",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
         }
       ]
     }
