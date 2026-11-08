@@ -1,118 +1,16 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-01T13:32:00+00:00",
+  "updated_at": "2026-11-08T13:33:00+00:00",
   "collection_method": "official-site-copilot",
   "conferences": [
-    {
-      "id": "eccv-2026",
-      "name": "ECCV 2026",
-      "full_name": "The 19th European Conference on Computer Vision",
-      "fields": [
-        "3D from multi-view and sensors",
-        "3D from single images",
-        "Adversarial attack and defense",
-        "Autonomous driving",
-        "Biometrics",
-        "Camera pose estimation and calibration",
-        "Computational imaging",
-        "Computer vision for robotics",
-        "Computer vision for social good",
-        "Deep learning architectures and techniques",
-        "Document analysis and understanding",
-        "Efficient and scalable vision",
-        "Embodied vision: active agents, simulation",
-        "Event-based cameras",
-        "Explainable computer vision",
-        "First person (egocentric) vision",
-        "Geometric deep learning",
-        "Humans: face, body, pose, gesture, movement",
-        "Image and video synthesis and generation",
-        "Low-level vision",
-        "Machine learning (other than deep learning)",
-        "Medical and biological vision, cell microscopy",
-        "Multimodal learning (other than language)",
-        "(Neural) scene representations",
-        "Object pose estimation and tracking",
-        "Optimization methods (other than deep learning)",
-        "Photogrammetry and remote sensing",
-        "Physics-based vision and shape-from-X",
-        "Recognition: categorization, detection, retrieval",
-        "Representation learning",
-        "Scene analysis and understanding",
-        "Segmentation, grouping and shape analysis",
-        "Self-, semi-, meta- and unsupervised learning",
-        "Synthetic data and simulation",
-        "Transfer, low-shot, continual, long-tail learning",
-        "Transparency, fairness, accountability, and ethics in vision",
-        "Video: action and event understanding",
-        "Video: low-level analysis, motion, and tracking",
-        "Vision + graphics",
-        "Vision for edge devices",
-        "Vision, language, and reasoning",
-        "Vision for climate and sustainability",
-        "Visual localization, SLAM, Structure-from-Motion",
-        "Safety and privacy"
-      ],
-      "deadline": "2026-03-05",
-      "abstract_deadline": null,
-      "deadline_precision": "day",
-      "deadline_status": "confirmed",
-      "location": "Malmö, Sweden",
-      "website": "https://eccv.ecva.net/",
-      "dates_url": "https://eccv.ecva.net/Conferences/2026/Dates",
-      "conference_dates": "September 8–12, 2026",
-      "source_reviewed_on": null,
-      "evidence": {
-        "name": "The 19th European Conference on Computer Vision -- ECCV 2026",
-        "deadline": "Main Conference Submission Deadline Mar 05 '26 10:00 PM UTC",
-        "location": "September 8 – 12th, 2026 in Malmö, Sweden"
-      },
-      "sources": [
-        {
-          "id": "official-site-copilot",
-          "url": "https://eccv.ecva.net/",
-          "official_pages": [
-            "https://eccv.ecva.net/",
-            "https://eccv.ecva.net/Conferences/2026/CallForPapers",
-            "https://eccv.ecva.net/Conferences/2026/Dates"
-          ]
-        }
-      ]
-    },
     {
       "id": "emnlp-2026",
       "name": "EMNLP 2026",
       "full_name": "The 2026 Conference on Empirical Methods in Natural Language Processing",
       "fields": [
-        "Clinical and Biomedical Applications",
-        "NLP and Code Models",
-        "Computational Social Science and Cultural Analytics",
-        "Dialogue and Interactive Systems",
-        "Discourse and Pragmatics",
-        "Efficient Methods for NLP",
-        "Ethics, Bias, and Fairness",
-        "NLP and Symbolic Reasoning",
-        "Generation",
-        "Human-Centered NLP and Human-AI Interaction",
-        "Information Extraction",
-        "Information Retrieval and Text Mining",
-        "Interpretability and Analysis of Models for NLP",
-        "Language Modeling",
-        "LLM Agents",
-        "Linguistic Theories, Cognitive Modeling, and Psycholinguistics",
-        "Machine Learning for NLP",
-        "Machine Translation",
-        "Multilingualism and Cross-Lingual NLP",
-        "Multimodality and Language Grounding to Vision, Robotics and Beyond",
-        "NLP Applications",
-        "Phonology, Morphology, and Word Segmentation",
-        "Question Answering",
-        "Resources and Evaluation",
-        "Semantics: Lexical and Sentence-Level",
-        "Sentiment Analysis, Stylistic Analysis, and Argument Mining",
-        "Speech Recognition, Text-to-Speech and Spoken Language Understanding",
-        "Summarization",
-        "Syntax: Tagging, Chunking and Parsing"
+        "Natural Language Processing",
+        "Machine Learning",
+        "Computational Linguistics"
       ],
       "deadline": "2026-05-25",
       "abstract_deadline": null,
@@ -126,7 +24,7 @@
       "evidence": {
         "name": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)",
         "deadline": "ARR submission deadline (long & short papers) May 25, 2026",
-        "location": "Budapest, Hungary"
+        "location": "in Budapest, Hungary"
       },
       "sources": [
         {
@@ -143,25 +41,26 @@
     {
       "id": "kdd-2027",
       "name": "KDD 2027",
-      "full_name": "KDD 2027",
+      "full_name": "KDD 2027 | San Jose, United States",
       "fields": [
-        "Data Science",
-        "Artificial Intelligence",
-        "Data Mining"
+        "Research Track",
+        "Applied Data Science (ADS) Track",
+        "Datasets and Benchmarks Track",
+        "AI for Sciences Track"
       ],
       "deadline": "2026-07-26",
       "abstract_deadline": "2026-07-19",
       "deadline_precision": "day",
       "deadline_status": "confirmed",
-      "location": "San Jose, California, United States",
+      "location": "San Jose, United States",
       "website": "https://kdd2027.kdd.org/",
       "dates_url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
       "conference_dates": "August 1–5, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "KDD 2027 ACM KDD 2027 | San Jose, United States",
-        "deadline": "Abstract Deadline: July 19, 2026 Paper Deadline: July 26, 2026",
-        "location": "The conference will take place in August 2027 in San Jose, California."
+        "name": "KDD 2027",
+        "deadline": "Paper Deadline: July 26, 2026",
+        "location": "KDD 2027 | San Jose, United States"
       },
       "sources": [
         {
@@ -249,8 +148,7 @@
         "healthcare",
         "biology",
         "sustainability",
-        "economics",
-        "and other areas of machine learning"
+        "economics"
       ],
       "deadline": "2026-09-25",
       "abstract_deadline": "2026-09-18",
@@ -262,7 +160,7 @@
       "conference_dates": "April 26-30, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "ICLR 2027 The Fifteenth International Conference on Learning Representations",
+        "name": "ICLR 2027",
         "deadline": "Paper deadline Sep 25, 2026 AOE",
         "location": "California"
       },
@@ -327,30 +225,23 @@
         "Vision applications, systems and social impact",
         "Theory, optimization, and statistical learning for vision",
         "Low-level vision",
-        "Physics-based vision and shape-from-X",
         "Document analysis and understanding",
         "Human-centric vision and biometrics",
         "Data synthesis, datasets and benchmarks",
         "Efficient and scalable vision",
         "Multimodal learning",
-        "Image and video synthesis and generation",
-        "Multimodal Generative and Foundation Models",
-        "Reasoning & Reinforcement Learning",
-        "Recognition: Categorization, detection, retrieval",
+        "Reasoning and reinforcement learning",
+        "Recognition",
         "Segmentation, grouping and shape analysis",
         "Representation learning",
         "Embodied vision and robotics",
-        "Agentic AI",
-        "Physical AI: World Models, VLA, Planning, Simulation",
         "Autonomous driving",
         "Scene analysis and understanding",
         "Self-, semi-, meta- and unsupervised learning",
-        "Transfer / low-shot / continual / long-tail learning",
         "Photogrammetry, remote sensing and multi-sensors",
         "Video understanding, motion and tracking",
-        "Vision + graphics",
+        "Vision and graphics",
         "AI for Science and Scientific Discovery",
-        "AI for Education",
         "Medical and biological vision, cell microscopy"
       ],
       "deadline": "2026-11-16",
@@ -364,8 +255,8 @@
       "source_reviewed_on": null,
       "evidence": {
         "name": "CVPR 2027",
-        "deadline": "Paper Registration Deadline Nov 10 '26 (Anywhere on Earth) Submission Deadline Nov 16 '26 (Anywhere on Earth)",
-        "location": "CVPR 2027 Seattle WA"
+        "deadline": "Submission Deadline Nov 16 '26 (Anywhere on Earth)",
+        "location": "CVPR 2027 Seattle WA June 20–25, 2027"
       },
       "sources": [
         {
@@ -382,7 +273,7 @@
     {
       "id": "icme-2027",
       "name": "ICME 2027",
-      "full_name": "IEEE International Conference on Multimedia & Expo (ICME 2027)",
+      "full_name": "IEEE International Conference on Multimedia & Expo",
       "fields": [
         "3D multimedia",
         "AR/VR and immersive media",
@@ -406,7 +297,7 @@
       "location": "Xiamen, China",
       "website": "https://2027.ieeeicme.org/",
       "dates_url": "https://2027.ieeeicme.org/about/important-dates",
-      "conference_dates": "July 13–17, 2027",
+      "conference_dates": "July 13-17, 2027",
       "source_reviewed_on": null,
       "evidence": {
         "name": "IEEE International Conference on Multimedia & Expo",
@@ -428,8 +319,10 @@
     {
       "id": "acl-2027",
       "name": "ACL 2027",
-      "full_name": "The 65th Annual Meeting of the Association for Computational Linguistics",
-      "fields": [],
+      "full_name": "The 65th Annual Meeting of the Association for Computational Linguistics (ACL 2027)",
+      "fields": [
+        "ARR submission"
+      ],
       "deadline": "2027-01-04",
       "abstract_deadline": null,
       "deadline_precision": "day",
@@ -440,9 +333,9 @@
       "conference_dates": "August 17–22, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "The 65th Annual Meeting of the Association for Computational Linguistics (ACL 2027)",
+        "name": "The 65th Annual Meeting of the Association for Computational Linguistics - ACL 2027",
         "deadline": "ARR submission deadline January 4, 2027",
-        "location": "will take place in Kyoto, Japan"
+        "location": "Kyoto, Japan"
       },
       "sources": [
         {
@@ -468,12 +361,12 @@
       "location": "Kyoto, Japan; satellite event in Hengqin, China",
       "website": "https://2027.ijcai.org/",
       "dates_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
-      "conference_dates": "August 7–13, 2027; satellite event August 15–17, 2027",
+      "conference_dates": "August 7–13, 2027 (Kyoto, Japan); August 15–17, 2027 (Hengqin, China)",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "the 36th International Joint Conference on Artificial Intelligence",
+        "name": "Welcome to IJCAI 2027",
         "deadline": "Author information and Full paper submission deadline (including Appendix and resubmission information): January 11, 2027",
-        "location": "Kyoto, Japan: August 7–13, 2027 and Hengqin, China: August 15–17, 2027"
+        "location": "Conference : Kyoto, Japan: August 7–13, 2027 and Hengqin, China: August 15–17, 2027"
       },
       "sources": [
         {
@@ -491,7 +384,11 @@
       "name": "SIGIR 2027",
       "full_name": "50th International ACM SIGIR Conference on Research and Development in Information Retrieval",
       "fields": [
-        "Information Retrieval"
+        "Information retrieval",
+        "Search",
+        "Ranking",
+        "Recommendation",
+        "Retrieval-augmented AI"
       ],
       "deadline": "2027-01-21",
       "abstract_deadline": "2027-01-14",
@@ -519,59 +416,30 @@
       ]
     },
     {
-      "id": "colt-2027",
-      "name": "COLT 2027",
-      "full_name": "The 40th Annual Conference on Learning Theory (COLT 2027)",
-      "fields": [
-        "Design and analysis of learning algorithms",
-        "Statistical and computational complexity of learning",
-        "Optimization methods for learning",
-        "Theory of artificial neural networks",
-        "Supervised learning",
-        "Unsupervised and semi-supervised learning",
-        "Reinforcement learning",
-        "Online learning and decision-making",
-        "High-dimensional and non-parametric statistics",
-        "Kernel methods",
-        "Causality",
-        "Bayesian methods in learning",
-        "Game theory and learning",
-        "Quantum learning theory"
-      ],
-      "deadline": "2027-01-29",
-      "abstract_deadline": null,
-      "deadline_precision": "day",
-      "deadline_status": "confirmed",
-      "location": "Tokyo, Japan",
-      "website": "https://learningtheory.org/colt2027/",
-      "dates_url": "https://learningtheory.org/colt2027/cfp.html#cfp",
-      "conference_dates": "June 28–July 2, 2027",
-      "source_reviewed_on": null,
-      "evidence": {
-        "name": "The 40th Annual Conference on Learning Theory (COLT 2027)",
-        "deadline": "Submission deadline: January 29, Anywhere on Earth",
-        "location": "in Tokyo, Japan"
-      },
-      "sources": [
-        {
-          "id": "official-site-copilot",
-          "url": "https://learningtheory.org/colt2027/",
-          "official_pages": [
-            "https://learningtheory.org/colt2027/",
-            "https://learningtheory.org/colt2027/cfp.html#cfp",
-            "https://learningtheory.org/colt2027/cfp.html#submission"
-          ]
-        }
-      ]
-    },
-    {
       "id": "ijcnn-2027",
       "name": "IJCNN 2027",
       "full_name": "International Joint Conference on Neural Networks",
       "fields": [
-        "Neural networks",
-        "Artificial intelligence",
-        "Intelligent applications"
+        "Neural Network Fundamentals",
+        "Representation Learning and Generative AI",
+        "Foundation Models and LLMs",
+        "Graph and Relational Neural Networks",
+        "Reinforcement Learning and Decision Making",
+        "Continual and Adaptive Learning",
+        "Efficient and Resource-Constrained Neural Networks",
+        "Cellular, Distributed, Federated, and Scalable Learning",
+        "Trustworthy and Explainable AI",
+        "Multimodal Learning",
+        "Neuro-symbolic AI",
+        "Neuromorphic and Spiking Neural Systems",
+        "Computational Neuroscience, Neural Engineering, and Brain-Machine Interfaces",
+        "Probabilistic, Causal, and Uncertainty-Aware Learning",
+        "Collective and Ensemble Intelligence",
+        "Physics-Informed Neural Networks and Scientific ML",
+        "AI for X (Critical Infrastructure, Health, Education)",
+        "Neural Network Applications",
+        "Agentic AI and Embodied Intelligence",
+        "Quantum AI/ML"
       ],
       "deadline": "2027-01-31",
       "abstract_deadline": null,
@@ -604,10 +472,9 @@
       "name": "Interspeech 2027",
       "full_name": "Interspeech 2027",
       "fields": [
-        "Speech science",
-        "Speech technology",
-        "Speech and language processing",
-        "Spoken language"
+        "speech science",
+        "speech technology",
+        "spoken language processing"
       ],
       "deadline": "2027-02-09",
       "abstract_deadline": null,
@@ -616,7 +483,7 @@
       "location": "São Paulo, Brazil",
       "website": "https://interspeech2027.org/",
       "dates_url": "https://interspeech2027.org/calls/call_for_papers/",
-      "conference_dates": "29 August–2 September 2027",
+      "conference_dates": "29 Aug–2 Sep 2027",
       "source_reviewed_on": null,
       "evidence": {
         "name": "Interspeech 2027",
@@ -651,7 +518,7 @@
       "conference_dates": "2–7 October 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "The European Conference on Artificial Intelligence",
+        "name": "ECAI 2027 – European Conference on Artificial Intelligence",
         "deadline": "Wednesday, 14 April 2027",
         "location": "Athens, Greece"
       },
@@ -669,7 +536,7 @@
     {
       "id": "rss-2027",
       "name": "RSS 2027",
-      "full_name": "Robotics: Science and Systems",
+      "full_name": "Robotics: Science and Systems 2027",
       "fields": [
         "Robotics"
       ],
@@ -683,9 +550,9 @@
       "conference_dates": "July 6–11, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "Robotics: Science and Systems, 2027",
+        "name": "Robotics: Science and Systems July 6–11, 2027 Athens, Greece",
         "deadline": "April 16, 2027 11:59pm AoE Final paper submission deadline",
-        "location": "July 6–11, 2027 Athens, Greece"
+        "location": "Athens, Greece"
       },
       "sources": [
         {
