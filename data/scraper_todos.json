@@ -1,11 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-15T14:00:00+00:00",
+  "updated_at": "2026-11-22T14:40:00+00:00",
   "todos": [
     {
       "id": "aaai-2027",
       "website": "https://aaai.org/conference/aaai/aaai-27/",
       "description": "robots.txt requests a crawl delay longer than this collector supports",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "emnlp-2026",
+      "website": "https://2026.emnlp.org/",
+      "description": "Location evidence is missing from the fetched official pages",
       "directory_sources": [
         {
           "id": "opencurious",
@@ -54,18 +66,6 @@
       "id": "uai-2027",
       "website": "https://www.auai.org/",
       "description": "Official site did not provide a verified paper deadline",
-      "directory_sources": [
-        {
-          "id": "opencurious",
-          "url": "https://www.opencurious.com/ai-conference-deadlines",
-          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
-        }
-      ]
-    },
-    {
-      "id": "wacv-2027",
-      "website": "https://wacv.thecvf.com/",
-      "description": "Deadline evidence is missing from the fetched official pages",
       "directory_sources": [
         {
           "id": "opencurious",
