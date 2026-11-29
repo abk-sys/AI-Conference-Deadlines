@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-22T14:40:00+00:00",
+  "updated_at": "2026-11-29T15:39:00+00:00",
   "todos": [
     {
       "id": "aaai-2027",
@@ -42,6 +42,30 @@
       "id": "iccv-2027",
       "website": "https://iccv.thecvf.com/",
       "description": "Official site did not provide a verified paper deadline",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "icme-2027",
+      "website": "https://2027.ieeeicme.org/",
+      "description": "Location evidence is missing from the fetched official pages",
+      "directory_sources": [
+        {
+          "id": "opencurious",
+          "url": "https://www.opencurious.com/ai-conference-deadlines",
+          "asset_url": "https://www.opencurious.com/_next/static/immutable/chunks/28_zgyf3araok.js"
+        }
+      ]
+    },
+    {
+      "id": "icml-2027",
+      "website": "https://icml.cc/",
+      "description": "Location evidence is missing from the fetched official pages",
       "directory_sources": [
         {
           "id": "opencurious",
