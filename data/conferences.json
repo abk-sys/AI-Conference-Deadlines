@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T15:39:00+00:00",
+  "updated_at": "2026-12-06T15:44:00+00:00",
   "collection_method": "official-site-copilot",
   "conferences": [
     {
@@ -8,9 +8,9 @@
       "name": "ECCV 2026",
       "full_name": "The 19th European Conference on Computer Vision",
       "fields": [
-        "Computer vision",
-        "Pattern recognition",
-        "Machine learning"
+        "Computer Vision",
+        "Machine Learning",
+        "Pattern Recognition"
       ],
       "deadline": "2026-03-05",
       "abstract_deadline": "2026-02-26",
@@ -23,7 +23,7 @@
       "source_reviewed_on": null,
       "evidence": {
         "name": "The 19th European Conference on Computer Vision -- ECCV 2026",
-        "deadline": "Main Conference Submission Deadline Mar 05 '26 10:00 PM UTC",
+        "deadline": "Main Conference Submission Deadline Mar 05 '26",
         "location": "in Malmö, Sweden"
       },
       "sources": [
@@ -41,11 +41,11 @@
     {
       "id": "wacv-2027",
       "name": "WACV 2027",
-      "full_name": "The IEEE/CVF Winter Conference on Applications of Computer Vision",
+      "full_name": "The IEEE/CVF Winter Conference on Applications of Computer Vision 2027",
       "fields": [
-        "Applications",
-        "Algorithms",
-        "Evaluations & Datasets"
+        "Applications Track",
+        "Algorithms Track",
+        "Evaluations & Datasets Track"
       ],
       "deadline": "2026-06-26",
       "abstract_deadline": "2026-06-19",
@@ -57,8 +57,8 @@
       "conference_dates": "Monday, Jan 4 through Friday, Jan 8, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "WACV 2027 Call for Papers",
-        "deadline": "Round 1 Paper Submission Deadline Jun 26 '26 (Anywhere on Earth)",
+        "name": "The IEEE/CVF Winter Conference on Applications of Computer Vision 2027",
+        "deadline": "Paper submission: June 26th, 2026",
         "location": "Disney Springs, Buena Vista, FL"
       },
       "sources": [
@@ -75,11 +75,13 @@
     },
     {
       "id": "kdd-2027",
-      "name": "KDD",
-      "full_name": "ACM KDD 2027",
+      "name": "KDD 2027",
+      "full_name": "KDD 2027",
       "fields": [
-        "Data Science",
-        "AI"
+        "Research Track",
+        "Applied Data Science Track",
+        "Datasets and Benchmarks Track",
+        "AI for Sciences Track"
       ],
       "deadline": "2026-07-26",
       "abstract_deadline": "2026-07-19",
@@ -93,7 +95,7 @@
       "evidence": {
         "name": "KDD 2027",
         "deadline": "Paper Deadline: July 26, 2026",
-        "location": "San Jose, California"
+        "location": "in San Jose, California"
       },
       "sources": [
         {
@@ -108,29 +110,61 @@
       ]
     },
     {
+      "id": "emnlp-2026",
+      "name": "EMNLP 2026",
+      "full_name": "The 2026 Conference on Empirical Methods in Natural Language Processing",
+      "fields": [
+        "Natural Language Processing"
+      ],
+      "deadline": "2026-08-02",
+      "abstract_deadline": null,
+      "deadline_precision": "day",
+      "deadline_status": "confirmed",
+      "location": "Budapest, Hungary",
+      "website": "https://2026.emnlp.org/",
+      "dates_url": "https://2026.emnlp.org/",
+      "conference_dates": "October 24 - 29, 2026",
+      "source_reviewed_on": null,
+      "evidence": {
+        "name": "The 2026 Conference on Empirical Methods in Natural Language Processing",
+        "deadline": "EMNLP commitment deadline August 2, 2026",
+        "location": "Budapest, Hungary"
+      },
+      "sources": [
+        {
+          "id": "official-site-copilot",
+          "url": "https://2026.emnlp.org/",
+          "official_pages": [
+            "https://2026.emnlp.org/",
+            "https://2026.emnlp.org/ai-reviewing-experiment-update/",
+            "https://2026.emnlp.org/calls/main_conference_papers/"
+          ]
+        }
+      ]
+    },
+    {
       "id": "icassp-2027",
       "name": "ICASSP 2027",
       "full_name": "2027 IEEE International Conference on Acoustics, Speech, and Signal Processing",
       "fields": [
         "Applied Signal Processing Systems",
-        "Audio and Acoustic Signal Processing",
-        "Biomedical Imaging and Signal Processing",
-        "Compressive Sensing",
-        "Sparse Modeling",
+        "Audio & Acoustic Signal Processing",
+        "Biomedical Imaging & Signal Processing",
+        "Compressive Sensing, Sparse Modeling",
         "Computational Imaging",
         "Computer Vision",
         "Green Signal Processing",
-        "Image, Video and Multidimensional Signal Processing",
-        "Information Forensics, Security and Privacy",
+        "Image, Video & Multidimensional Signal Processing",
+        "Information Forensics, Security & Privacy",
         "Internet of Things",
         "Machine Learning and Generative AI",
         "Multimedia Signal Processing",
         "Neuromorphic Computing",
         "Quantum Signal Processing",
-        "Remote Sensing and Signal Processing",
-        "Sensor Array and Multichannel",
-        "Signal Processing Theory and Methods",
-        "Speech and Language Processing",
+        "Remote Sensing & Signal Processing",
+        "Sensor Array & Multichannel SP",
+        "Signal Processing Theory & Methods",
+        "Speech & Language Processing",
         "Signal Processing for Big Data",
         "Signal Processing for Communications",
         "Signal Processing Education",
@@ -150,7 +184,7 @@
       "conference_dates": "16-21 May 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "ICASSP 2027",
+        "name": "2027 IEEE International Conference on Acoustics, Speech, and Signal Processing",
         "deadline": "Full Paper Submission Deadline September 23, 2026",
         "location": "Toronto, Canada"
       },
@@ -173,7 +207,17 @@
       "fields": [
         "machine learning",
         "representation learning",
-        "deep learning"
+        "deep learning",
+        "reinforcement learning",
+        "computer vision",
+        "audio and speech",
+        "language",
+        "robotics",
+        "generative models",
+        "causal reasoning",
+        "learning theory",
+        "neuroscience",
+        "physical sciences"
       ],
       "deadline": "2026-09-25",
       "abstract_deadline": "2026-09-18",
@@ -203,13 +247,12 @@
     },
     {
       "id": "aistats-2027",
-      "name": "AISTATS 2027",
-      "full_name": "30th International Conference on Artificial Intelligence and Statistics (AISTATS)",
+      "name": "AISTATS",
+      "full_name": "The 30th International Conference on Artificial Intelligence and Statistics",
       "fields": [
-        "artificial intelligence",
-        "machine learning",
-        "statistics",
-        "related areas"
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Statistics"
       ],
       "deadline": "2026-10-06",
       "abstract_deadline": "2026-09-29",
@@ -223,7 +266,7 @@
       "evidence": {
         "name": "The 30th International Conference on Artificial Intelligence and Statistics (AISTATS)",
         "deadline": "Paper submission deadline: October 6, 2026",
-        "location": "held in 2027 in Montréal, Canada"
+        "location": "will be held in 2027 in Montréal, Canada"
       },
       "sources": [
         {
@@ -240,22 +283,22 @@
     {
       "id": "cvpr-2027",
       "name": "CVPR 2027",
-      "full_name": "IEEE / CVF Computer Vision and Pattern Recognition Conference 2027",
+      "full_name": "IEEE / CVF Computer Vision and Pattern Recognition Conference",
       "fields": [
-        "Computer vision",
-        "Pattern recognition"
+        "Computer Vision",
+        "Pattern Recognition"
       ],
       "deadline": "2026-11-16",
-      "abstract_deadline": "2026-11-10",
+      "abstract_deadline": null,
       "deadline_precision": "day",
       "deadline_status": "confirmed",
       "location": "Seattle, WA",
       "website": "https://cvpr.thecvf.com/",
       "dates_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-      "conference_dates": "2027-06-20 to 2027-06-24",
+      "conference_dates": "June 20–24, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "CVPR 2027 Seattle WA June 20–24, 2027",
+        "name": "CVPR 2027",
         "deadline": "Submission Deadline* Nov 16, 2026 AOE",
         "location": "CVPR 2027 Seattle WA June 20–24, 2027"
       },
@@ -272,10 +315,58 @@
       ]
     },
     {
+      "id": "icme-2027",
+      "name": "ICME 2027",
+      "full_name": "IEEE International Conference on Multimedia & Expo",
+      "fields": [
+        "3D multimedia",
+        "AR/VR and immersive media",
+        "Emerging multimedia applications and technologies",
+        "Artificial intelligence and machine learning-based multimedia",
+        "Image and video processing",
+        "Multimedia analysis and generation",
+        "Multimedia communications, networking and mobility",
+        "Multimedia databases and data mining",
+        "Multimedia quality assessment and metrics",
+        "Multimedia security, privacy and forensics",
+        "Multimedia standards, trends and related research",
+        "Multi-modal media computing, interaction and human-machine interaction",
+        "Social media analysis and applications",
+        "Speech and audio processing"
+      ],
+      "deadline": "2026-12-30",
+      "abstract_deadline": null,
+      "deadline_precision": "day",
+      "deadline_status": "confirmed",
+      "location": "Xiamen, China",
+      "website": "https://2027.ieeeicme.org/",
+      "dates_url": "https://2027.ieeeicme.org/about/important-dates",
+      "conference_dates": "July 13-17, 2027",
+      "source_reviewed_on": null,
+      "evidence": {
+        "name": "IEEE International Conference on Multimedia & Expo (ICME 2027)",
+        "deadline": "Dec 30, 2026 Regular Paper Submission Deadline (Including Special Sessions)",
+        "location": "Xiamen, China"
+      },
+      "sources": [
+        {
+          "id": "official-site-copilot",
+          "url": "https://2027.ieeeicme.org/",
+          "official_pages": [
+            "https://2027.ieeeicme.org/",
+            "https://2027.ieeeicme.org/about/important-dates",
+            "https://2027.ieeeicme.org/authors/call-for-papers"
+          ]
+        }
+      ]
+    },
+    {
       "id": "acl-2027",
       "name": "ACL 2027",
       "full_name": "The 65th Annual Meeting of the Association for Computational Linguistics",
-      "fields": [],
+      "fields": [
+        "Computational Linguistics"
+      ],
       "deadline": "2027-01-04",
       "abstract_deadline": null,
       "deadline_precision": "day",
@@ -283,10 +374,10 @@
       "location": "Kyoto, Japan",
       "website": "https://2027.aclweb.org/",
       "dates_url": "https://2027.aclweb.org/",
-      "conference_dates": "August 17–22, 2027",
+      "conference_dates": "2027-08-17 - 2027-08-22",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "The 65th Annual Meeting of the Association for Computational Linguistics - ACL 2027",
+        "name": "The 65th Annual Meeting of the Association for Computational Linguistics (ACL 2027)",
         "deadline": "ARR submission deadline January 4, 2027",
         "location": "Kyoto, Japan"
       },
@@ -302,7 +393,7 @@
     },
     {
       "id": "ijcai-2027",
-      "name": "IJCAI 2027",
+      "name": "IJCAI",
       "full_name": "International Joint Conference on Artificial Intelligence",
       "fields": [
         "Artificial Intelligence"
@@ -317,9 +408,9 @@
       "conference_dates": "August 7–13, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "the 36th International Joint Conference on Artificial Intelligence",
+        "name": "Welcome to IJCAI 2027",
         "deadline": "Full Paper Submission Deadline: January 11, 2027",
-        "location": "in Kyoto, Japan"
+        "location": "IJCAI 2027 will take place in Kyoto, Japan"
       },
       "sources": [
         {
@@ -334,33 +425,43 @@
       ]
     },
     {
-      "id": "sigir-2027",
-      "name": "SIGIR 2027",
-      "full_name": "50th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "id": "icml-2027",
+      "name": "ICML",
+      "full_name": "International Conference on Machine Learning",
       "fields": [
-        "Information Retrieval"
+        "General machine learning",
+        "Deep learning",
+        "Evaluation",
+        "Theory of machine learning",
+        "Machine learning systems",
+        "Optimization",
+        "Probabilistic methods",
+        "Reinforcement learning",
+        "Trustworthy machine learning",
+        "Application-driven machine learning"
       ],
-      "deadline": "2027-01-21",
+      "deadline": "2027-01-22",
       "abstract_deadline": "2027-01-14",
       "deadline_precision": "day",
       "deadline_status": "confirmed",
-      "location": "San Jose, California, USA",
-      "website": "https://sigir2027.org/",
-      "dates_url": "https://sigir2027.org/#dates",
-      "conference_dates": "July 19-24, 2027",
+      "location": "Rio de Janeiro, Brazil",
+      "website": "https://icml.cc/",
+      "dates_url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "conference_dates": "July 31-August 6, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "SIGIR 2027 50th International ACM SIGIR Conference on Research and Development in Information Retrieval",
-        "deadline": "Full paper submission: January 21, 2027",
-        "location": "SIGIR 2027 at Signia by Hilton San Jose, California, USA."
+        "name": "The 44th International Conference on Machine Learning (ICML 2027)",
+        "deadline": "Full paper submission deadline: January 22, 2027 11:59 PM AOE",
+        "location": "Rio de Janeiro, Brazil, July 31-August 6"
       },
       "sources": [
         {
           "id": "official-site-copilot",
-          "url": "https://sigir2027.org/",
+          "url": "https://icml.cc/",
           "official_pages": [
-            "https://sigir2027.org/",
-            "https://sigir2027.org/#dates"
+            "https://icml.cc/",
+            "https://icml.cc/Conferences/2027/CallForPapers",
+            "https://icml.cc/Conferences/2027/CallForPositionPapers"
           ]
         }
       ]
@@ -368,9 +469,10 @@
     {
       "id": "colt-2027",
       "name": "COLT 2027",
-      "full_name": "The 40th Annual Conference on Learning Theory",
+      "full_name": "Conference on Learning Theory",
       "fields": [
-        "Machine Learning"
+        "Machine learning",
+        "Learning theory"
       ],
       "deadline": "2027-01-29",
       "abstract_deadline": null,
@@ -379,12 +481,12 @@
       "location": "Tokyo, Japan",
       "website": "https://learningtheory.org/colt2027/",
       "dates_url": "https://learningtheory.org/colt2027/cfp.html#cfp",
-      "conference_dates": "June 28–July 2, 2027",
+      "conference_dates": "June 28-July 2, 2027",
       "source_reviewed_on": null,
       "evidence": {
         "name": "The 40th Annual Conference on Learning Theory (COLT 2027)",
         "deadline": "Submission deadline: January 29, Anywhere on Earth",
-        "location": "will take place June 28-July 2, 2027 in Tokyo, Japan"
+        "location": "in Tokyo, Japan"
       },
       "sources": [
         {
@@ -403,9 +505,9 @@
       "name": "IJCNN 2027",
       "full_name": "International Joint Conference on Neural Networks",
       "fields": [
-        "Neural Networks",
-        "Artificial Intelligence",
-        "Intelligent Applications"
+        "Neural networks",
+        "Artificial intelligence",
+        "Intelligent applications"
       ],
       "deadline": "2027-01-31",
       "abstract_deadline": null,
@@ -417,7 +519,7 @@
       "conference_dates": "June 14 - 18, 2027",
       "source_reviewed_on": null,
       "evidence": {
-        "name": "IJCNN 2027 International Joint Conference on Neural Networks",
+        "name": "IJCNN 2027",
         "deadline": "Jan 31, 2027 Regular Papers Deadline",
         "location": "Cape Town, South Africa"
       },
@@ -427,75 +529,8 @@
           "url": "https://ijcnn.org/2027",
           "official_pages": [
             "https://ijcnn.org/2027",
-            "https://ijcnn.org/2027/authors/call-for-papers",
-            "https://ijcnn.org/2027/authors/call-for-position-papers"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "interspeech-2027",
-      "name": "Interspeech 2027",
-      "full_name": "Interspeech 2027",
-      "fields": [
-        "Speech science",
-        "Speech technology",
-        "Spoken language processing"
-      ],
-      "deadline": "2027-02-09",
-      "abstract_deadline": null,
-      "deadline_precision": "day",
-      "deadline_status": "confirmed",
-      "location": "São Paulo, Brazil",
-      "website": "https://interspeech2027.org/",
-      "dates_url": "https://interspeech2027.org/calls/call_for_papers/",
-      "conference_dates": "2027-08-29 to 2027-09-02",
-      "source_reviewed_on": null,
-      "evidence": {
-        "name": "Interspeech 2027",
-        "deadline": "09 Feb 2027 Paper submission deadline",
-        "location": "São Paulo, Brazil"
-      },
-      "sources": [
-        {
-          "id": "official-site-copilot",
-          "url": "https://interspeech2027.org/",
-          "official_pages": [
-            "https://interspeech2027.org/",
-            "https://interspeech2027.org/calls/call_for_papers/",
-            "https://interspeech2027.org/for_authors/prepare-a-submission/"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ecai-2027",
-      "name": "ECAI 2027",
-      "full_name": "European Conference on Artificial Intelligence",
-      "fields": [
-        "Artificial Intelligence"
-      ],
-      "deadline": "2027-04-14",
-      "abstract_deadline": null,
-      "deadline_precision": "day",
-      "deadline_status": "confirmed",
-      "location": "Athens, Greece",
-      "website": "https://ecai2027.org/",
-      "dates_url": "https://ecai2027.org/#dates-section",
-      "conference_dates": "2–7 October 2027",
-      "source_reviewed_on": null,
-      "evidence": {
-        "name": "ECAI 2027 – European Conference on Artificial Intelligence",
-        "deadline": "14 Apr Full Paper Submission Wednesday, 14 April 2027",
-        "location": "Athens, Greece"
-      },
-      "sources": [
-        {
-          "id": "official-site-copilot",
-          "url": "https://ecai2027.org/",
-          "official_pages": [
-            "https://ecai2027.org/",
-            "https://ecai2027.org/#dates-section"
+            "https://ijcnn.org/2027/authors/call-for-journal-to-conference-j2c-papers",
+            "https://ijcnn.org/2027/authors/call-for-papers"
           ]
         }
       ]
@@ -504,7 +539,9 @@
       "id": "rss-2027",
       "name": "RSS",
       "full_name": "Robotics: Science and Systems",
-      "fields": [],
+      "fields": [
+        "Robotics"
+      ],
       "deadline": "2027-04-16",
       "abstract_deadline": "2026-12-04",
       "deadline_precision": "day",
@@ -516,8 +553,8 @@
       "source_reviewed_on": null,
       "evidence": {
         "name": "Robotics: Science and Systems",
-        "deadline": "Final submissions must be submitted by April 16th, 2027.",
-        "location": "the 23rd edition of the “Robotics: Science and Systems” (RSS) conference, to be held in Athens, Greece"
+        "deadline": "April 16, 2027 11:59pm AoE Final paper submission deadline",
+        "location": "Athens, Greece"
       },
       "sources": [
         {

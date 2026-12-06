@@ -6,7 +6,7 @@ OpenCurious is used only for official URL discovery. Its deadlines, locations, a
 
 <!-- CONFERENCES:START -->
 
-Last successful refresh: **2026-11-29 15:39 UTC** · **8 upcoming** · **7 passed**
+Last successful refresh: **2026-12-06 15:44 UTC** · **7 upcoming** · **8 passed**
 
 Official sources: [official-site-copilot](<https://roboticsconference.org/>). Each published deadline/location has AI-returned evidence checked against fetched official-page text.
 
@@ -14,27 +14,27 @@ Countdowns are snapshots at refresh time, using end-of-day Anywhere-on-Earth (UT
 
 | Conference | Deadline | Location | Time left |
 | --- | --- | --- | --- |
-| [ACL 2027](<https://2027.aclweb.org/>)<br>The 65th Annual Meeting of the Association for Computational Linguistics<br> | 2027-01-04<br>Confirmed · [Dates / CFP](<https://2027.aclweb.org/>) | Kyoto, Japan | 🟡 36d 20h |
-| [IJCAI 2027](<https://2027.ijcai.org/>)<br>International Joint Conference on Artificial Intelligence<br>Artificial Intelligence | Abstract: 2027-01-04<br>Paper: 2027-01-11<br>Confirmed · [Dates / CFP](<https://2027.ijcai.org/>) | Kyoto, Japan | 🟡 43d 20h |
-| [SIGIR 2027](<https://sigir2027.org/>)<br>50th International ACM SIGIR Conference on Research and Development in Information Retrieval<br>Information Retrieval | Abstract: 2027-01-14<br>Paper: 2027-01-21<br>Confirmed · [Dates / CFP](<https://sigir2027.org/#dates>) | San Jose, California, USA | 🟢 53d 20h |
-| [COLT 2027](<https://learningtheory.org/colt2027/>)<br>The 40th Annual Conference on Learning Theory<br>Machine Learning | 2027-01-29<br>Confirmed · [Dates / CFP](<https://learningtheory.org/colt2027/cfp.html#cfp>) | Tokyo, Japan | 🟢 61d |
-| [IJCNN 2027](<https://ijcnn.org/2027>)<br>International Joint Conference on Neural Networks<br>Neural Networks · Artificial Intelligence · Intelligent Applications | 2027-01-31<br>Confirmed · [Dates / CFP](<https://ijcnn.org/2027>) | Cape Town, South Africa | 🟢 63d |
-| [Interspeech 2027](<https://interspeech2027.org/>)<br>Interspeech 2027<br>Speech science · Speech technology · Spoken language processing | 2027-02-09<br>Confirmed · [Dates / CFP](<https://interspeech2027.org/calls/call_for_papers/>) | São Paulo, Brazil | 🟢 72d |
-| [ECAI 2027](<https://ecai2027.org/>)<br>European Conference on Artificial Intelligence<br>Artificial Intelligence | 2027-04-14<br>Confirmed · [Dates / CFP](<https://ecai2027.org/#dates-section>) | Athens, Greece | 🟢 136d |
-| [RSS](<https://roboticsconference.org/>)<br>Robotics: Science and Systems<br> | Abstract: 2026-12-04<br>Paper: 2027-04-16<br>Confirmed · [Dates / CFP](<https://roboticsconference.org/information/cfp/>) | Athens, Greece | 🟢 138d |
+| [ICME 2027](<https://2027.ieeeicme.org/>)<br>IEEE International Conference on Multimedia &amp; Expo<br>3D multimedia · AR/VR and immersive media · Emerging multimedia applications and technologies · Artificial intelligence and machine learning-based multimedia · Image and video processing · Multimedia analysis and generation · Multimedia communications, networking and mobility · Multimedia databases and data mining · Multimedia quality assessment and metrics · Multimedia security, privacy and forensics · Multimedia standards, trends and related research · Multi-modal media computing, interaction and human-machine interaction · Social media analysis and applications · Speech and audio processing | 2026-12-30<br>Confirmed · [Dates / CFP](<https://2027.ieeeicme.org/about/important-dates>) | Xiamen, China | 🟡 24d 20h |
+| [ACL 2027](<https://2027.aclweb.org/>)<br>The 65th Annual Meeting of the Association for Computational Linguistics<br>Computational Linguistics | 2027-01-04<br>Confirmed · [Dates / CFP](<https://2027.aclweb.org/>) | Kyoto, Japan | 🟡 29d 20h |
+| [IJCAI](<https://2027.ijcai.org/>)<br>International Joint Conference on Artificial Intelligence<br>Artificial Intelligence | Abstract: 2027-01-04<br>Paper: 2027-01-11<br>Confirmed · [Dates / CFP](<https://2027.ijcai.org/>) | Kyoto, Japan | 🟡 36d 20h |
+| [ICML](<https://icml.cc/>)<br>International Conference on Machine Learning<br>General machine learning · Deep learning · Evaluation · Theory of machine learning · Machine learning systems · Optimization · Probabilistic methods · Reinforcement learning · Trustworthy machine learning · Application-driven machine learning | Abstract: 2027-01-14<br>Paper: 2027-01-22<br>Confirmed · [Dates / CFP](<https://icml.cc/Conferences/2027/CallForPapers>) | Rio de Janeiro, Brazil | 🟢 47d 20h |
+| [COLT 2027](<https://learningtheory.org/colt2027/>)<br>Conference on Learning Theory<br>Machine learning · Learning theory | 2027-01-29<br>Confirmed · [Dates / CFP](<https://learningtheory.org/colt2027/cfp.html#cfp>) | Tokyo, Japan | 🟢 54d 20h |
+| [IJCNN 2027](<https://ijcnn.org/2027>)<br>International Joint Conference on Neural Networks<br>Neural networks · Artificial intelligence · Intelligent applications | 2027-01-31<br>Confirmed · [Dates / CFP](<https://ijcnn.org/2027>) | Cape Town, South Africa | 🟢 56d 20h |
+| [RSS](<https://roboticsconference.org/>)<br>Robotics: Science and Systems<br>Robotics | Abstract: 2026-12-04<br>Paper: 2027-04-16<br>Confirmed · [Dates / CFP](<https://roboticsconference.org/information/cfp/>) | Athens, Greece | 🟢 131d |
 
 <details>
 <summary>Show passed deadlines</summary>
 
 | Conference | Deadline | Location | Time left |
 | --- | --- | --- | --- |
-| [CVPR 2027](<https://cvpr.thecvf.com/>)<br>IEEE / CVF Computer Vision and Pattern Recognition Conference 2027<br>Computer vision · Pattern recognition | Abstract: 2026-11-10<br>Paper: 2026-11-16<br>Confirmed · [Dates / CFP](<https://cvpr.thecvf.com/Conferences/2027/Dates>) | Seattle, WA | Passed |
-| [AISTATS 2027](<https://aistats.org/aistats2027/>)<br>30th International Conference on Artificial Intelligence and Statistics (AISTATS)<br>artificial intelligence · machine learning · statistics · related areas | Abstract: 2026-09-29<br>Paper: 2026-10-06<br>Confirmed · [Dates / CFP](<https://aistats.org/aistats2027/dates.html>) | Montréal, Canada | Passed |
-| [ICLR 2027](<https://iclr.cc/>)<br>The Fifteenth International Conference on Learning Representations<br>machine learning · representation learning · deep learning | Abstract: 2026-09-18<br>Paper: 2026-09-25<br>Confirmed · [Dates / CFP](<https://iclr.cc/Conferences/2027/Dates>) | California | Passed |
-| [ICASSP 2027](<https://2027.ieeeicassp.org/>)<br>2027 IEEE International Conference on Acoustics, Speech, and Signal Processing<br>Applied Signal Processing Systems · Audio and Acoustic Signal Processing · Biomedical Imaging and Signal Processing · Compressive Sensing · Sparse Modeling · Computational Imaging · Computer Vision · Green Signal Processing · Image, Video and Multidimensional Signal Processing · Information Forensics, Security and Privacy · Internet of Things · Machine Learning and Generative AI · Multimedia Signal Processing · Neuromorphic Computing · Quantum Signal Processing · Remote Sensing and Signal Processing · Sensor Array and Multichannel · Signal Processing Theory and Methods · Speech and Language Processing · Signal Processing for Big Data · Signal Processing for Communications · Signal Processing Education · Signal Processing for Manufacturing · Signal Processing for Memory and Storage · Signal Processing for Robotics · Signal Processing over Graphs · Signal Processing in Emerging Technologies | 2026-09-23<br>Confirmed · [Dates / CFP](<https://2027.ieeeicassp.org/important-dates/>) | Toronto, Canada | Passed |
-| [KDD](<https://kdd2027.kdd.org/>)<br>ACM KDD 2027<br>Data Science · AI | Abstract: 2026-07-19<br>Paper: 2026-07-26<br>Confirmed · [Dates / CFP](<https://kdd2027.kdd.org/>) | San Jose, California | Passed |
-| [WACV 2027](<https://wacv.thecvf.com/>)<br>The IEEE/CVF Winter Conference on Applications of Computer Vision<br>Applications · Algorithms · Evaluations &amp; Datasets | Abstract: 2026-06-19<br>Paper: 2026-06-26<br>Confirmed · [Dates / CFP](<https://wacv.thecvf.com/Conferences/2027/Dates>) | Disney Springs, Buena Vista, FL | Passed |
-| [ECCV 2026](<https://eccv.ecva.net/>)<br>The 19th European Conference on Computer Vision<br>Computer vision · Pattern recognition · Machine learning | Abstract: 2026-02-26<br>Paper: 2026-03-05<br>Confirmed · [Dates / CFP](<https://eccv.ecva.net/Conferences/2026/Dates>) | Malmö, Sweden | Passed |
+| [CVPR 2027](<https://cvpr.thecvf.com/>)<br>IEEE / CVF Computer Vision and Pattern Recognition Conference<br>Computer Vision · Pattern Recognition | 2026-11-16<br>Confirmed · [Dates / CFP](<https://cvpr.thecvf.com/Conferences/2027/Dates>) | Seattle, WA | Passed |
+| [AISTATS](<https://aistats.org/aistats2027/>)<br>The 30th International Conference on Artificial Intelligence and Statistics<br>Artificial Intelligence · Machine Learning · Statistics | Abstract: 2026-09-29<br>Paper: 2026-10-06<br>Confirmed · [Dates / CFP](<https://aistats.org/aistats2027/dates.html>) | Montréal, Canada | Passed |
+| [ICLR 2027](<https://iclr.cc/>)<br>The Fifteenth International Conference on Learning Representations<br>machine learning · representation learning · deep learning · reinforcement learning · computer vision · audio and speech · language · robotics · generative models · causal reasoning · learning theory · neuroscience · physical sciences | Abstract: 2026-09-18<br>Paper: 2026-09-25<br>Confirmed · [Dates / CFP](<https://iclr.cc/Conferences/2027/Dates>) | California | Passed |
+| [ICASSP 2027](<https://2027.ieeeicassp.org/>)<br>2027 IEEE International Conference on Acoustics, Speech, and Signal Processing<br>Applied Signal Processing Systems · Audio &amp; Acoustic Signal Processing · Biomedical Imaging &amp; Signal Processing · Compressive Sensing, Sparse Modeling · Computational Imaging · Computer Vision · Green Signal Processing · Image, Video &amp; Multidimensional Signal Processing · Information Forensics, Security &amp; Privacy · Internet of Things · Machine Learning and Generative AI · Multimedia Signal Processing · Neuromorphic Computing · Quantum Signal Processing · Remote Sensing &amp; Signal Processing · Sensor Array &amp; Multichannel SP · Signal Processing Theory &amp; Methods · Speech &amp; Language Processing · Signal Processing for Big Data · Signal Processing for Communications · Signal Processing Education · Signal Processing for Manufacturing · Signal Processing for Memory and Storage · Signal Processing for Robotics · Signal Processing over Graphs · Signal Processing in Emerging Technologies | 2026-09-23<br>Confirmed · [Dates / CFP](<https://2027.ieeeicassp.org/important-dates/>) | Toronto, Canada | Passed |
+| [EMNLP 2026](<https://2026.emnlp.org/>)<br>The 2026 Conference on Empirical Methods in Natural Language Processing<br>Natural Language Processing | 2026-08-02<br>Confirmed · [Dates / CFP](<https://2026.emnlp.org/>) | Budapest, Hungary | Passed |
+| [KDD 2027](<https://kdd2027.kdd.org/>)<br>KDD 2027<br>Research Track · Applied Data Science Track · Datasets and Benchmarks Track · AI for Sciences Track | Abstract: 2026-07-19<br>Paper: 2026-07-26<br>Confirmed · [Dates / CFP](<https://kdd2027.kdd.org/>) | San Jose, California | Passed |
+| [WACV 2027](<https://wacv.thecvf.com/>)<br>The IEEE/CVF Winter Conference on Applications of Computer Vision 2027<br>Applications Track · Algorithms Track · Evaluations &amp; Datasets Track | Abstract: 2026-06-19<br>Paper: 2026-06-26<br>Confirmed · [Dates / CFP](<https://wacv.thecvf.com/Conferences/2027/Dates>) | Disney Springs, Buena Vista, FL | Passed |
+| [ECCV 2026](<https://eccv.ecva.net/>)<br>The 19th European Conference on Computer Vision<br>Computer Vision · Machine Learning · Pattern Recognition | Abstract: 2026-02-26<br>Paper: 2026-03-05<br>Confirmed · [Dates / CFP](<https://eccv.ecva.net/Conferences/2026/Dates>) | Malmö, Sweden | Passed |
 
 </details>
 
@@ -121,12 +121,12 @@ To add another directory source, create `conference_tracker/sources/example_dire
 <!-- SCRAPER-TODOS:START -->
 
 - [aaai-2027](<https://aaai.org/conference/aaai/aaai-27/>) — robots.txt requests a crawl delay longer than this collector supports
-- [emnlp-2026](<https://2026.emnlp.org/>) — Location evidence is missing from the fetched official pages
+- [ecai-2027](<https://ecai2027.org/>) — Deadline evidence is missing from the fetched official pages
 - [facct-2027](<https://facctconference.org/>) — Official site did not provide a verified paper deadline
 - [iccv-2027](<https://iccv.thecvf.com/>) — Official site did not provide a verified paper deadline
-- [icme-2027](<https://2027.ieeeicme.org/>) — Location evidence is missing from the fetched official pages
-- [icml-2027](<https://icml.cc/>) — Location evidence is missing from the fetched official pages
+- [interspeech-2027](<https://interspeech2027.org/>) — Copilot CLI did not return valid JSON
 - [neurips-2027](<https://neurips.cc/>) — Official site did not provide a verified paper deadline
+- [sigir-2027](<https://sigir2027.org/>) — Official site did not provide a verified paper deadline
 - [uai-2027](<https://www.auai.org/>) — Official site did not provide a verified paper deadline
 
 <!-- SCRAPER-TODOS:END -->
