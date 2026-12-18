@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T06:46:22Z",
+  "generated_at": "2026-12-18T07:22:00Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {
@@ -25,7 +25,8 @@
       "url": "https://aaai.org/conference/aaai/aaai-27/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "robots"
+      "status": "robots",
+      "name": "AAAI 2027"
     },
     {
       "id": "acl-2027",
@@ -41,7 +42,8 @@
       "url": "https://2027.aclweb.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ACL 2027"
     },
     {
       "id": "aistats-2027",
@@ -57,7 +59,8 @@
       "url": "https://aistats.org/aistats2027/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "AISTATS 2027"
     },
     {
       "id": "colt-2027",
@@ -73,7 +76,8 @@
       "url": "https://learningtheory.org/colt2027/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "COLT 2027"
     },
     {
       "id": "cvpr-2027",
@@ -89,7 +93,8 @@
       "url": "https://cvpr.thecvf.com/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "CVPR 2027"
     },
     {
       "id": "ecai-2027",
@@ -105,7 +110,8 @@
       "url": "https://ecai2027.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ECAI 2027"
     },
     {
       "id": "eccv-2026",
@@ -121,7 +127,8 @@
       "url": "https://eccv.ecva.net/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ECCV 2026"
     },
     {
       "id": "emnlp-2026",
@@ -137,7 +144,8 @@
       "url": "https://2026.emnlp.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "EMNLP 2026"
     },
     {
       "id": "facct-2027",
@@ -153,7 +161,8 @@
       "url": "https://facctconference.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "FAccT 2027"
     },
     {
       "id": "icassp-2027",
@@ -169,7 +178,8 @@
       "url": "https://2027.ieeeicassp.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ICASSP 2027"
     },
     {
       "id": "icassp-2028",
@@ -181,7 +191,8 @@
       "origin": "rollover",
       "last_seen": "2026-12-18",
       "guessed_from": "icassp-2027",
-      "status": "not-published"
+      "status": "not-published",
+      "name": "ICASSP 2028"
     },
     {
       "id": "iccv-2027",
@@ -197,7 +208,8 @@
       "url": "https://iccv.thecvf.com/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "no-deadline"
+      "status": "no-deadline",
+      "name": "ICCV 2027"
     },
     {
       "id": "iclr-2027",
@@ -213,7 +225,8 @@
       "url": "https://iclr.cc/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ICLR 2027"
     },
     {
       "id": "icme-2027",
@@ -229,7 +242,8 @@
       "url": "https://2027.ieeeicme.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ICME 2027"
     },
     {
       "id": "icml-2027",
@@ -245,7 +259,8 @@
       "url": "https://icml.cc/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "ICML 2027"
     },
     {
       "id": "ijcai-2027",
@@ -261,7 +276,8 @@
       "url": "https://2027.ijcai.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "IJCAI 2027"
     },
     {
       "id": "ijcnn-2027",
@@ -277,7 +293,8 @@
       "url": "https://ijcnn.org/2027",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "IJCNN 2027"
     },
     {
       "id": "interspeech-2027",
@@ -293,7 +310,8 @@
       "url": "https://interspeech2027.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "Interspeech 2027"
     },
     {
       "id": "kdd-2027",
@@ -309,7 +327,8 @@
       "url": "https://kdd2027.kdd.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "KDD 2027"
     },
     {
       "id": "naacl-2027",
@@ -325,7 +344,8 @@
       "url": "https://2027.naacl.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "NAACL 2027"
     },
     {
       "id": "neurips-2027",
@@ -341,7 +361,8 @@
       "url": "https://neurips.cc/Conferences/FutureMeetings",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "not-published"
+      "status": "not-published",
+      "name": "NeurIPS 2027"
     },
     {
       "id": "rss-2027",
@@ -357,7 +378,8 @@
       "url": "https://roboticsconference.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "RSS 2027"
     },
     {
       "id": "sigir-2027",
@@ -373,7 +395,8 @@
       "url": "https://sigir2027.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "SIGIR 2027"
     },
     {
       "id": "uai-2027",
@@ -389,7 +412,8 @@
       "url": "https://www.auai.org/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "UAI 2027"
     },
     {
       "id": "wacv-2027",
@@ -405,7 +429,8 @@
       "url": "https://wacv.thecvf.com/",
       "origin": "directory",
       "last_seen": "2026-12-18",
-      "status": "collected"
+      "status": "collected",
+      "name": "WACV 2027"
     }
   ],
   "rollover_candidates": [

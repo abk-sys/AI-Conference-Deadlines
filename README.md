@@ -11,7 +11,7 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-18 06:46 UTC** · 12 upcoming · 9 passed
+Last refresh: **2026-12-18 07:22 UTC** · 12 upcoming · 9 passed
 
 Every value below was read from the linked official conference page; the Evidence column quotes the text it came from. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
 

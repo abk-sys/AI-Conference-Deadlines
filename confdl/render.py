@@ -128,12 +128,14 @@ def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:
     dump(root / "data/conferences.json", conferences)
     dump(root / "docs/data/conferences.json", conferences)
     (root / "data/conferences.csv").write_text(to_csv(result["records"]), encoding="utf-8", newline="\n")
-    dump(root / "data/official_sites.json", {
+    inventory = {
         "schema_version": 2, "generated_at": stamp,
         "note": "Generated inventory of official conference websites. Directory sources contribute only "
                 "the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
         "directories": config.get("directories", []),
-        "sites": result["sites"], "rollover_candidates": result["rollover"]})
+        "sites": result["sites"], "rollover_candidates": result["rollover"]}
+    dump(root / "data/official_sites.json", inventory)
+    dump(root / "docs/data/official_sites.json", inventory)
     todo = {"schema_version": 2, "generated_at": stamp, "todos": result["todos"]}
     dump(root / "data/todos.json", todo)
     dump(root / "docs/data/todos.json", todo)

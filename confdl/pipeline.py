@@ -260,5 +260,7 @@ def run(config: dict, prev_inventory: list[dict], prev_records: list[dict], clie
             todos.append(todo)
     records.sort(key=lambda r: (r["deadline"], r["id"]))
     todos.sort(key=lambda t: (t["scope"] != "source", t["id"]))
+    for s in sites.values():
+        s["name"] = f"{ADAPTERS[s['series']].acronym if s['series'] in ADAPTERS else s['series'].upper()} {s['year']}"
     return {"sites": sorted(sites.values(), key=lambda s: s["id"]), "rollover": rollover,
             "records": records, "todos": todos}

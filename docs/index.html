@@ -8,77 +8,160 @@
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #f7f7f5; --card: #ffffff; --ink: #1c1d1f; --muted: #62666d; --line: #e2e3e0;
-    --accent: #1f5fbf; --soon: #b3261e; --mid: #9a6700; --far: #1a7f37; --chip: #eeefec;
+    --bg: #f6f4ef; --card: #fffdf9; --ink: #23272e; --muted: #6a707a; --faint: #9197a0;
+    --line: #e6e1d7; --soft: #f0ece4; --accent: #2f6f6a; --accent-soft: #e2efed;
+    --soon: #b4472f; --soon-bg: #f9e7e1; --mid: #94670f; --mid-bg: #f6ecd2; --far: #2c7350; --far-bg: #e1f0e7;
+    --shadow: 0 1px 2px rgba(40, 36, 28, .05), 0 4px 14px rgba(40, 36, 28, .04);
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #131416; --card: #1c1e21; --ink: #ecedee; --muted: #9ea3aa; --line: #2c2f33;
-            --accent: #7fb0ff; --soon: #ff8a80; --mid: #f0c05a; --far: #6fd08c; --chip: #26292d; }
+    :root {
+      --bg: #15181c; --card: #1c2025; --ink: #e6e8eb; --muted: #9aa1ab; --faint: #727a85;
+      --line: #2a2f36; --soft: #22272d; --accent: #7cc4bd; --accent-soft: #1f3331;
+      --soon: #f0907a; --soon-bg: #3a231e; --mid: #e3bd63; --mid-bg: #33290f; --far: #7fcf9f; --far-bg: #1b3024;
+      --shadow: none;
+    }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 1.7rem; margin: 0 0 6px; letter-spacing: -0.01em; }
-  h2 { font-size: 1.1rem; margin: 40px 0 12px; }
-  p.lead { color: var(--muted); margin: 0 0 20px; max-width: 70ch; }
+         font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 72px; }
   a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 16px; }
-  input[type=search] { flex: 1 1 240px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px;
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  header h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 10px; letter-spacing: -0.02em; font-weight: 680; }
+  header p { color: var(--muted); margin: 0; max-width: 62ch; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
+  .stat { background: var(--soft); border-radius: 999px; padding: 4px 13px; font-size: .86rem; color: var(--muted); }
+  .stat b { color: var(--ink); font-weight: 650; }
+
+  .filter { margin: 28px 0 0; }
+  input[type=search] { width: 100%; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px;
                        background: var(--card); color: var(--ink); font: inherit; }
-  label.toggle { color: var(--muted); font-size: .92rem; display: flex; gap: 6px; align-items: center; }
-  .meta { color: var(--muted); font-size: .85rem; margin-left: auto; }
-  ul.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-  li.conf { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
-            display: grid; grid-template-columns: minmax(150px, 1.1fr) minmax(170px, 1fr) minmax(180px, 1.3fr) auto;
-            gap: 6px 20px; align-items: start; }
-  li.conf.passed { opacity: .62; }
-  .name { font-weight: 650; font-size: 1.05rem; }
-  .sub { color: var(--muted); font-size: .86rem; }
-  .date { font-variant-numeric: tabular-nums; font-weight: 600; }
-  .left { font-variant-numeric: tabular-nums; font-weight: 650; white-space: nowrap; text-align: right; min-width: 92px; }
-  .left.soon { color: var(--soon); } .left.mid { color: var(--mid); } .left.far { color: var(--far); }
-  .left.passed { color: var(--muted); font-weight: 500; }
-  details.ev { grid-column: 1 / -1; font-size: .86rem; color: var(--muted); }
-  details.ev summary { cursor: pointer; width: fit-content; }
-  details.ev blockquote { margin: 6px 0 0; padding: 6px 10px; border-left: 3px solid var(--line);
-                          background: var(--chip); border-radius: 0 6px 6px 0; overflow-wrap: anywhere; }
-  .tag { display: inline-block; font-size: .72rem; padding: 1px 7px; border-radius: 999px; background: var(--chip);
-         color: var(--muted); margin-left: 6px; vertical-align: 2px; font-weight: 500; }
-  table.todo { width: 100%; border-collapse: collapse; font-size: .88rem; }
-  table.todo td, table.todo th { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line);
-                                 vertical-align: top; overflow-wrap: anywhere; }
-  table.todo th { color: var(--muted); font-weight: 500; }
-  .empty { color: var(--muted); padding: 24px 0; }
-  footer { color: var(--muted); font-size: .85rem; margin-top: 40px; }
-  @media (max-width: 760px) {
-    li.conf { grid-template-columns: 1fr auto; }
-    li.conf > .where { grid-column: 1 / -1; }
+  input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  input[type=search]::placeholder { color: var(--faint); }
+
+  section { margin-top: 52px; }
+  section:first-of-type { margin-top: 30px; }
+  h2 { font-size: 1.18rem; margin: 0 0 4px; letter-spacing: -0.01em; font-weight: 660; }
+  h2 .count { color: var(--faint); font-weight: 500; margin-left: 6px; font-size: .95rem; }
+  .hint { color: var(--muted); font-size: .9rem; margin: 0 0 16px; max-width: 70ch; }
+  .empty { color: var(--muted); padding: 18px 0; margin: 0; }
+
+  /* upcoming deadlines */
+  ul.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  li.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+            padding: 16px 18px; display: grid; grid-template-columns: 64px 1fr auto; gap: 4px 18px; align-items: center; }
+  .cal { grid-row: span 2; align-self: start; text-align: center; background: var(--accent-soft); border-radius: 11px; padding: 8px 0 7px; }
+  .cal .mon { font-size: .72rem; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); font-weight: 650; }
+  .cal .day { font-size: 1.55rem; line-height: 1.15; font-weight: 680; font-variant-numeric: tabular-nums; }
+  .cal .yr { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  li.card > * { min-width: 0; }
+  .facts, .detail .row { overflow-wrap: anywhere; }
+  .name { font-size: 1.12rem; font-weight: 660; letter-spacing: -0.01em; }
+  .name a { color: var(--ink); }
+  .name a:hover { color: var(--accent); }
+  .facts { color: var(--muted); font-size: .92rem; }
+  .facts span + span::before { content: "·"; margin: 0 8px; color: var(--faint); }
+  .pill { justify-self: end; border-radius: 999px; padding: 5px 13px; font-weight: 650; font-size: .92rem;
+          font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pill.soon { color: var(--soon); background: var(--soon-bg); }
+  .pill.mid { color: var(--mid); background: var(--mid-bg); }
+  .pill.far { color: var(--far); background: var(--far-bg); }
+  .detail { grid-column: 2 / -1; font-size: .88rem; color: var(--muted); }
+  .detail .row { margin-top: 2px; }
+  .tag { display: inline-block; font-size: .72rem; padding: 1px 8px; border-radius: 999px; background: var(--soft);
+         color: var(--muted); margin-left: 8px; vertical-align: 2px; font-weight: 500; }
+  details.ev { margin-top: 8px; }
+  details.ev summary { cursor: pointer; width: fit-content; color: var(--accent); font-size: .86rem; }
+  details.ev blockquote { margin: 8px 0 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--soft);
+                          border-radius: 0 8px 8px 0; overflow-wrap: anywhere; color: var(--ink); }
+  details.ev blockquote small { display: block; color: var(--muted); margin-top: 3px; }
+
+  /* tables */
+  .tablewrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { text-align: left; padding: 11px 16px; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .76rem; letter-spacing: .06em; text-transform: uppercase;
+       background: var(--soft); white-space: nowrap; }
+  tbody tr + tr td { border-top: 1px solid var(--line); }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.strong { font-weight: 620; white-space: nowrap; }
+  td.wrap { overflow-wrap: anywhere; color: var(--muted); }
+  td.url { overflow-wrap: anywhere; min-width: 200px; }
+  .badge { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: .78rem; font-weight: 600; white-space: nowrap;
+           background: var(--soft); color: var(--muted); }
+  .badge.ok { background: var(--far-bg); color: var(--far); }
+  .badge.wait { background: var(--mid-bg); color: var(--mid); }
+  .badge.stop { background: var(--soon-bg); color: var(--soon); }
+
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+  footer p { margin: 0 0 6px; max-width: 75ch; }
+
+  @media (max-width: 640px) {
+    main { padding-top: 32px; }
+    header h1 { font-size: 1.6rem; }
+    li.card { grid-template-columns: 54px 1fr; }
+    .pill { grid-column: 2; justify-self: start; margin-top: 4px; }
+    .detail { grid-column: 1 / -1; }
+    th, td { padding: 10px 12px; }
   }
 </style>
 </head>
 <body>
 <main>
-  <h1>AI Conference Deadlines</h1>
-  <p class="lead">Paper deadlines read directly from each conference's official website. Every entry shows the
-    text it was taken from. Countdowns assume end of day, Anywhere on Earth (UTC−12) — confirm on the official page.</p>
+  <header>
+    <h1>AI Conference Deadlines</h1>
+    <p>Paper deadlines read directly from each conference's own website, each shown with the text it was taken from.
+       Countdowns assume end of day, Anywhere on Earth (UTC−12).</p>
+    <div class="stats" id="stats"></div>
+  </header>
 
-  <div class="bar">
+  <div class="filter">
     <input id="q" type="search" placeholder="Filter by conference or location…" aria-label="Filter conferences">
-    <label class="toggle"><input id="past" type="checkbox"> Show passed deadlines</label>
-    <span class="meta" id="meta"></span>
   </div>
-  <ul class="list" id="list"></ul>
-  <p class="empty" id="empty" hidden>No conferences match.</p>
 
-  <h2>Not collected yet</h2>
-  <p class="sub">Conferences whose official site could not be read automatically, and why. Nothing is guessed.</p>
-  <table class="todo" id="todo"></table>
+  <section id="upcoming">
+    <h2>Upcoming deadlines<span class="count" id="n-upcoming"></span></h2>
+    <p class="hint">Soonest first. Open “Evidence” on any entry to see the official text behind each date.</p>
+    <ul class="cards" id="cards"></ul>
+    <p class="empty" id="no-upcoming" hidden>No upcoming deadlines match.</p>
+  </section>
+
+  <section id="passed" hidden>
+    <h2>Passed deadlines<span class="count" id="n-passed"></span></h2>
+    <p class="hint">Most recent first.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Conference</th><th>Paper deadline</th><th>Location</th><th>Conference dates</th><th>Source</th></tr></thead>
+      <tbody id="passed-rows"></tbody>
+    </table></div>
+  </section>
+
+  <section id="waiting" hidden>
+    <h2>Not available yet<span class="count" id="n-waiting"></span></h2>
+    <p class="hint">Conferences whose official site could not be read automatically. Nothing is guessed in their place.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Conference</th><th>Status</th><th>Details</th></tr></thead>
+      <tbody id="waiting-rows"></tbody>
+    </table></div>
+  </section>
+
+  <section id="nextyear" hidden>
+    <h2>Next year's websites<span class="count" id="n-next"></span></h2>
+    <p class="hint">Conference sites move to a new address each year. These addresses are guessed from the current
+      one and are only used once the new site is live and identifies itself as the new edition.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Conference</th><th>Guessed address</th><th>Status</th><th>Last check</th></tr></thead>
+      <tbody id="next-rows"></tbody>
+    </table></div>
+  </section>
 
   <footer>
-    Machine-readable data: <a href="data/conferences.json">conferences.json</a> ·
-    <a href="data/todos.json">todos.json</a>
+    <p>Directory websites are used only to find official conference sites; every date and location here comes from
+       the official site itself. Always confirm on the official page before submitting.</p>
+    <p>Data: <a href="data/conferences.json">conferences.json</a> · <a href="data/todos.json">todos.json</a> ·
+       <a href="data/official_sites.json">official_sites.json</a></p>
   </footer>
 </main>
 <script>
@@ -86,71 +169,138 @@ const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls;
                                  if (text != null) e.textContent = text; return e; };
 const link = (href, text) => { const a = el('a', null, text); a.href = href; a.rel = 'noopener'; return a; };
-const fmt = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString(undefined,
-  { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const utc = iso => new Date(iso + 'T12:00:00Z');
+const fmt = iso => utc(iso).toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+const part = (iso, opt) => utc(iso).toLocaleDateString('en-GB', { ...opt, timeZone: 'UTC' });
 const due = iso => new Date(iso + 'T23:59:59-12:00');   // end of day, Anywhere on Earth
-let records = [];
+const shortUrl = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const cell = (cls, content) => { const td = el('td', cls); td.append(content); return td; };
+const STATUS = {
+  'robots': ['Blocked by robots.txt', 'stop'], 'no-adapter': ['Parser not written', 'stop'],
+  'not-published': ['Site not published yet', 'wait'], 'edition': ['Site not updated yet', 'wait'],
+  'no-deadline': ['Deadline not announced', 'wait'], 'partial': ['Partly collected', 'wait'],
+  'layout-changed': ['Page layout changed', 'stop'], 'fetch': ['Temporarily unreachable', 'wait'],
+};
+let records = [], todos = [], inventory = { sites: [], rollover_candidates: [] };
 
-function leftText(ms) {
-  if (ms < 0) return ['Passed', 'passed'];
+function countdown(ms) {
   const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5);
-  return [d ? `${d}d ${h}h` : `${h}h ${Math.floor(ms % 36e5 / 6e4)}m`, d < 14 ? 'soon' : d < 45 ? 'mid' : 'far'];
+  const text = d >= 2 ? `${d} days left` : d === 1 ? `1 day ${h}h left` : `${h}h ${Math.floor(ms % 36e5 / 6e4)}m left`;
+  return [text, d < 14 ? 'soon' : d < 45 ? 'mid' : 'far'];
+}
+
+function card(r, ms) {
+  const li = el('li', 'card');
+  const cal = el('div', 'cal');
+  cal.append(el('div', 'mon', part(r.deadline, { month: 'short' })), el('div', 'day', part(r.deadline, { day: 'numeric' })),
+             el('div', 'yr', part(r.deadline, { year: 'numeric' })));
+  const head = el('div'); const name = el('div', 'name'); name.append(link(r.website, r.name));
+  if (r.stale) name.append(el('span', 'tag', 'not re-verified recently'));
+  if (r.origin === 'rollover') name.append(el('span', 'tag', 'new site found automatically'));
+  const facts = el('div', 'facts');
+  if (r.location) facts.append(el('span', null, r.location));
+  if (r.conference_dates) facts.append(el('span', null, r.conference_dates));
+  head.append(name, facts);
+  const [text, cls] = countdown(ms);
+  const detail = el('div', 'detail');
+  detail.append(el('div', 'row', `${r.deadline_label.replace(/:$/, '')} — ${fmt(r.deadline)}`));
+  if (r.abstract_deadline) detail.append(el('div', 'row', `Abstract / registration due ${fmt(r.abstract_deadline)}`));
+  const other = r.deadlines.filter(d => d.kind === 'paper' && d.date !== r.deadline);
+  if (other.length) detail.append(el('div', 'row', 'Other rounds: ' + other.map(d => fmt(d.date)).join(', ')));
+  const ev = el('details', 'ev'); ev.append(el('summary', null, 'Evidence'));
+  const quote = (title, e) => { const b = el('blockquote'); b.append(`“${e.quote}”`);
+    const s = el('small'); s.append(title + ' — ', link(e.url, shortUrl(e.url))); b.append(s); ev.append(b); };
+  for (const d of r.deadlines) for (const e of d.evidence) quote(d.label.replace(/:$/, ''), e);
+  for (const e of r.evidence.location) quote('Location', e);
+  for (const e of r.evidence.conference_dates) quote('Conference dates', e);
+  ev.append(el('div', 'row', 'Last verified ' + fmt(r.last_verified)));
+  detail.append(ev);
+  li.append(cal, head, el('div', 'pill ' + cls, text), detail);
+  return li;
 }
 
 function render() {
-  const q = $('q').value.trim().toLowerCase(), showPast = $('past').checked, now = Date.now();
-  const list = $('list'); list.replaceChildren();
-  let shown = 0;
-  const rows = records.map(r => ({ r, ms: due(r.deadline) - now }))
-    .sort((a, b) => (a.ms < 0) - (b.ms < 0) || (a.ms < 0 ? b.ms - a.ms : a.ms - b.ms));
-  for (const { r, ms } of rows) {
-    if (ms < 0 && !showPast) continue;
-    if (q && !`${r.name} ${r.location || ''}`.toLowerCase().includes(q)) continue;
-    shown++;
-    const li = el('li', 'conf' + (ms < 0 ? ' passed' : ''));
-    const c1 = el('div'); const nm = el('div', 'name'); nm.append(link(r.website, r.name));
-    if (r.stale) nm.append(el('span', 'tag', 'stale'));
-    if (r.origin === 'rollover') nm.append(el('span', 'tag', 'site found by year rollover'));
-    c1.append(nm, el('div', 'sub', r.conference_dates || 'Conference dates not stated'));
-    const c2 = el('div'); c2.append(el('div', 'date', fmt(r.deadline)), el('div', 'sub', r.deadline_label));
-    if (r.abstract_deadline) c2.append(el('div', 'sub', 'Abstract: ' + fmt(r.abstract_deadline)));
-    const more = r.deadlines.filter(d => d.kind === 'paper' && d.date !== r.deadline);
-    if (more.length) c2.append(el('div', 'sub', 'Other rounds: ' + more.map(d => fmt(d.date)).join(', ')));
-    const c3 = el('div', 'where'); c3.append(el('div', null, r.location || 'Location not stated'));
-    const [txt, cls] = leftText(ms); const c4 = el('div', 'left ' + cls, txt);
-    const ev = el('details', 'ev'); ev.append(el('summary', null, 'Evidence from the official site'));
-    for (const d of r.deadlines) for (const e of d.evidence) {
-      const b = el('blockquote'); b.append(`${d.label}: “${e.quote}” — `, link(e.url, new URL(e.url).pathname === '/' ? new URL(e.url).host : e.url));
-      ev.append(b);
-    }
-    for (const [k, title] of [['location', 'Location'], ['conference_dates', 'Conference dates']])
-      for (const e of r.evidence[k]) { const b = el('blockquote'); b.append(`${title}: “${e.quote}” — `, link(e.url, e.url)); ev.append(b); }
-    ev.append(el('div', 'sub', 'Last verified ' + r.last_verified));
-    li.append(c1, c2, c3, c4, ev); list.append(li);
+  const q = $('q').value.trim().toLowerCase(), now = Date.now();
+  const hit = r => !q || `${r.name} ${r.location || ''}`.toLowerCase().includes(q);
+  const rows = records.map(r => ({ r, ms: due(r.deadline) - now }));
+  const upcoming = rows.filter(x => x.ms >= 0).sort((a, b) => a.ms - b.ms);
+  const passed = rows.filter(x => x.ms < 0).sort((a, b) => b.ms - a.ms);
+
+  const up = upcoming.filter(x => hit(x.r));
+  $('cards').replaceChildren(...up.map(x => card(x.r, x.ms)));
+  $('no-upcoming').hidden = up.length > 0;
+  $('n-upcoming').textContent = up.length;
+
+  const pa = passed.filter(x => hit(x.r));
+  $('passed').hidden = passed.length === 0;
+  $('n-passed').textContent = pa.length;
+  $('passed-rows').replaceChildren(...pa.map(({ r }) => {
+    const tr = el('tr');
+    const when = el('span'); when.append(fmt(r.deadline));
+    tr.append(cell('strong', link(r.website, r.name)), cell('num', when), cell(null, r.location || '—'),
+              cell(null, r.conference_dates || '—'), cell('num', link(r.dates_url, 'Official dates')));
+    return tr;
+  }));
+
+  $('stats').replaceChildren(...[[upcoming.length, 'upcoming'], [passed.length, 'passed'], [todos.length, 'not available yet']]
+    .map(([n, t]) => { const s = el('span', 'stat'); s.append(el('b', null, n), ' ' + t); return s; }));
+  if (window.generatedAt) { const s = el('span', 'stat'); s.append('Updated ', el('b', null, window.generatedAt)); $('stats').append(s); }
+}
+
+function renderStatic() {
+  const names = Object.fromEntries([...inventory.sites, ...records].filter(x => x.name).map(x => [x.series, x.name.replace(/ \d{4}$/, '')]));
+  const title = id => { const m = id.match(/^(.*)-(\d{4})$/); return m ? `${names[m[1]] || m[1].toUpperCase()} ${m[2]}` : id; };
+
+  $('waiting').hidden = todos.length === 0;
+  $('n-waiting').textContent = todos.length;
+  $('waiting-rows').replaceChildren(...todos.map(t => {
+    const [label, cls] = STATUS[t.kind] || ['Needs attention', 'stop'];
+    const tr = el('tr');
+    tr.append(cell('strong', t.url ? link(t.url, title(t.id)) : title(t.id)), cell(null, el('span', 'badge ' + cls, label)),
+              cell('wrap', t.reason));
+    return tr;
+  }));
+
+  const seen = new Set(), next = [];
+  for (const s of inventory.sites.filter(s => s.origin === 'rollover')) {
+    seen.add(s.id);
+    next.push({ id: s.id, url: s.url, live: true, checked: s.last_seen,
+                detail: s.status === 'collected' ? 'Live and collected' : 'Live — details not published yet' });
   }
-  $('empty').hidden = shown > 0;
+  for (const c of inventory.rollover_candidates) {
+    const id = `${c.series}-${c.year}`;
+    if (seen.has(id)) continue;
+    next.push({ id, url: c.url, live: c.status === 'live', checked: c.checked,
+                detail: c.status === 'live' ? 'Live' : /not checked/.test(c.detail) ? 'Not checked (robots.txt)' : 'Not live yet' });
+  }
+  next.sort((a, b) => b.live - a.live || a.id.localeCompare(b.id));
+  $('nextyear').hidden = next.length === 0;
+  $('n-next').textContent = next.length;
+  $('next-rows').replaceChildren(...next.map(n => {
+    const tr = el('tr');
+    const cls = n.live ? 'ok' : /robots/.test(n.detail) ? 'stop' : 'wait';
+    tr.append(cell('strong', title(n.id)), cell('url', n.live ? link(n.url, shortUrl(n.url)) : shortUrl(n.url)),
+              cell(null, el('span', 'badge ' + cls, n.detail)), cell('num', n.checked ? fmt(n.checked) : '—'));
+    return tr;
+  }));
 }
 
 async function load() {
+  const get = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(u + ': HTTP ' + r.status); return r.json(); });
   try {
-    const [c, t] = await Promise.all(['data/conferences.json', 'data/todos.json']
-      .map(u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(u + ': HTTP ' + r.status); return r.json(); })));
-    records = c.conferences;
-    $('meta').textContent = `${records.length} conferences · updated ${c.generated_at.replace('T', ' ').replace('Z', ' UTC')}`;
-    const todo = $('todo');
-    if (!t.todos.length) todo.append(el('caption', 'sub', 'Nothing outstanding.'));
-    else {
-      const head = el('tr'); ['Conference / source', 'Reason'].forEach(h => head.append(el('th', null, h))); todo.append(head);
-      for (const x of t.todos) { const tr = el('tr'); const a = el('td'); a.append(x.url ? link(x.url, x.id) : x.id);
-        tr.append(a, el('td', null, x.reason)); todo.append(tr); }
-    }
-    render();
+    const [c, t] = await Promise.all([get('data/conferences.json'), get('data/todos.json')]);
+    records = c.conferences; todos = t.todos;
+    window.generatedAt = new Date(c.generated_at).toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    inventory = await get('data/official_sites.json').catch(() => inventory);
+    render(); renderStatic();
   } catch (err) {
-    $('empty').hidden = false; $('empty').textContent = 'Could not load the data files (' + err.message + ').';
+    $('no-upcoming').hidden = false;
+    $('no-upcoming').textContent = 'Could not load the data files (' + err.message + ').';
   }
 }
-$('q').addEventListener('input', render); $('past').addEventListener('change', render);
-setInterval(render, 60000); load();
+$('q').addEventListener('input', render);
+setInterval(render, 60000);
+load();
 </script>
 </body>
 </html>
