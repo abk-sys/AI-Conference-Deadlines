@@ -1,41 +1,49 @@
 # AI Conference Deadlines
 
-An automated AI-conference tracker. A directory source discovers official conference websites; an AI extractor then reads only pages from each conference's own domain and produces the deadline table from that evidence.
+An automated tracker of AI-conference paper deadlines. Directory websites are used **only to find official
+conference websites**; every deadline, date and location shown here is read from the conference's **own
+official site**, and is published together with the exact text it was read from.
 
-OpenCurious is used only for official URL discovery. Its deadlines, locations, and descriptions are deliberately discarded.
+- Website: `docs/index.html` (served by GitHub Pages from the `docs/` folder)
+- Data: [`data/conferences.json`](data/conferences.json) · [`data/conferences.csv`](data/conferences.csv)
+- Official-site inventory: [`data/official_sites.json`](data/official_sites.json)
+- Outstanding work: [`data/todos.json`](data/todos.json) and the [TODO](#todo) section below
 
 <!-- CONFERENCES:START -->
 
-Last successful refresh: **2026-12-13 21:49 UTC** · **10 upcoming** · **6 passed**
+Last refresh: **2026-12-18 06:46 UTC** · 12 upcoming · 9 passed
 
-Official sources: [official-site-copilot](<https://ecai2027.org/>). Each published deadline/location has AI-returned evidence checked against fetched official-page text.
+Every value below was read from the linked official conference page; the Evidence column quotes the text it came from. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
 
-Countdowns are snapshots at refresh time, using end-of-day Anywhere-on-Earth (UTC−12). ≈ indicates a projected date; month-only deadlines have no precise countdown. Always check the linked official dates / CFP, including required abstract registration.
-
-| Conference | Deadline | Location | Time left |
-| --- | --- | --- | --- |
-| [ICME 2027](<https://2027.ieeeicme.org/>)<br>IEEE International Conference on Multimedia &amp; Expo<br>3D multimedia · AR/VR and immersive media · Emerging multimedia applications and technologies · Artificial intelligence and machine learning-based multimedia · Image and video processing · Multimedia analysis and generation · Multimedia communications, networking and mobility · Multimedia databases and data mining · Multimedia quality assessment and metrics · Multimedia security, privacy and forensics · Multimedia standards, trends and related research · Multi-modal media computing, interaction and human-machine interaction · Social media analysis and applications · Speech and audio processing | 2026-12-30<br>Confirmed · [Dates / CFP](<https://2027.ieeeicme.org/about/important-dates>) | Xiamen, China | 🟡 17d 14h |
-| [IJCAI 2027](<https://2027.ijcai.org/>)<br>36th International Joint Conference on Artificial Intelligence<br>Artificial Intelligence | Abstract: 2027-01-04<br>Paper: 2027-01-11<br>Confirmed · [Dates / CFP](<https://2027.ijcai.org/>) | Kyoto, Japan | 🟡 29d 14h |
-| [ICML](<https://icml.cc/>)<br>International Conference on Machine Learning<br>general machine learning · deep learning · evaluation · theory of machine learning · machine learning systems · optimization · probabilistic methods · reinforcement learning · trustworthy machine learning · application-driven machine learning | Abstract: 2027-01-14<br>Paper: 2027-01-22<br>Confirmed · [Dates / CFP](<https://icml.cc/Conferences/2027/CallForPapers>) | Rio de Janeiro, Brazil | 🟡 40d 14h |
-| [KDD 2027](<https://kdd2027.kdd.org/>)<br>ACM KDD 2027<br>Data Science · AI | Abstract: 2027-01-18<br>Paper: 2027-01-25<br>Confirmed · [Dates / CFP](<https://kdd2027.kdd.org/>) | San Jose, California | 🟡 43d 14h |
-| [COLT 2027](<https://learningtheory.org/colt2027/>)<br>Conference on Learning Theory<br>machine learning · statistics · computer science · applied mathematics | 2027-01-29<br>Confirmed · [Dates / CFP](<https://learningtheory.org/colt2027/cfp.html#cfp>) | Tokyo, Japan | 🟢 47d 14h |
-| [IJCNN 2027](<https://ijcnn.org/2027>)<br>International Joint Conference on Neural Networks<br>Neural Network Fundamentals · Representation Learning and Generative AI · Foundation Models and LLMs · Graph and Relational Neural Networks · Reinforcement Learning and Decision Making · Continual and Adaptive Learning · Efficient and Resource-Constrained Neural Networks · Cellular, Distributed, Federated, and Scalable Learning · Trustworthy and Explainable AI · Multimodal Learning · Neuro-symbolic AI · Neuromorphic and Spiking Neural Systems · Computational Neuroscience, Neural Engineering, and Brain-Machine Interfaces · Probabilistic, Causal, and Uncertainty-Aware Learning · Collective and Ensemble Intelligence · Physics-Informed Neural Networks and Scientific ML · AI for X · Neural Network Applications · Agentic AI and Embodied Intelligence · Quantum AI/ML | 2027-01-31<br>Confirmed · [Dates / CFP](<https://ijcnn.org/2027>) | Cape Town, South Africa | 🟢 49d 14h |
-| [Interspeech 2027](<https://interspeech2027.org/>)<br>Interspeech 2027<br>Human Speech Perception, Production, and Acquisition · Spoken Language Generation · Analysis of Conversation · Spoken Language Translation, Information Retrieval, and Summarization · Speech and Audio Signal Analysis · Speech and Language Processing for Health · Speech Synthesis · Paralinguistics in Speech and Language · Spoken Dialogue and Conversational AI Systems · Speaker and Language Identification · Resources and Evaluation · Phonetics, Phonology, and Prosody · Automatic Speech Recognition · Speech, Voice, and Hearing Disorders · Speech Coding and Enhancement · Technologies and Systems for New Applications · Generative AI for Speech and Language Processing | 2027-02-09<br>Confirmed · [Dates / CFP](<https://interspeech2027.org/calls/call_for_papers/>) | São Paulo, Brazil | 🟢 58d 14h |
-| [ACL 2027](<https://2027.aclweb.org/>)<br>The 65th Annual Meeting of the Association for Computational Linguistics<br>Computational Linguistics | 2027-03-15<br>Confirmed · [Dates / CFP](<https://2027.aclweb.org/>) | Kyoto, Japan | 🟢 92d |
-| [RSS](<https://roboticsconference.org/>)<br>Robotics: Science and Systems<br>Robotics | Abstract: 2026-12-04<br>Paper: 2027-04-16<br>Confirmed · [Dates / CFP](<https://roboticsconference.org/information/cfp/>) | Athens, Greece | 🟢 124d |
-| [ECAI 2027](<https://ecai2027.org/>)<br>European Conference on Artificial Intelligence<br>Artificial Intelligence | Abstract: 2027-04-26<br>Paper: 2027-04-30<br>Confirmed · [Dates / CFP](<https://ecai2027.org/#dates-section>) | Athens, Greece | 🟢 138d |
+| Conference | Paper deadline | Time left | Location | Conference dates | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| [ICME 2027](https://2027.ieeeicme.org/) | **2026-12-30** | 13 d | Xiamen, China | July 13-17, 2027 | [“Dec 30, 2026 Regular Paper Submission Deadline”](https://2027.ieeeicme.org/about/important-dates) |
+| [ACL 2027](https://2027.aclweb.org/) | **2027-01-04** | 18 d | Kyoto, Japan | August 17–22, 2027 | [“ARR submission deadline January 4, 2027”](https://2027.aclweb.org/) |
+| [IJCAI 2027](https://2027.ijcai.org/) | **2027-01-11**<br>abstract 2027-01-04 | 25 d | Kyoto, Japan | August 7 to 13, 2027 | [“Full paper submission deadline: January 11, 2027”](https://2027.ijcai.org/) |
+| [SIGIR 2027](https://sigir2027.org/) | **2027-01-21**<br>abstract 2027-01-14 | 35 d | San Jose, California, USA | July 19-24, 2027 | [“Full paper submission 21 January 2027”](https://sigir2027.org/pages/submit-tracks.html) |
+| [ICML 2027](https://icml.cc/) | **2027-01-22**<br>abstract 2027-01-14 | 36 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 | [“Full Paper Submission Deadline Jan 22 '27 (Anywhere on Earth)”](https://icml.cc/Conferences/2027/Dates) |
+| [KDD 2027](https://kdd2027.kdd.org/) | **2027-01-25**<br>abstract 2027-01-18<br>also 2026-07-26 | 39 d | San Jose, United States | August 1–5, 2027 | [“KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027”](https://kdd2027.kdd.org/research-track-call-for-papers/) |
+| [COLT 2027](https://learningtheory.org/colt2027/) | **2027-01-29** | 43 d | Tokyo, JAPAN | June 28 to July 2 | [“January 29, Anywhere on Earth Submission deadline”](https://learningtheory.org/colt2027/) |
+| [IJCNN 2027](https://ijcnn.org/2027) | **2027-01-31** | 45 d | Cape Town, South Africa | June 14 - 18, 2027 | [“Jan 31, 2027 Regular Papers Deadline”](https://ijcnn.org/2027) |
+| [Interspeech 2027](https://interspeech2027.org/) | **2027-02-09** | 54 d | São Paulo, Brazil | 29 August – 2 September 2027 | [“09 Feb 2027 Paper submission deadline”](https://interspeech2027.org/calls/call_for_papers/) |
+| [UAI 2027](https://www.auai.org/) | **2027-02-26** | 71 d | Toronto, Canada | 16 – 20 August, 2027 | [“Paper submission deadline (incl. supp. material) February 26th, 2027 (23:59 Anywhere on Earth, AoE)”](https://www.auai.org/uai2027/important_dates) |
+| [RSS 2027](https://roboticsconference.org/) | **2027-04-16**<br>abstract 2026-12-04 | 120 d | Athens, Greece | July 6–11, 2027 | [“April 16, 2027 11:59pm AoE Final paper submission deadline”](https://roboticsconference.org/) |
+| [ECAI 2027](https://ecai2027.org/) | **2027-04-30**<br>abstract 2027-04-26 | 134 d | Athens, Greece | 2–7 October 2027 | [“Main Track full paper submission Friday, 30 April 2027”](https://ecai2027.org/) |
 
 <details>
-<summary>Show passed deadlines</summary>
+<summary>Passed deadlines</summary>
 
-| Conference | Deadline | Location | Time left |
-| --- | --- | --- | --- |
-| [CVPR](<https://cvpr.thecvf.com/>)<br>IEEE / CVF Computer Vision and Pattern Recognition Conference<br>Computer Vision · Pattern Recognition | Abstract: 2026-11-10<br>Paper: 2026-11-16<br>Confirmed · [Dates / CFP](<https://cvpr.thecvf.com/Conferences/2027/Dates>) | Seattle, WA | Passed |
-| [NAACL-HLT 2027](<https://2027.naacl.org/>)<br>The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics<br>Computational Linguistics · Natural Language Processing | 2026-10-12<br>Confirmed · [Dates / CFP](<https://2027.naacl.org/calls/main_conference_papers/>) | San Francisco, California, USA | Passed |
-| [AISTATS 2027](<https://aistats.org/aistats2027/>)<br>30th International Conference on Artificial Intelligence and Statistics<br>Artificial intelligence · Machine learning · Statistics · Related areas | Abstract: 2026-09-29<br>Paper: 2026-10-06<br>Confirmed · [Dates / CFP](<https://aistats.org/aistats2027/dates.html>) | Montréal, Canada | Passed |
-| [ICLR 2027](<https://iclr.cc/>)<br>The Fifteenth International Conference on Learning Representations<br>machine learning · representation learning · feature learning · metric learning · reinforcement learning · generative models · computer vision · audio · language · robotics · neuroscience | Abstract: 2026-09-18<br>Paper: 2026-09-25<br>Confirmed · [Dates / CFP](<https://iclr.cc/Conferences/2027/Dates>) | California | Passed |
-| [ICASSP](<https://2027.ieeeicassp.org/>)<br>2027 IEEE International Conference on Acoustics, Speech, and Signal Processing<br>Signal Processing | 2026-09-23<br>Confirmed · [Dates / CFP](<https://2027.ieeeicassp.org/important-dates/>) | Toronto, Canada | Passed |
-| [ECCV 2026](<https://eccv.ecva.net/>)<br>The 19th European Conference on Computer Vision -- ECCV 2026<br>Computer Vision · Pattern Recognition · Machine Learning | 2026-03-05<br>Confirmed · [Dates / CFP](<https://eccv.ecva.net/Conferences/2026/Dates>) | Malmö, Sweden | Passed |
+| Conference | Paper deadline | Time left | Location | Conference dates | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| [CVPR 2027](https://cvpr.thecvf.com/) | **2026-11-16**<br>abstract 2026-11-10 | passed | Seattle WA | June 20–24, 2027 | [“Submission Deadline Nov 16 '26 (Anywhere on Earth)”](https://cvpr.thecvf.com/Conferences/2027/Dates) |
+| [FAccT 2027](https://facctconference.org/) | **2026-11-03**<br>abstract 2026-10-27 | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 | [“Paper submission deadline: November 3, 2026”](https://facctconference.org/2027/cfp.html) |
+| [NAACL 2027](https://2027.naacl.org/) | **2026-10-12** | passed | San Francisco, California | June 1 - 5, 2027 | [“Main submission deadline (ARR) October 12, 2026”](https://2027.naacl.org/) |
+| [AISTATS 2027](https://aistats.org/aistats2027/) | **2026-10-06**<br>abstract 2026-09-29 | passed | Montréal, Canada | May 3, 2027 - May 6, 2027 | [“Paper submission deadline: October 6, 2026”](https://aistats.org/aistats2027/dates.html) |
+| [ICLR 2027](https://iclr.cc/) | **2026-09-25**<br>abstract 2026-09-18 | passed | California | April 26-30, 2027 | [“Paper Deadline Sep 25 '26 (Anywhere on Earth)”](https://iclr.cc/Conferences/2027/Dates) |
+| [ICASSP 2027](https://2027.ieeeicassp.org/) | **2026-09-23** | passed | Toronto, Canada | 16-21 May 2027 | [“23 Sep 2026 schedule 7:12 am Full Paper Submission Deadline”](https://2027.ieeeicassp.org/important-dates/) |
+| [WACV 2027](https://wacv.thecvf.com/) | **2026-08-28**<br>abstract 2026-08-21<br>also 2026-06-26 | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 | [“Round 2 Paper Submissions Aug 28 '26 (Anywhere on Earth)”](https://wacv.thecvf.com/Conferences/2027/Dates) |
+| [EMNLP 2026](https://2026.emnlp.org/) | **2026-05-25** | passed | Budapest, Hungary | October 24 - 29, 2026 | [“ARR submission deadline (long & short papers) May 25, 2026”](https://2026.emnlp.org/) |
+| [ECCV 2026](https://eccv.ecva.net/) | **2026-03-05**<br>abstract 2026-02-26 | passed | Malmö, Sweden | September 8 – 12th, 2026 | [“Main Conference Submission Deadline Mar 05 '26 10:00 PM UTC”](https://eccv.ecva.net/Conferences/2026/Dates) |
 
 </details>
 
@@ -43,92 +51,164 @@ Countdowns are snapshots at refresh time, using end-of-day Anywhere-on-Earth (UT
 
 ## How it works
 
-1. A **directory adapter** (currently OpenCurious) discovers HTTPS official conference URLs only.
-2. The updater fetches every discovered official website and up to two same-domain CFP/deadline pages linked from it.
-3. The AI model returns structured JSON for that one conference: name, fields, paper/abstract deadline, location, dates URL, and short quoted evidence.
-4. The updater verifies that each quoted deadline/location evidence string appears in the fetched official-page text. It never uses the directory's facts as a fallback.
-5. Verified records update the README table and data exports. A site without a verified paper deadline is recorded in `data/scraper_todos.json` instead of appearing in the table.
-
-## Data for a website
-
-Every successful refresh writes these files together:
-
-| File | Use |
-| --- | --- |
-| `data/conferences.json` | Website-ready structured data, including source pages and evidence |
-| `data/conferences.csv` | Flat import/export format for spreadsheets and static-site data pipelines |
-| `data/conference_websites.json` | Inventory of official URLs discovered from directory sources |
-| `data/scraper_todos.json` | Official sites where the AI could not verify a paper deadline |
-
-Use `data/conferences.json` as the primary website data source. Each record includes its official landing page, every official page read, and the exact evidence snippet used for deadline/location extraction.
-
-## Run locally
-
-Requires Python 3.10 or later plus an authenticated GitHub Copilot CLI. The included GitHub Action installs and authenticates it automatically with the built-in `GITHUB_TOKEN`.
-
-```bash
-python -m unittest discover -s tests -v
-python -m conference_tracker.update
+```
+config/sources.json ──► discovery adapter (one per directory site)      Type A: id + official URL only
+                              │
+                              ▼
+                 data/official_sites.json  ◄── year rollover (guess next year's URL, keep only if live)
+                              │
+                              ▼
+                 official adapter (one per conference site)             Type B: all published facts
+                              │  robots.txt · crawl delay · ≤ 4 pages
+                              ▼
+                 evidence check ──► data/conferences.{json,csv} · README table · docs/ website
+                              └──► data/todos.json · README TODO
 ```
 
-Use `python3` instead of `python` if required. To check the live sources without writing files:
+### Two kinds of source
 
-```bash
-python -m conference_tracker.update --dry-run
+| | Type A — directory websites | Type B — official conference websites |
+| --- | --- | --- |
+| Example | opencurious.com/ai-conference-deadlines | icml.cc, 2027.aclweb.org, cvpr.thecvf.com |
+| Used for | conference id (`<series>-<year>`), official URL, reference link | deadlines, conference dates, location |
+| Code | `confdl/discovery/<directory>.py` | `confdl/official/<series>.py` |
+| Never used for | deadlines, dates, locations, names — these are not even read | — |
+
+### Rules the collector follows
+
+1. **One adapter per official site.** There is no generic "find a date on any page" scraper. Each adapter in
+   `confdl/official/` is written against one conference's pages: it names the pages it reads, the exact row
+   labels that site uses (e.g. ICML's `Full Paper Submission Deadline`, RSS's `Final paper submission deadline`)
+   and where the value sits relative to the label. If a label is missing the conference goes to TODO — nothing
+   is inferred.
+2. **Evidence or nothing.** Every fact carries the page URL and the verbatim text it came from. Before
+   publishing, `pipeline.verify` independently re-checks that the quote is present in the fetched page and that
+   the date follows from the quote. Facts that fail are dropped.
+3. **Edition check.** Each adapter confirms the page identifies itself as the expected year (e.g. `ICML 2027`),
+   so last year's deadline is never published under this year's name.
+4. **Polite crawling.** Every request goes through `confdl/http.py`: robots.txt is fetched and obeyed for every
+   host (including redirect targets), `Crawl-delay` is honoured, requests to one host are spaced at least
+   2 s apart, and at most 4 pages are read per conference (landing page plus its CFP / dates pages on the same
+   site). A site that disallows us, or demands a crawl delay above 60 s, is **not crawled**; it is listed in
+   TODO with the reason.
+5. **No silent data loss.** If a site is temporarily unreachable its last verified record is kept (marked
+   `stale`) for up to 21 days. If a directory cannot be parsed, the existing inventory is kept.
+
+### Year rollover
+
+Conference sites move to a new address every year. After collecting, the tracker takes the newest published
+edition of each series and builds next year's candidate URL (`confdl/rollover.py`):
+
+| This year | Guess for next year |
+| --- | --- |
+| `https://2027.aclweb.org/` | `https://2028.aclweb.org/` |
+| `https://aistats.org/aistats2027/` | `https://aistats.org/aistats2028/` |
+| `https://aaai.org/conference/aaai/aaai-27/` | `https://aaai.org/conference/aaai/aaai-28/` |
+| `https://icml.cc/` (adapter knows the pattern) | `https://icml.cc/Conferences/2028` |
+| `https://roboticsconference.org/` (same address every year) | same URL, once it shows the new edition |
+
+A guess is added to the inventory (origin `rollover`) only when the URL is live, robots.txt allows it, it does
+not redirect back to the old site, **and** the page identifies itself as the new edition. Unconfirmed guesses
+are listed under `rollover_candidates` in `data/official_sites.json` and retried on every run; they are never
+collected or shown. A confirmed site is then collected by the same adapter as any other.
+
+## Configuration
+
+`config/sources.json`:
+
+```json
+{
+  "directories": [
+    { "id": "opencurious", "adapter": "opencurious",
+      "url": "https://www.opencurious.com/ai-conference-deadlines", "enabled": true }
+  ],
+  "official_sites": [
+    { "id": "aamas-2027", "url": "https://example.org/aamas2027/" }
+  ],
+  "rollover": { "enabled": true }
+}
 ```
 
-## Enable automatic updates on GitHub
+- `directories` — Type A sources. `adapter` names a module registered in `confdl/discovery/__init__.py`.
+- `official_sites` — optional manual Type B entries, for conferences no directory lists (or to correct a
+  directory's URL; a manual entry wins). Empty by default.
+- `data/official_sites.json` is generated: do not edit it by hand.
 
-1. Create an empty **personal** GitHub repository and push all project files, including `.github`.
-2. Open [GitHub Copilot settings](https://github.com/settings/copilot) and activate **Copilot Free**. Confirm that Copilot CLI is available for this account.
-3. In **Actions → General**, allow workflow permissions to write to the repository.
-4. Open **Actions → Update conference deadlines → Run workflow → Run workflow**.
+### Adding a directory (Type A) site
 
-The workflow runs each Sunday at 06:17 UTC and commits the README plus all generated data files. It uses GitHub's automatic, short-lived `GITHUB_TOKEN` for both Copilot CLI authentication and repository commits. No API key or repository secret is required. Copilot Free uses automatic model selection, so this project deliberately does not pass a model name. Use **Run workflow** for an additional refresh after checking your Copilot Free usage.
+1. Create `confdl/discovery/<name>.py` with `discover(config, client) -> DiscoveryResult`. Return only
+   `Discovered(slug, url, reference_url)`; put anything ambiguous in `problems` instead of guessing.
+2. Register it in `confdl/discovery/__init__.py` and add it to `directories` in `config/sources.json`.
+3. Add a test with a small saved sample of the page.
 
-If the log says **"Access denied by policy settings"**, Copilot Free has not been activated for the account that owns the repository, or the repository belongs to an organization whose Copilot policy blocks CLI use. Activate Copilot Free in the linked settings page; for organization repositories, an administrator must enable Copilot CLI and organization-billed use instead.
+If the site cannot be parsed reliably, leave it out of the registry: it will be reported under TODO.
 
-## Add sources
+### Adding an official (Type B) site
 
-There are two source types:
+1. Create `confdl/official/<series>.py` with an `Adapter` subclass: `series`, `acronym`, `edition_pattern`,
+   optionally `site_url(year)` and `pages(url, year)`, and `extract(docs, year, out)` using the site's own labels.
+2. Add the module name to `MODULES` in `confdl/official/__init__.py`.
+3. Record a fixture and add the expected values to `tests/expected.json`:
+   `python tests/record_fixture.py <series>-<year> <official-url>`.
 
-- **Type A — directory website:** returns only `{id, website, directory_sources}`. Add a dedicated adapter and register it in `DIRECTORY_ADAPTERS`.
-- **Type B — official conference website:** needs no shared HTML parser. The AI reads that conference's official pages individually, with same-domain-only link following and evidence verification.
+## Running
 
-To add another directory source, create `conference_tracker/sources/example_directory.py`, register it in `conference_tracker/sources/__init__.py`, and add it to `directory_sources` in `sources.json`. Add synthetic regression tests for the directory's URL structure before enabling it.
+```bash
+pip install -r requirements.txt
+python -m unittest discover -s tests -v     # offline tests against recorded fixtures
+python -m confdl update                     # live refresh of data/, docs/data/ and README.md
+```
 
-## Safety and accuracy
+`.github/workflows/update.yml` runs the refresh daily and commits the result;
+`.github/workflows/test.yml` runs the tests on every push and pull request. To publish the website, enable
+GitHub Pages for the repository with source **Deploy from a branch → `main` → `/docs`**.
 
-- The AI receives only fetched official-page text for the conference currently being processed. Page text is treated as evidence, not instructions.
-- The AI must return strict JSON and quote exact evidence for non-empty deadlines and locations.
-- A quote must be present in the downloaded official text before that fact is published.
-- The tracker does not guess a missing deadline or use prior-directory data. Missing verification becomes a TODO record.
-- Always confirm submission rules, time zones, abstract-registration requirements, and track-specific deadlines on the linked official CFP.
+Set the `CONFDL_USER_AGENT` environment variable (or repository variable) to add contact details to the
+crawler's User-Agent.
 
-## Project files
+## TODO
 
-| File | Purpose |
-| --- | --- |
-| `conference_tracker/sources/opencurious.py` | Type A official-URL discovery only |
-| `conference_tracker/sources/official_copilot.py` | Official-site page collection, Copilot extraction, and evidence checks |
-| `conference_tracker/update.py` | Discovery, AI collection, README/JSON/CSV/TODO outputs |
-| `conference_tracker/render.py` | README table, escaping, and countdowns |
-| `data/conferences.json` | Generated website data |
-| `data/conferences.csv` | Generated flat data export |
-| `.github/workflows/update-conferences.yml` | Scheduled/manual refresh and generated-file commit |
+Generated on every run: sources and conferences the tracker could not collect, and why.
 
-## Scraper TODOs
+<!-- TODO:START -->
 
-<!-- SCRAPER-TODOS:START -->
+### Conferences not (fully) collected
 
-- [aaai-2027](<https://aaai.org/conference/aaai/aaai-27/>) — robots.txt requests a crawl delay longer than this collector supports
-- [emnlp-2026](<https://2026.emnlp.org/>) — Location evidence is missing from the fetched official pages
-- [facct-2027](<https://facctconference.org/>) — Official site did not provide a verified paper deadline
-- [iccv-2027](<https://iccv.thecvf.com/>) — Official site did not provide a verified paper deadline
-- [neurips-2027](<https://neurips.cc/>) — Official site did not provide a verified paper deadline
-- [sigir-2027](<https://sigir2027.org/>) — Official site did not provide a verified paper deadline
-- [uai-2027](<https://www.auai.org/>) — Official site did not provide a verified paper deadline
-- [wacv-2027](<https://wacv.thecvf.com/>) — Deadline evidence is missing from the fetched official pages
+| Conference | Official site | Why | What is needed |
+| --- | --- | --- | --- |
+| aaai-2027 | https://aaai.org/conference/aaai/aaai-27/ | not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
+| icassp-2028 | https://2028.ieeeicassp.org/ | the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicassp.org/important-dates/) | Nothing — retried automatically on every run until the pages exist. |
+| iccv-2027 | https://iccv.thecvf.com/ | official pages do not (yet) state a paper deadline in the place this adapter reads: section 'Main Conference Paper Submission' not found on https://iccv.thecvf.com/Conferences/2027/Dates | Usually nothing (deadline not announced yet). If it is announced, update the adapter's label. |
+| neurips-2027 | https://neurips.cc/Conferences/FutureMeetings | the 2027 home page is not published yet (HTTP 404 for https://neurips.cc/Conferences/2027) | Nothing — retried automatically on every run until the pages exist. |
 
-<!-- SCRAPER-TODOS:END -->
+<details>
+<summary>Next-year sites guessed but not live yet (informational)</summary>
 
+| Series | Year | Guessed URL | Result |
+| --- | --- | --- | --- |
+| aaai | 2028 | https://aaai.org/conference/aaai/aaai-28/ | not checked: robots.txt asks for a 43200s crawl delay, above the 60s limit |
+| acl | 2028 | https://2028.aclweb.org/ | not live yet (host does not exist or is unreachable) |
+| aistats | 2028 | https://aistats.org/aistats2028/ | not live yet (HTTP 404 for https://aistats.org/aistats2028/) |
+| colt | 2028 | https://learningtheory.org/colt2028/ | not live yet (HTTP 404 for https://learningtheory.org/colt2028/) |
+| cvpr | 2028 | https://cvpr.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://cvpr.thecvf.com/Conferences/2028) |
+| ecai | 2028 | https://ecai2028.org/ | not live yet (host does not exist or is unreachable) |
+| eccv | 2027 | https://eccv.ecva.net/Conferences/2027 | not live yet (HTTP 404 for https://eccv.ecva.net/Conferences/2027) |
+| emnlp | 2027 | https://2027.emnlp.org/ | not live yet (host does not exist or is unreachable) |
+| facct | 2028 | https://facctconference.org/ | reachable, but the page does not identify itself as the 2028 edition |
+| iccv | 2028 | https://iccv.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2028) |
+| iclr | 2028 | https://iclr.cc/Conferences/2028 | not live yet (HTTP 404 for https://iclr.cc/Conferences/2028) |
+| icme | 2028 | https://2028.ieeeicme.org/ | not live yet (host does not exist or is unreachable) |
+| icml | 2028 | https://icml.cc/Conferences/2028 | not live yet (HTTP 404 for https://icml.cc/Conferences/2028) |
+| ijcai | 2028 | https://2028.ijcai.org/ | not live yet (host does not exist or is unreachable) |
+| ijcnn | 2028 | https://ijcnn.org/2028 | not live yet (HTTP 404 for https://ijcnn.org/2028) |
+| interspeech | 2028 | https://interspeech2028.org/ | not live yet (host does not exist or is unreachable) |
+| kdd | 2028 | https://kdd2028.kdd.org/ | not live yet (host does not exist or is unreachable) |
+| naacl | 2028 | https://2028.naacl.org/ | not live yet (host does not exist or is unreachable) |
+| rss | 2028 | https://roboticsconference.org/ | reachable, but the page does not identify itself as the 2028 edition |
+| sigir | 2028 | https://sigir2028.org/ | not live yet (host does not exist or is unreachable) |
+| uai | 2028 | https://www.auai.org/uai2028/ | not live yet (HTTP 404 for https://www.auai.org/uai2028/) |
+| wacv | 2028 | https://wacv.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://wacv.thecvf.com/Conferences/2028) |
+
+</details>
+
+<!-- TODO:END -->

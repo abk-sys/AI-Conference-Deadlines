@@ -1,0 +1,403 @@
+{
+ "acl-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-01-04",
+    "ARR submission deadline"
+   ]
+  ],
+  "location": "Kyoto, Japan",
+  "conference_dates": "August 17–22, 2027",
+  "conference_start": "2027-08-17",
+  "conference_end": "2027-08-22"
+ },
+ "aistats-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-09-29",
+    "Abstract submission deadline:"
+   ],
+   [
+    "paper",
+    "2026-10-06",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Montréal, Canada",
+  "conference_dates": "May 3, 2027 - May 6, 2027",
+  "conference_start": "2027-05-03",
+  "conference_end": "2027-05-06"
+ },
+ "colt-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-01-29",
+    "Submission deadline"
+   ]
+  ],
+  "location": "Tokyo, JAPAN",
+  "conference_dates": "June 28 to July 2",
+  "conference_start": "2027-06-28",
+  "conference_end": "2027-07-02"
+ },
+ "cvpr-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-11-10",
+    "Paper Registration Deadline"
+   ],
+   [
+    "paper",
+    "2026-11-16",
+    "Submission Deadline"
+   ]
+  ],
+  "location": "Seattle WA",
+  "conference_dates": "June 20–24, 2027",
+  "conference_start": "2027-06-20",
+  "conference_end": "2027-06-24"
+ },
+ "ecai-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2027-04-26",
+    "Main Track abstract submission"
+   ],
+   [
+    "paper",
+    "2027-04-30",
+    "Main Track full paper submission"
+   ]
+  ],
+  "location": "Athens, Greece",
+  "conference_dates": "2–7 October 2027",
+  "conference_start": "2027-10-02",
+  "conference_end": "2027-10-07"
+ },
+ "eccv-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-02-26",
+    "Paper registration deadline"
+   ],
+   [
+    "paper",
+    "2026-03-05",
+    "Main Conference Submission Deadline"
+   ]
+  ],
+  "location": "Malmö, Sweden",
+  "conference_dates": "September 8 – 12th, 2026",
+  "conference_start": "2026-09-08",
+  "conference_end": "2026-09-12"
+ },
+ "emnlp-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "paper",
+    "2026-05-25",
+    "ARR submission deadline (long & short papers)"
+   ]
+  ],
+  "location": "Budapest, Hungary",
+  "conference_dates": "October 24 - 29, 2026",
+  "conference_start": "2026-10-24",
+  "conference_end": "2026-10-29"
+ },
+ "facct-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-10-27",
+    "Abstract submission deadline:"
+   ],
+   [
+    "paper",
+    "2026-11-03",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Hilton Porto Gaia, Vila Nova de Gaia, Portugal",
+  "conference_dates": "June 21–24, 2027",
+  "conference_start": "2027-06-21",
+  "conference_end": "2027-06-24"
+ },
+ "icassp-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-09-23",
+    "Full Paper Submission Deadline"
+   ]
+  ],
+  "location": "Toronto, Canada",
+  "conference_dates": "16-21 May 2027",
+  "conference_start": "2027-05-16",
+  "conference_end": "2027-05-21"
+ },
+ "iccv-2027": {
+  "edition": 2027,
+  "deadlines": [],
+  "location": "Hong Kong Convention and Expo Center",
+  "conference_dates": "October 3–7, 2027",
+  "conference_start": "2027-10-03",
+  "conference_end": "2027-10-07"
+ },
+ "iclr-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-09-18",
+    "Abstract Deadline"
+   ],
+   [
+    "paper",
+    "2026-09-25",
+    "Paper Deadline"
+   ]
+  ],
+  "location": "California",
+  "conference_dates": "April 26-30, 2027",
+  "conference_start": "2027-04-26",
+  "conference_end": "2027-04-30"
+ },
+ "icme-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-12-30",
+    "Regular Paper Submission Deadline"
+   ]
+  ],
+  "location": "Xiamen, China",
+  "conference_dates": "July 13-17, 2027",
+  "conference_start": "2027-07-13",
+  "conference_end": "2027-07-17"
+ },
+ "icml-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2027-01-14",
+    "Abstract Submission Deadline"
+   ],
+   [
+    "paper",
+    "2027-01-22",
+    "Full Paper Submission Deadline"
+   ]
+  ],
+  "location": "Rio de Janeiro, Brazil",
+  "conference_dates": "July 31 – August 6, 2027",
+  "conference_start": "2027-07-31",
+  "conference_end": "2027-08-06"
+ },
+ "ijcai-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2027-01-04",
+    "Abstract submission deadline:"
+   ],
+   [
+    "paper",
+    "2027-01-11",
+    "Full paper submission deadline:"
+   ]
+  ],
+  "location": "Kyoto, Japan",
+  "conference_dates": "August 7 to 13, 2027",
+  "conference_start": "2027-08-07",
+  "conference_end": "2027-08-13"
+ },
+ "ijcnn-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-01-31",
+    "Regular Papers Deadline"
+   ]
+  ],
+  "location": "Cape Town, South Africa",
+  "conference_dates": "June 14 - 18, 2027",
+  "conference_start": "2027-06-14",
+  "conference_end": "2027-06-18"
+ },
+ "interspeech-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-02-09",
+    "Paper submission deadline"
+   ]
+  ],
+  "location": "São Paulo, Brazil",
+  "conference_dates": "29 August – 2 September 2027",
+  "conference_start": "2027-08-29",
+  "conference_end": "2027-09-02"
+ },
+ "kdd-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-07-19",
+    "Research Track First Cycle: Abstract Deadline"
+   ],
+   [
+    "paper",
+    "2026-07-26",
+    "Research Track First Cycle: Paper Deadline"
+   ],
+   [
+    "abstract",
+    "2027-01-18",
+    "Research Track Second Cycle: Abstract Deadline"
+   ],
+   [
+    "paper",
+    "2027-01-25",
+    "Research Track Second Cycle: Paper Deadline"
+   ]
+  ],
+  "location": "San Jose, United States",
+  "conference_dates": "August 1–5, 2027",
+  "conference_start": "2027-08-01",
+  "conference_end": "2027-08-05"
+ },
+ "naacl-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-10-12",
+    "Main submission deadline (ARR)"
+   ]
+  ],
+  "location": "San Francisco, California",
+  "conference_dates": "June 1 - 5, 2027",
+  "conference_start": "2027-06-01",
+  "conference_end": "2027-06-05"
+ },
+ "neurips-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-05-04",
+    "Paper Abstract Submission Deadline"
+   ],
+   [
+    "paper",
+    "2026-05-06",
+    "Full Paper Submission Deadline"
+   ]
+  ],
+  "location": "Sydney",
+  "conference_dates": "Dec 6 - 12",
+  "conference_start": "2026-12-06",
+  "conference_end": "2026-12-12"
+ },
+ "rss-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-12-04",
+    "Extended Abstract submission deadline"
+   ],
+   [
+    "paper",
+    "2027-04-16",
+    "Final paper submission deadline"
+   ]
+  ],
+  "location": "Athens, Greece",
+  "conference_dates": "July 6–11, 2027",
+  "conference_start": "2027-07-06",
+  "conference_end": "2027-07-11"
+ },
+ "sigir-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2027-01-14",
+    "Full paper abstract submission"
+   ],
+   [
+    "paper",
+    "2027-01-21",
+    "Full paper submission"
+   ]
+  ],
+  "location": "San Jose, California, USA",
+  "conference_dates": "July 19-24, 2027",
+  "conference_start": "2027-07-19",
+  "conference_end": "2027-07-24"
+ },
+ "uai-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-02-26",
+    "Paper submission deadline (incl. supp. material)"
+   ]
+  ],
+  "location": "Toronto, Canada",
+  "conference_dates": "16 – 20 August, 2027",
+  "conference_start": "2027-08-16",
+  "conference_end": "2027-08-20"
+ },
+ "wacv-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-06-19",
+    "Round 1 Paper Registration Deadline"
+   ],
+   [
+    "paper",
+    "2026-06-26",
+    "Round 1 Paper Submission Deadline"
+   ],
+   [
+    "abstract",
+    "2026-08-21",
+    "Round 2 New Paper Registration"
+   ],
+   [
+    "paper",
+    "2026-08-28",
+    "Round 2 Paper Submissions"
+   ]
+  ],
+  "location": "Disney Springs, Buena Vista, FL",
+  "conference_dates": "Monday, Jan 4 through Friday, Jan 8, 2027",
+  "conference_start": "2027-01-04",
+  "conference_end": "2027-01-08"
+ }
+}

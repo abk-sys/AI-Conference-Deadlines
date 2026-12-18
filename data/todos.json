@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-18T06:46:22Z",
+  "todos": [
+    {
+      "scope": "conference",
+      "id": "aaai-2027",
+      "kind": "robots",
+      "url": "https://aaai.org/conference/aaai/aaai-27/",
+      "reason": "not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means"
+    },
+    {
+      "scope": "conference",
+      "id": "icassp-2028",
+      "kind": "not-published",
+      "url": "https://2028.ieeeicassp.org/",
+      "reason": "the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicassp.org/important-dates/)"
+    },
+    {
+      "scope": "conference",
+      "id": "iccv-2027",
+      "kind": "no-deadline",
+      "url": "https://iccv.thecvf.com/",
+      "reason": "official pages do not (yet) state a paper deadline in the place this adapter reads: section 'Main Conference Paper Submission' not found on https://iccv.thecvf.com/Conferences/2027/Dates"
+    },
+    {
+      "scope": "conference",
+      "id": "neurips-2027",
+      "kind": "not-published",
+      "url": "https://neurips.cc/Conferences/FutureMeetings",
+      "reason": "the 2027 home page is not published yet (HTTP 404 for https://neurips.cc/Conferences/2027)"
+    }
+  ]
+}

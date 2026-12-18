@@ -1,134 +1,326 @@
+import datetime as dt
+import io
 import json
-import tempfile
 import unittest
-from datetime import datetime, timezone
-from pathlib import Path
-from unittest.mock import patch
+import urllib.error
 
-from conference_tracker.render import render, validate
-from conference_tracker.sources.official_copilot import CopilotExtractor, ExtractionError, fetch as fetch_official, verify
-from conference_tracker.sources.opencurious import fetch as discover_opencurious
-from conference_tracker.update import collect, csv_export, update
+from helpers import FIXTURES, ROOT, FakeClient, as_html, fixture, fixture_docs
 
-DIRECTORY = 'https://directory.example/conferences'
-ASSET = 'https://directory.example/_next/static/app.js'
-OFFICIAL = 'https://conf.example/'
-CFP = 'https://conf.example/cfp'
-CONFIG = {'directory_sources': [{'id': 'directory', 'adapter': 'opencurious_directory', 'url': DIRECTORY}]}
+from confdl import render
+from confdl.dates import parse_date, parse_range
+from confdl.discovery import opencurious, split_slug
+from confdl.http import CrawlRefused, PoliteClient, Unreachable
+from confdl.official import ADAPTERS
+from confdl.official.base import Doc, Evidence
+from confdl.pipeline import collect_site, run, verify
+from confdl.rollover import bump_year, probe
 
-
-def directory_html():
-    index = {'@graph': [{'@type': 'ItemList', '@id': DIRECTORY + '/#deadlines', 'numberOfItems': 1, 'itemListElement': [{'url': DIRECTORY + '/test-2027'}]}]}
-    return '<script type="application/ld+json">' + json.dumps(index) + '</script><script src="/_next/static/app.js"></script>'
+D = dt.date
+EXPECTED = json.loads((ROOT / "tests/expected.json").read_text(encoding="utf-8"))
+TODAY = D(2026, 12, 18)
 
 
-def directory_asset():
-    return 'let records=[{name:"ignored",slug:"test-2027",website:"https://conf.example/",deadline:"2099-01-01",location:"must not leak"}];'
+class Dates(unittest.TestCase):
+    def test_single_dates(self):
+        for text, want in [
+            ("January 4, 2027", D(2027, 1, 4)),
+            ("Jan 14 '27 (Anywhere on Earth)", D(2027, 1, 14)),
+            ("Mar 05 '26 10:00 PM UTC", D(2026, 3, 5)),
+            ("Friday, 30 April 2027", D(2027, 4, 30)),
+            ("February 26th, 2027 (23:59 Anywhere on Earth, AoE)", D(2027, 2, 26)),
+            ("09 Feb 2027", D(2027, 2, 9)),
+            ("Paper Deadline: January 25, 2027", D(2027, 1, 25)),
+        ]:
+            self.assertEqual(parse_date(text), want, text)
+
+    def test_refuses_ambiguous_or_incomplete(self):
+        self.assertIsNone(parse_date("January 29, Anywhere on Earth"))           # no year
+        self.assertEqual(parse_date("January 29, Anywhere on Earth", 2027), D(2027, 1, 29))
+        self.assertIsNone(parse_date("April 23rd - May 7th, 2027"))              # a range, not a date
+        self.assertIsNone(parse_date("16 – 20 August, 2027"))
+        self.assertIsNone(parse_date("August 7 to 13, 2027"))
+        self.assertIsNone(parse_date("May 3, 2027 - May 6, 2027"))
+        self.assertIsNone(parse_date("TBD"))
+        self.assertIsNone(parse_date("February 30, 2027"))
+
+    def test_ranges(self):
+        for text, want in [
+            ("August 17–22, 2027", (D(2027, 8, 17), D(2027, 8, 22))),
+            ("July 31 – August 6, 2027", (D(2027, 7, 31), D(2027, 8, 6))),
+            ("16-21 May 2027", (D(2027, 5, 16), D(2027, 5, 21))),
+            ("29 August – 2 September 2027", (D(2027, 8, 29), D(2027, 9, 2))),
+            ("Monday, Jan 4 through Friday, Jan 8, 2027", (D(2027, 1, 4), D(2027, 1, 8))),
+            ("May 3, 2027 - May 6, 2027", (D(2027, 5, 3), D(2027, 5, 6))),
+            ("September 8 – 12th, 2026", (D(2026, 9, 8), D(2026, 9, 12))),
+            ("16 – 20 August, 2027", (D(2027, 8, 16), D(2027, 8, 20))),
+        ]:
+            self.assertEqual(parse_range(text), want, text)
+        self.assertEqual(parse_range("June 28 to July 2", 2027), (D(2027, 6, 28), D(2027, 7, 2)))
+        self.assertIsNone(parse_range("June 28 to July 2"))
+        self.assertIsNone(parse_range("ICME 2027"))
 
 
-class FakeClient:
-    def __init__(self):
-        self.requests = []
+class OfficialAdapters(unittest.TestCase):
+    """Each adapter against the recorded text of its own official site."""
 
-    def get(self, url):
-        self.requests.append(url)
-        pages = {
-            DIRECTORY: directory_html(), ASSET: directory_asset(),
-            OFFICIAL: '<h1>Test Conference 2027</h1><a href="/cfp">Call for Papers</a>',
-            CFP: 'Test Conference 2027. Abstract deadline: 2026-10-01. Paper deadline: 2026-10-08. The conference will be held in Test City, Testland.',
-        }
-        return pages[url]
+    def test_every_adapter_has_a_fixture(self):
+        covered = {p.stem.rsplit("-", 1)[0] for p in FIXTURES.glob("*.json")}
+        self.assertEqual(set(ADAPTERS), covered)
 
+    def test_fixtures(self):
+        for slug, want in EXPECTED.items():
+            with self.subTest(slug):
+                series, year = split_slug(slug)
+                docs = fixture_docs(slug)
+                ext = ADAPTERS[series].run(docs, year)
+                self.assertEqual(verify(ext, docs), [])
+                got = {
+                    "edition": ext.edition,
+                    "deadlines": [[d.kind, d.date.isoformat(), d.label]
+                                  for d in sorted(ext.deadlines, key=lambda d: (d.date, d.kind))],
+                    "location": ext.location and ext.location.value,
+                    "conference_dates": ext.dates and ext.dates.value,
+                    "conference_start": ext.start and ext.start.isoformat(),
+                    "conference_end": ext.end and ext.end.isoformat(),
+                }
+                self.assertEqual(got, want)
 
-class FakeExtractor:
-    def extract(self, conference_id, website, pages):
-        self.called_with = (conference_id, website, [page.source for page in pages])
-        return {
-            'name': 'TEST 2027', 'full_name': 'Test Conference', 'fields': ['ML'],
-            'deadline': '2026-10-08', 'abstract_deadline': '2026-10-01',
-            'location': 'Test City, Testland', 'conference_dates': None, 'dates_url': CFP,
-            'name_evidence': 'Test Conference 2027', 'deadline_evidence': 'Paper deadline: 2026-10-08',
-            'location_evidence': 'held in Test City, Testland',
-        }
+    def test_missing_label_yields_nothing_not_a_guess(self):
+        docs = fixture_docs("icml-2027")
+        docs["dates"].lines = [ln.replace("Full Paper Submission Deadline", "Paper Due") for ln in docs["dates"].lines]
+        ext = ADAPTERS["icml"].run(docs, 2027)
+        self.assertEqual([d for d in ext.deadlines if d.kind == "paper"], [])
+        self.assertTrue(any("Full Paper Submission Deadline" in n for n in ext.notes))
 
+    def test_adapters_stay_on_their_own_site_and_within_page_budget(self):
+        for slug in EXPECTED:
+            series, year = split_slug(slug)
+            specs = ADAPTERS[series].pages(fixture(slug)["url"], year)
+            self.assertLessEqual(len(specs), 4, slug)
+            self.assertEqual(len({s.url.split("/")[2] for s in specs}), 1, slug)
 
-class TrackerTests(unittest.TestCase):
-    def test_directory_discovers_only_official_urls(self):
-        entries = discover_opencurious(CONFIG['directory_sources'][0], FakeClient())
-        self.assertEqual(entries[0]['id'], 'test-2027')
-        self.assertEqual(entries[0]['website'], OFFICIAL)
-        self.assertNotIn('deadline', entries[0])
-        self.assertNotIn('location', entries[0])
-
-    def test_ai_extracts_from_official_pages_only(self):
-        entry = discover_opencurious(CONFIG['directory_sources'][0], FakeClient())[0]
-        extractor, client = FakeExtractor(), FakeClient()
-        row = fetch_official(entry, client, extractor)
-        self.assertEqual(row['deadline'], '2026-10-08')
-        self.assertEqual(row['location'], 'Test City, Testland')
-        self.assertEqual(extractor.called_with[2], [OFFICIAL, CFP])
-        self.assertIn('official_pages', row['sources'][0])
-        validate(row)
-
-    def test_ai_evidence_must_exist_in_fetched_official_text(self):
-        pages = [type('Page', (), {'text': 'Paper deadline: 2026-10-08', 'source': OFFICIAL})()]
-        facts = FakeExtractor().extract('test-2027', OFFICIAL, pages)
-        facts['deadline_evidence'] = 'invented deadline'
-        with self.assertRaises(ExtractionError):
-            verify(facts, pages)
-
-    def test_copilot_cli_is_used_without_an_external_api_key(self):
-        pages = [type('Page', (), {'text': 'Test Conference 2027. Paper deadline: 2026-10-08. held in Test City, Testland.', 'source': OFFICIAL})()]
-        facts = {
-            'name': 'TEST 2027', 'full_name': 'Test Conference', 'fields': ['ML'],
-            'deadline': '2026-10-08', 'abstract_deadline': None, 'location': 'Test City, Testland',
-            'conference_dates': None, 'dates_url': OFFICIAL, 'name_evidence': 'Test Conference 2027',
-            'deadline_evidence': 'Paper deadline: 2026-10-08', 'location_evidence': 'held in Test City, Testland',
-        }
-        completed = type('Result', (), {'returncode': 0, 'stdout': json.dumps(facts), 'stderr': ''})()
-        with patch('conference_tracker.sources.official_copilot.subprocess.run', return_value=completed) as run:
-            result = CopilotExtractor().extract('test-2027', OFFICIAL, pages)
-        self.assertEqual(result['deadline'], '2026-10-08')
-        command = run.call_args.args[0]
-        self.assertEqual(command[0], 'copilot')
-        self.assertIn('--no-ask-user', command)
-        self.assertNotIn('--model', command)
-
-    def test_failed_ai_record_becomes_todo_not_table_data(self):
-        bad = FakeExtractor()
-        bad.extract = lambda *args: (_ for _ in ()).throw(ExtractionError('no verified deadline'))
-        rows, websites, todos = collect(CONFIG, FakeClient(), bad)
-        self.assertEqual(rows, [])
-        self.assertEqual(websites[0]['website'], OFFICIAL)
-        self.assertEqual(todos[0]['description'], 'no verified deadline')
-
-    def test_csv_is_website_usable_flat_export(self):
-        row = fetch_official(discover_opencurious(CONFIG['directory_sources'][0], FakeClient())[0], FakeClient(), FakeExtractor())
-        export = csv_export([row])
-        self.assertIn('evidence_deadline', export)
-        self.assertIn('TEST 2027', export)
-
-    def test_end_to_end_outputs_readme_json_csv_inventory_and_todos(self):
-        with tempfile.TemporaryDirectory() as folder:
-            root = Path(folder)
-            (root / 'data').mkdir()
-            (root / 'sources.json').write_text(json.dumps(CONFIG))
-            (root / 'README.md').write_text('# Test\n<!-- CONFERENCES:START -->old<!-- CONFERENCES:END -->\n<!-- SCRAPER-TODOS:START -->old<!-- SCRAPER-TODOS:END -->')
-            rows, todos = update(root=root, client=FakeClient(), extractor=FakeExtractor(), now=datetime(2026, 10, 10, tzinfo=timezone.utc))
-            self.assertEqual(len(rows), 1)
-            self.assertEqual(todos, [])
-            self.assertEqual(json.loads((root / 'data/conferences.json').read_text())['collection_method'], 'official-site-copilot')
-            self.assertTrue((root / 'data/conferences.csv').read_text().startswith('id,name'))
-            self.assertEqual(json.loads((root / 'data/conference_websites.json').read_text())['websites'][0]['website'], OFFICIAL)
-            self.assertEqual(json.loads((root / 'data/scraper_todos.json').read_text())['todos'], [])
-            self.assertIn('TEST 2027', (root / 'README.md').read_text())
-
-    def test_readme_does_not_claim_directory_fields_are_sources(self):
-        row = fetch_official(discover_opencurious(CONFIG['directory_sources'][0], FakeClient())[0], FakeClient(), FakeExtractor())
-        output = render([row], datetime(2026, 1, 1, tzinfo=timezone.utc))
-        self.assertIn('official-site-copilot', output)
-        self.assertNotIn('directory', output)
+    def test_verify_drops_facts_without_real_evidence(self):
+        docs = fixture_docs("acl-2027")
+        ext = ADAPTERS["acl"].run(docs, 2027)
+        ext.deadlines[0].evidence = [Evidence(docs["home"].url, "ARR submission deadline January 5, 2027")]
+        ext.location.evidence = [Evidence("https://directory.example/acl", "Kyoto, Japan")]
+        problems = verify(ext, docs)
+        self.assertEqual(len(problems), 2)
+        self.assertEqual(ext.deadlines, [])
+        self.assertIsNone(ext.location)
 
 
-if __name__ == '__main__':
+LIST = """<html><head><script type="application/ld+json">{"@graph":[
+ {"@type":"ItemList","@id":"https://dir.example/list/#deadlines","numberOfItems":3,"itemListElement":[
+  {"@type":"ListItem","name":"ICML 2027 paper submission deadline","url":"https://dir.example/list/icml-2027"},
+  {"@type":"ListItem","url":"https://dir.example/list/uai-2027"},
+  {"@type":"ListItem","url":"https://dir.example/list/vague-2027"}]}]}</script></head></html>"""
+DETAIL_EVENT = """<html><script type="application/ld+json">{"@type":"Event","name":"ICML 2027",
+ "url":"https://icml.cc/","startDate":"2031-01-01","location":{"name":"Wrongtown"}}</script>
+ <a href="https://icml.cc/Conferences/2027/Dates">Official ICML 2027 call for papers</a></html>"""
+DETAIL_LINK = """<html><a href="https://www.auai.org/">Official UAI site</a>
+ <a href="https://www.linkedin.com/x">LinkedIn</a><a href="/list">Back</a></html>"""
+DETAIL_VAGUE = """<html><a href="https://a.example/">Official site</a><a href="https://b.example/">Official mirror</a></html>"""
+
+
+class Discovery(unittest.TestCase):
+    def setUp(self):
+        self.client = FakeClient({
+            "https://dir.example/list": LIST, "https://dir.example/list/icml-2027": DETAIL_EVENT,
+            "https://dir.example/list/uai-2027": DETAIL_LINK, "https://dir.example/list/vague-2027": DETAIL_VAGUE})
+
+    def test_only_slug_and_official_url_are_taken(self):
+        res = opencurious.discover({"id": "oc", "url": "https://dir.example/list"}, self.client)
+        self.assertEqual([(s.slug, s.url) for s in res.sites],
+                         [("icml-2027", "https://icml.cc/"), ("uai-2027", "https://www.auai.org/")])
+        self.assertEqual(set(vars(res.sites[0])), {"slug", "url", "reference_url"})
+
+    def test_ambiguous_entry_is_reported_not_guessed(self):
+        res = opencurious.discover({"id": "oc", "url": "https://dir.example/list"}, self.client)
+        self.assertEqual(len(res.problems), 1)
+        self.assertIn("vague-2027", res.problems[0])
+
+    def test_changed_layout_fails_loudly(self):
+        self.client.pages["https://dir.example/list"] = "<html><body>redesigned</body></html>"
+        with self.assertRaises(ValueError):
+            opencurious.discover({"id": "oc", "url": "https://dir.example/list"}, self.client)
+
+    def test_slugs(self):
+        self.assertEqual(split_slug("icml-2027"), ("icml", 2027))
+        self.assertIsNone(split_slug("icml"))
+
+
+class Rollover(unittest.TestCase):
+    def test_bump_year(self):
+        for url, want in [
+            ("https://2027.aclweb.org/", "https://2028.aclweb.org/"),
+            ("https://aistats.org/aistats2027/", "https://aistats.org/aistats2028/"),
+            ("https://aaai.org/conference/aaai/aaai-27/", "https://aaai.org/conference/aaai/aaai-28/"),
+            ("https://ijcnn.org/2027", "https://ijcnn.org/2028"),
+            ("https://roboticsconference.org/", "https://roboticsconference.org/"),
+            ("https://127.org/a27b", "https://127.org/a27b"),
+        ]:
+            self.assertEqual(bump_year(url, 2027), want)
+
+    def test_live_only_when_page_identifies_new_edition(self):
+        new = as_html(["ICASSP 2028", "28 May - 02 June 2028, Tokyo, Japan"])
+        res = probe("icassp", 2027, "https://2027.ieeeicassp.org/", FakeClient({"https://2028.ieeeicassp.org/": new}))
+        self.assertEqual((res["status"], res["url"], res["year"]), ("live", "https://2028.ieeeicassp.org/", 2028))
+        parked = as_html(["ICASSP 2027", "Welcome"])
+        res = probe("icassp", 2027, "https://2027.ieeeicassp.org/", FakeClient({"https://2028.ieeeicassp.org/": parked}))
+        self.assertEqual(res["status"], "pending")
+
+    def test_missing_or_disallowed_candidate_stays_pending(self):
+        self.assertEqual(probe("acl", 2027, "https://2027.aclweb.org/", FakeClient())["status"], "pending")
+        refused = FakeClient(refuse={"https://2028.aclweb.org/": "robots.txt disallows /"})
+        res = probe("acl", 2027, "https://2027.aclweb.org/", refused)
+        self.assertEqual(res["status"], "pending")
+        self.assertEqual(refused.requested, [])
+
+    def test_platform_sites_use_the_adapters_year_pattern(self):
+        client = FakeClient({"https://icml.cc/Conferences/2028": as_html(["ICML 2028"])})
+        self.assertEqual(probe("icml", 2027, "https://icml.cc/", client)["status"], "live")
+
+
+class _Resp(io.BytesIO):
+    def __init__(self, body, url):
+        super().__init__(body.encode())
+        self.status, self._url = 200, url
+        import email.message
+        self.headers = email.message.Message()
+
+    def geturl(self):
+        return self._url
+
+
+class _Opener:
+    def __init__(self, robots):
+        self.robots, self.opened = robots, []
+
+    def open(self, req, timeout=None):
+        url = req.full_url
+        self.opened.append(url)
+        if url.endswith("/robots.txt"):
+            if isinstance(self.robots, Exception):
+                raise self.robots
+            return _Resp(self.robots, url)
+        return _Resp("<html>ok</html>", url)
+
+
+class Politeness(unittest.TestCase):
+    def client(self, robots):
+        self.opener = _Opener(robots)
+        self.slept = []
+        return PoliteClient(opener=self.opener, sleep=self.slept.append)
+
+    def test_disallowed_path_is_never_requested(self):
+        c = self.client("User-agent: *\nDisallow: /private/\n")
+        with self.assertRaises(CrawlRefused):
+            c.get("https://x.example/private/dates")
+        self.assertEqual(self.opener.opened, ["https://x.example/robots.txt"])
+        self.assertEqual(c.get("https://x.example/cfp").html, "<html>ok</html>")
+
+    def test_excessive_crawl_delay_refused(self):
+        c = self.client("User-agent: *\nCrawl-delay: 43200\n")
+        with self.assertRaises(CrawlRefused):
+            c.get("https://x.example/")
+        self.assertEqual(self.opener.opened, ["https://x.example/robots.txt"])
+
+    def test_crawl_delay_is_waited(self):
+        c = self.client("User-agent: *\nCrawl-delay: 7\n")
+        c.get("https://x.example/a")
+        c.get("https://x.example/b")
+        self.assertTrue(self.slept and 6 < self.slept[-1] <= 7)
+
+    def test_restricted_or_broken_robots_means_no_crawl(self):
+        for code in (403, 500):
+            c = self.client(urllib.error.HTTPError("u", code, "x", None, None))
+            with self.assertRaises(CrawlRefused):
+                c.get("https://x.example/")
+        c = self.client(urllib.error.HTTPError("u", 404, "x", None, None))   # no robots.txt: allowed
+        self.assertEqual(c.get("https://x.example/").status, 200)
+        c = self.client(urllib.error.URLError("dns"))
+        with self.assertRaises(Unreachable):
+            c.get("https://x.example/")
+
+
+class Pipeline(unittest.TestCase):
+    CONFIG = {"directories": [], "rollover": {"enabled": True},
+              "official_sites": [{"id": "icml-2027", "url": "https://icml.cc/"},
+                                 {"id": "iccv-2027", "url": "https://iccv.thecvf.com/"},
+                                 {"id": "aaai-2027", "url": "https://aaai.org/conference/aaai/aaai-27/"},
+                                 {"id": "neurips-2027", "url": "https://neurips.cc/"},
+                                 {"id": "newconf-2027", "url": "https://newconf.example/"}]}
+
+    def client(self):
+        c = FakeClient(refuse={"https://aaai.org/": "robots.txt asks for a 43200s crawl delay"})
+        c.pages["https://newconf.example/"] = as_html(["NewConf 2027", "Deadline: January 1, 2027"])
+        return c.add_fixture("icml-2027").add_fixture("iccv-2027")
+
+    def test_run(self):
+        out = run(self.CONFIG, [], [], self.client(), TODAY)
+        self.assertEqual([r["id"] for r in out["records"]], ["icml-2027"])
+        rec = out["records"][0]
+        self.assertEqual((rec["deadline"], rec["abstract_deadline"], rec["location"]),
+                         ("2027-01-22", "2027-01-14", "Rio de Janeiro, Brazil"))
+        self.assertTrue(all(e["url"].startswith("https://icml.cc/") for d in rec["deadlines"] for e in d["evidence"]))
+        kinds = {t["id"]: t["kind"] for t in out["todos"]}
+        self.assertEqual(kinds, {"aaai-2027": "robots", "iccv-2027": "no-deadline",
+                                 "neurips-2027": "not-published", "newconf-2027": "no-adapter"})
+        self.assertEqual({r["status"] for r in out["rollover"]}, {"pending"})
+
+    def test_robots_refusal_makes_no_page_request(self):
+        c = self.client()
+        run(self.CONFIG, [], [], c, TODAY)
+        self.assertFalse([u for u in c.requested if "aaai.org" in u])
+
+    def test_rollover_site_is_added_and_collected(self):
+        c = self.client()
+        for p in fixture("icml-2027")["pages"].values():
+            c.pages[p["url"].replace("2027", "2028")] = as_html(
+                [ln.replace("2027", "2028").replace("'27", "'28") for ln in p["lines"]])
+        out = run(self.CONFIG, [], [], c, TODAY)
+        site = next(s for s in out["sites"] if s["id"] == "icml-2028")
+        self.assertEqual((site["origin"], site["guessed_from"], site["url"]),
+                         ("rollover", "icml-2027", "https://icml.cc/Conferences/2028"))
+        self.assertIn("2028-01-22", [r["deadline"] for r in out["records"]])
+
+    def test_edition_mismatch_is_not_published(self):
+        c = FakeClient().add_fixture("rss-2027")
+        site = {"id": "rss-2028", "series": "rss", "year": 2028, "url": "https://roboticsconference.org/", "origin": "manual"}
+        record, todo, _ = collect_site(site, c, TODAY)
+        self.assertIsNone(record)
+        self.assertEqual(todo["kind"], "edition")
+
+    def test_transient_failure_keeps_last_record_as_stale(self):
+        first = run(self.CONFIG, [], [], self.client(), TODAY)
+        c = self.client()
+        real_get = c.get
+
+        def flaky(url):
+            if "icml.cc" in url:
+                from confdl.http import FetchError
+                raise FetchError("HTTP 503 for " + url)
+            return real_get(url)
+        c.get = flaky
+        later = run(self.CONFIG, first["sites"], first["records"], c, TODAY + dt.timedelta(days=2))
+        self.assertEqual([(r["id"], r["stale"]) for r in later["records"]], [("icml-2027", True)])
+        much_later = run(self.CONFIG, first["sites"], first["records"], c, TODAY + dt.timedelta(days=40))
+        self.assertEqual(much_later["records"], [])
+
+    def test_rendering(self):
+        out = run(self.CONFIG, [], [], self.client(), TODAY)
+        now = dt.datetime(2026, 12, 18, 6, 0, tzinfo=dt.timezone.utc)
+        table = render.readme_table(out["records"], now)
+        self.assertIn("[ICML 2027](https://icml.cc/)", table)
+        self.assertIn("Full Paper Submission Deadline Jan 22 '27", table)
+        todo = render.readme_todo(out["todos"], out["rollover"])
+        self.assertIn("aaai-2027", todo)
+        self.assertIn("robots.txt", todo)
+        self.assertTrue(render.to_csv(out["records"]).startswith("id,name,deadline"))
+        text = render.replace_block("a\n<!-- TODO:START -->\nold\n<!-- TODO:END -->\nz", render.TODO, "new")
+        self.assertEqual(text, "a\n<!-- TODO:START -->\n\nnew\n\n<!-- TODO:END -->\nz")
+
+
+if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,14 @@
+{
+  "directories": [
+    {
+      "id": "opencurious",
+      "adapter": "opencurious",
+      "url": "https://www.opencurious.com/ai-conference-deadlines",
+      "enabled": true
+    }
+  ],
+  "official_sites": [],
+  "rollover": {
+    "enabled": true
+  }
+}

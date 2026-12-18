@@ -1,0 +1,144 @@
+"""Write the machine-readable data files, the README sections and the website data."""
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import io
+import json
+import re
+from pathlib import Path
+
+TABLE = ("<!-- CONFERENCES:START -->", "<!-- CONFERENCES:END -->")
+TODO = ("<!-- TODO:START -->", "<!-- TODO:END -->")
+AOE = dt.timezone(dt.timedelta(hours=-12))
+CSV_FIELDS = ["id", "name", "deadline", "abstract_deadline", "deadline_label", "location", "conference_dates",
+              "conference_start", "conference_end", "website", "dates_url", "deadline_evidence",
+              "location_evidence", "last_verified", "stale"]
+
+
+def dump(path: Path, payload) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
+def md(text) -> str:
+    return str(text or "—").replace("|", "\\|").replace("\n", " ").replace("<", "&lt;")
+
+
+def primary(rec: dict) -> dict:
+    return next(d for d in rec["deadlines"] if d["kind"] == "paper" and d["date"] == rec["deadline"])
+
+
+def time_left(rec: dict, now: dt.datetime) -> str:
+    end = dt.datetime.combine(dt.date.fromisoformat(rec["deadline"]), dt.time(23, 59, 59), AOE)
+    left = end - now
+    if left.total_seconds() < 0:
+        return "passed"
+    return f"{left.days} d" if left.days else f"{left.seconds // 3600} h"
+
+
+def table(records: list[dict], now: dt.datetime) -> str:
+    rows = ["| Conference | Paper deadline | Time left | Location | Conference dates | Evidence |",
+            "| --- | --- | --- | --- | --- | --- |"]
+    for r in records:
+        dl = f"**{r['deadline']}**"
+        if r["abstract_deadline"]:
+            dl += f"<br>abstract {r['abstract_deadline']}"
+        others = [d for d in r["deadlines"] if d["kind"] == "paper" and d["date"] != r["deadline"]]
+        if others:
+            dl += "<br>also " + ", ".join(d["date"] for d in others)
+        name = f"[{md(r['name'])}]({r['website']})" + (" ⚠ stale" if r["stale"] else "")
+        quote = md(primary(r)["evidence"][0]["quote"])
+        rows.append(f"| {name} | {dl} | {time_left(r, now)} | {md(r['location'])} | {md(r['conference_dates'])} "
+                    f"| [“{quote}”]({r['dates_url']}) |")
+    return "\n".join(rows)
+
+
+def readme_table(records: list[dict], now: dt.datetime) -> str:
+    upcoming = [r for r in records if time_left(r, now) != "passed"]
+    passed = [r for r in records if time_left(r, now) == "passed"]
+    out = [f"Last refresh: **{now.astimezone(dt.timezone.utc):%Y-%m-%d %H:%M} UTC** · "
+           f"{len(upcoming)} upcoming · {len(passed)} passed", "",
+           "Every value below was read from the linked official conference page; the Evidence column quotes "
+           "the text it came from. Deadlines are dates as stated by the conference (most are end of day, "
+           "Anywhere on Earth) — always confirm on the official page.", ""]
+    out.append(table(upcoming, now) if upcoming else "_No upcoming deadlines are currently published._")
+    if passed:
+        out += ["", "<details>", "<summary>Passed deadlines</summary>", "", table(passed[::-1], now), "", "</details>"]
+    return "\n".join(out)
+
+
+def readme_todo(todos: list[dict], rollover: list[dict]) -> str:
+    out = []
+    src = [t for t in todos if t["scope"] == "source"]
+    conf = [t for t in todos if t["scope"] == "conference"]
+    if not todos:
+        out.append("Nothing outstanding: every discovered conference was collected from its official site.")
+    if src:
+        out += ["### Directory sources needing parser or manual work", ""]
+        out += [f"- **{md(t['id'])}** (`{t['kind']}`) — {md(t['reason'])}" for t in src] + [""]
+    if conf:
+        out += ["### Conferences not (fully) collected", "",
+                "| Conference | Official site | Why | What is needed |", "| --- | --- | --- | --- |"]
+        need = {
+            "robots": "Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission.",
+            "no-adapter": "Write an adapter in `confdl/official/` for this site.",
+            "not-published": "Nothing — retried automatically on every run until the pages exist.",
+            "edition": "Nothing — retried automatically until the site switches to this edition.",
+            "no-deadline": "Usually nothing (deadline not announced yet). If it is announced, update the adapter's label.",
+            "partial": "Update the adapter's location / dates rule for the current page layout.",
+            "layout-changed": "Update the adapter for the new page layout.",
+            "fetch": "Nothing if transient; investigate if it persists.",
+        }
+        for t in conf:
+            out.append(f"| {md(t['id'])} | {t['url']} | {md(t['reason'])} | {need.get(t['kind'], 'Investigate.')} |")
+        out.append("")
+    pending = [r for r in rollover if r["status"] != "live"]
+    if pending:
+        out += ["<details>", "<summary>Next-year sites guessed but not live yet (informational)</summary>", "",
+                "| Series | Year | Guessed URL | Result |", "| --- | --- | --- | --- |"]
+        out += [f"| {r['series']} | {r['year']} | {r['url']} | {md(r['detail'])} |" for r in pending]
+        out += ["", "</details>"]
+    return "\n".join(out).rstrip()
+
+
+def replace_block(text: str, markers: tuple[str, str], body: str) -> str:
+    start, end = markers
+    if start not in text or end not in text:
+        raise ValueError(f"README is missing the {start} … {end} markers")
+    return re.sub(re.escape(start) + r".*?" + re.escape(end), lambda _: f"{start}\n\n{body}\n\n{end}", text, flags=re.S)
+
+
+def to_csv(records: list[dict]) -> str:
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, CSV_FIELDS, extrasaction="ignore", lineterminator="\n")
+    w.writeheader()
+    for r in records:
+        loc = r["evidence"]["location"]
+        w.writerow(r | {"deadline_evidence": primary(r)["evidence"][0]["quote"],
+                        "location_evidence": loc[0]["quote"] if loc else ""})
+    return buf.getvalue()
+
+
+def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:
+    stamp = now.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    conferences = {"schema_version": 2, "generated_at": stamp,
+                   "note": "All facts are read from official conference pages; see each record's evidence.",
+                   "conferences": result["records"]}
+    dump(root / "data/conferences.json", conferences)
+    dump(root / "docs/data/conferences.json", conferences)
+    (root / "data/conferences.csv").write_text(to_csv(result["records"]), encoding="utf-8", newline="\n")
+    dump(root / "data/official_sites.json", {
+        "schema_version": 2, "generated_at": stamp,
+        "note": "Generated inventory of official conference websites. Directory sources contribute only "
+                "the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
+        "directories": config.get("directories", []),
+        "sites": result["sites"], "rollover_candidates": result["rollover"]})
+    todo = {"schema_version": 2, "generated_at": stamp, "todos": result["todos"]}
+    dump(root / "data/todos.json", todo)
+    dump(root / "docs/data/todos.json", todo)
+    readme = root / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    text = replace_block(text, TABLE, readme_table(result["records"], now))
+    text = replace_block(text, TODO, readme_todo(result["todos"], result["rollover"]))
+    readme.write_text(text, encoding="utf-8", newline="\n")

@@ -1,0 +1,1333 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-18T06:46:22Z",
+  "note": "All facts are read from official conference pages; see each record's evidence.",
+  "conferences": [
+    {
+      "id": "eccv-2026",
+      "series": "eccv",
+      "year": 2026,
+      "name": "ECCV 2026",
+      "website": "https://eccv.ecva.net/",
+      "dates_url": "https://eccv.ecva.net/Conferences/2026/Dates",
+      "deadline": "2026-03-05",
+      "deadline_label": "Main Conference Submission Deadline",
+      "abstract_deadline": "2026-02-26",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Paper registration deadline",
+          "date": "2026-02-26",
+          "date_text": "Feb 26 '26 10:00 PM UTC",
+          "evidence": [
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/Dates",
+              "quote": "Paper registration deadline Feb 26 '26 10:00 PM UTC"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Main Conference Submission Deadline",
+          "date": "2026-03-05",
+          "date_text": "Mar 05 '26 10:00 PM UTC",
+          "evidence": [
+            {
+              "url": "https://eccv.ecva.net/Conferences/2026/Dates",
+              "quote": "Main Conference Submission Deadline Mar 05 '26 10:00 PM UTC"
+            }
+          ]
+        }
+      ],
+      "location": "Malmö, Sweden",
+      "conference_dates": "September 8 – 12th, 2026",
+      "conference_start": "2026-09-08",
+      "conference_end": "2026-09-12",
+      "evidence": {
+        "edition": {
+          "url": "https://eccv.ecva.net/Conferences/2026",
+          "quote": "The 19th European Conference on Computer Vision -- ECCV 2026"
+        },
+        "location": [
+          {
+            "url": "https://eccv.ecva.net/Conferences/2026",
+            "quote": "The 19th European Conference on Computer Vision -- ECCV 2026 September 8 – 12th, 2026 in Malmö, Sweden"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://eccv.ecva.net/Conferences/2026",
+            "quote": "The 19th European Conference on Computer Vision -- ECCV 2026 September 8 – 12th, 2026"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://eccv.ecva.net/Conferences/2026",
+        "https://eccv.ecva.net/Conferences/2026/Dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "emnlp-2026",
+      "series": "emnlp",
+      "year": 2026,
+      "name": "EMNLP 2026",
+      "website": "https://2026.emnlp.org/",
+      "dates_url": "https://2026.emnlp.org/",
+      "deadline": "2026-05-25",
+      "deadline_label": "ARR submission deadline (long & short papers)",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "ARR submission deadline (long & short papers)",
+          "date": "2026-05-25",
+          "date_text": "May 25, 2026",
+          "evidence": [
+            {
+              "url": "https://2026.emnlp.org/",
+              "quote": "ARR submission deadline (long & short papers) May 25, 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Budapest, Hungary",
+      "conference_dates": "October 24 - 29, 2026",
+      "conference_start": "2026-10-24",
+      "conference_end": "2026-10-29",
+      "evidence": {
+        "edition": {
+          "url": "https://2026.emnlp.org/",
+          "quote": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026) will be held in"
+        },
+        "location": [
+          {
+            "url": "https://2026.emnlp.org/",
+            "quote": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026) will be held in Budapest, Hungary"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2026.emnlp.org/",
+            "quote": "Main Conference (dates for Workshops/Tutorials TBD) October 24 - 29, 2026"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2026.emnlp.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "wacv-2027",
+      "series": "wacv",
+      "year": 2027,
+      "name": "WACV 2027",
+      "website": "https://wacv.thecvf.com/",
+      "dates_url": "https://wacv.thecvf.com/Conferences/2027/Dates",
+      "deadline": "2026-08-28",
+      "deadline_label": "Round 2 Paper Submissions",
+      "abstract_deadline": "2026-08-21",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Round 1 Paper Registration Deadline",
+          "date": "2026-06-19",
+          "date_text": "Jun 19 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://wacv.thecvf.com/Conferences/2027/Dates",
+              "quote": "Round 1 Paper Registration Deadline Jun 19 '26 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Round 1 Paper Submission Deadline",
+          "date": "2026-06-26",
+          "date_text": "Jun 26 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://wacv.thecvf.com/Conferences/2027/Dates",
+              "quote": "Round 1 Paper Submission Deadline Jun 26 '26 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "abstract",
+          "label": "Round 2 New Paper Registration",
+          "date": "2026-08-21",
+          "date_text": "Aug 21 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://wacv.thecvf.com/Conferences/2027/Dates",
+              "quote": "Round 2 New Paper Registration Resubmitting Round 1 papers need to be re-register Aug 21 '26 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Round 2 Paper Submissions",
+          "date": "2026-08-28",
+          "date_text": "Aug 28 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://wacv.thecvf.com/Conferences/2027/Dates",
+              "quote": "Round 2 Paper Submissions Aug 28 '26 (Anywhere on Earth)"
+            }
+          ]
+        }
+      ],
+      "location": "Disney Springs, Buena Vista, FL",
+      "conference_dates": "Monday, Jan 4 through Friday, Jan 8, 2027",
+      "conference_start": "2027-01-04",
+      "conference_end": "2027-01-08",
+      "evidence": {
+        "edition": {
+          "url": "https://wacv.thecvf.com/Conferences/2027",
+          "quote": "The IEEE/CVF Winter Conference on Applications of Computer Vision 2027"
+        },
+        "location": [
+          {
+            "url": "https://wacv.thecvf.com/Conferences/2027",
+            "quote": "The IEEE/CVF Winter Conference on Applications of Computer Vision 2027 Disney Springs, Buena Vista, FL"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://wacv.thecvf.com/Conferences/2027",
+            "quote": "The IEEE/CVF Winter Conference on Applications of Computer Vision 2027 Disney Springs, Buena Vista, FL Monday, Jan 4 through Friday, Jan 8, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://wacv.thecvf.com/Conferences/2027",
+        "https://wacv.thecvf.com/Conferences/2027/Dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "icassp-2027",
+      "series": "icassp",
+      "year": 2027,
+      "name": "ICASSP 2027",
+      "website": "https://2027.ieeeicassp.org/",
+      "dates_url": "https://2027.ieeeicassp.org/important-dates/",
+      "deadline": "2026-09-23",
+      "deadline_label": "Full Paper Submission Deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Full Paper Submission Deadline",
+          "date": "2026-09-23",
+          "date_text": "23 Sep 2026",
+          "evidence": [
+            {
+              "url": "https://2027.ieeeicassp.org/important-dates/",
+              "quote": "23 Sep 2026 schedule 7:12 am Full Paper Submission Deadline"
+            }
+          ]
+        }
+      ],
+      "location": "Toronto, Canada",
+      "conference_dates": "16-21 May 2027",
+      "conference_start": "2027-05-16",
+      "conference_end": "2027-05-21",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieeeicassp.org/",
+          "quote": "ICASSP 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.ieeeicassp.org/",
+            "quote": "16-21 May 2027 TORONTO, CANADA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieeeicassp.org/",
+            "quote": "16-21 May 2027 TORONTO, CANADA"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieeeicassp.org/",
+        "https://2027.ieeeicassp.org/important-dates/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "iclr-2027",
+      "series": "iclr",
+      "year": 2027,
+      "name": "ICLR 2027",
+      "website": "https://iclr.cc/",
+      "dates_url": "https://iclr.cc/Conferences/2027/Dates",
+      "deadline": "2026-09-25",
+      "deadline_label": "Paper Deadline",
+      "abstract_deadline": "2026-09-18",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract Deadline",
+          "date": "2026-09-18",
+          "date_text": "Sep 18 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://iclr.cc/Conferences/2027/Dates",
+              "quote": "Abstract Deadline Sep 18 '26 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Paper Deadline",
+          "date": "2026-09-25",
+          "date_text": "Sep 25 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://iclr.cc/Conferences/2027/Dates",
+              "quote": "Paper Deadline Sep 25 '26 (Anywhere on Earth)"
+            }
+          ]
+        }
+      ],
+      "location": "California",
+      "conference_dates": "April 26-30, 2027",
+      "conference_start": "2027-04-26",
+      "conference_end": "2027-04-30",
+      "evidence": {
+        "edition": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "quote": "ICLR 2027"
+        },
+        "location": [
+          {
+            "url": "https://iclr.cc/Conferences/2027",
+            "quote": "ICLR 2027 The Fifteenth International Conference on Learning Representations California"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://iclr.cc/Conferences/2027",
+            "quote": "ICLR 2027 The Fifteenth International Conference on Learning Representations California April 26-30, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://iclr.cc/Conferences/2027",
+        "https://iclr.cc/Conferences/2027/Dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "aistats-2027",
+      "series": "aistats",
+      "year": 2027,
+      "name": "AISTATS 2027",
+      "website": "https://aistats.org/aistats2027/",
+      "dates_url": "https://aistats.org/aistats2027/dates.html",
+      "deadline": "2026-10-06",
+      "deadline_label": "Paper submission deadline:",
+      "abstract_deadline": "2026-09-29",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract submission deadline:",
+          "date": "2026-09-29",
+          "date_text": "September 29, 2026",
+          "evidence": [
+            {
+              "url": "https://aistats.org/aistats2027/dates.html",
+              "quote": "Abstract submission deadline: September 29, 2026"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline:",
+          "date": "2026-10-06",
+          "date_text": "October 6, 2026",
+          "evidence": [
+            {
+              "url": "https://aistats.org/aistats2027/dates.html",
+              "quote": "Paper submission deadline: October 6, 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Montréal, Canada",
+      "conference_dates": "May 3, 2027 - May 6, 2027",
+      "conference_start": "2027-05-03",
+      "conference_end": "2027-05-06",
+      "evidence": {
+        "edition": {
+          "url": "https://aistats.org/aistats2027/",
+          "quote": "Artificial Intelligence and Statistics 2027"
+        },
+        "location": [
+          {
+            "url": "https://aistats.org/aistats2027/",
+            "quote": "The 30th International Conference on Artificial Intelligence and Statistics (AISTATS) will be held in 2027 in Montréal, Canada"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://aistats.org/aistats2027/dates.html",
+            "quote": "Conference dates: May 3, 2027 - May 6, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://aistats.org/aistats2027/",
+        "https://aistats.org/aistats2027/dates.html"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "naacl-2027",
+      "series": "naacl",
+      "year": 2027,
+      "name": "NAACL 2027",
+      "website": "https://2027.naacl.org/",
+      "dates_url": "https://2027.naacl.org/",
+      "deadline": "2026-10-12",
+      "deadline_label": "Main submission deadline (ARR)",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Main submission deadline (ARR)",
+          "date": "2026-10-12",
+          "date_text": "October 12, 2026",
+          "evidence": [
+            {
+              "url": "https://2027.naacl.org/",
+              "quote": "Main submission deadline (ARR) October 12, 2026"
+            }
+          ]
+        }
+      ],
+      "location": "San Francisco, California",
+      "conference_dates": "June 1 - 5, 2027",
+      "conference_start": "2027-06-01",
+      "conference_end": "2027-06-05",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.naacl.org/",
+          "quote": "The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL 2027) will take place in"
+        },
+        "location": [
+          {
+            "url": "https://2027.naacl.org/",
+            "quote": "The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL 2027) will take place in San Francisco, California"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.naacl.org/",
+            "quote": "The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL 2027) will take place in San Francisco, California , from June 1 - 5, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.naacl.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "facct-2027",
+      "series": "facct",
+      "year": 2027,
+      "name": "FAccT 2027",
+      "website": "https://facctconference.org/",
+      "dates_url": "https://facctconference.org/2027/cfp.html",
+      "deadline": "2026-11-03",
+      "deadline_label": "Paper submission deadline:",
+      "abstract_deadline": "2026-10-27",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract submission deadline:",
+          "date": "2026-10-27",
+          "date_text": "October 27, 2026",
+          "evidence": [
+            {
+              "url": "https://facctconference.org/2027/cfp.html",
+              "quote": "Abstract submission deadline: October 27, 2026"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline:",
+          "date": "2026-11-03",
+          "date_text": "November 3, 2026",
+          "evidence": [
+            {
+              "url": "https://facctconference.org/2027/cfp.html",
+              "quote": "Paper submission deadline: November 3, 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Hilton Porto Gaia, Vila Nova de Gaia, Portugal",
+      "conference_dates": "June 21–24, 2027",
+      "conference_start": "2027-06-21",
+      "conference_end": "2027-06-24",
+      "evidence": {
+        "edition": {
+          "url": "https://facctconference.org/",
+          "quote": "FAccT 2027"
+        },
+        "location": [
+          {
+            "url": "https://facctconference.org/",
+            "quote": "FAccT 2027 June 21–24, 2027 Hilton Porto Gaia, Vila Nova de Gaia, Portugal"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://facctconference.org/",
+            "quote": "FAccT 2027 June 21–24, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://facctconference.org/",
+        "https://facctconference.org/2027/cfp.html"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "cvpr-2027",
+      "series": "cvpr",
+      "year": 2027,
+      "name": "CVPR 2027",
+      "website": "https://cvpr.thecvf.com/",
+      "dates_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+      "deadline": "2026-11-16",
+      "deadline_label": "Submission Deadline",
+      "abstract_deadline": "2026-11-10",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Paper Registration Deadline",
+          "date": "2026-11-10",
+          "date_text": "Nov 10 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+              "quote": "Paper Registration Deadline Nov 10 '26 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Submission Deadline",
+          "date": "2026-11-16",
+          "date_text": "Nov 16 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+              "quote": "Submission Deadline Nov 16 '26 (Anywhere on Earth)"
+            }
+          ]
+        }
+      ],
+      "location": "Seattle WA",
+      "conference_dates": "June 20–24, 2027",
+      "conference_start": "2027-06-20",
+      "conference_end": "2027-06-24",
+      "evidence": {
+        "edition": {
+          "url": "https://cvpr.thecvf.com/Conferences/2027",
+          "quote": "CVPR 2027"
+        },
+        "location": [
+          {
+            "url": "https://cvpr.thecvf.com/Conferences/2027",
+            "quote": "CVPR 2027 Seattle WA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://cvpr.thecvf.com/Conferences/2027",
+            "quote": "CVPR 2027 Seattle WA June 20–24, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://cvpr.thecvf.com/Conferences/2027",
+        "https://cvpr.thecvf.com/Conferences/2027/Dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "icme-2027",
+      "series": "icme",
+      "year": 2027,
+      "name": "ICME 2027",
+      "website": "https://2027.ieeeicme.org/",
+      "dates_url": "https://2027.ieeeicme.org/about/important-dates",
+      "deadline": "2026-12-30",
+      "deadline_label": "Regular Paper Submission Deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Regular Paper Submission Deadline",
+          "date": "2026-12-30",
+          "date_text": "Dec 30, 2026",
+          "evidence": [
+            {
+              "url": "https://2027.ieeeicme.org/about/important-dates",
+              "quote": "Dec 30, 2026 Regular Paper Submission Deadline"
+            }
+          ]
+        }
+      ],
+      "location": "Xiamen, China",
+      "conference_dates": "July 13-17, 2027",
+      "conference_start": "2027-07-13",
+      "conference_end": "2027-07-17",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieeeicme.org/",
+          "quote": "ICME 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.ieeeicme.org/",
+            "quote": "Xiamen, China | July 13-17, 2027"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieeeicme.org/",
+            "quote": "Xiamen, China | July 13-17, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieeeicme.org/",
+        "https://2027.ieeeicme.org/about/important-dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "acl-2027",
+      "series": "acl",
+      "year": 2027,
+      "name": "ACL 2027",
+      "website": "https://2027.aclweb.org/",
+      "dates_url": "https://2027.aclweb.org/",
+      "deadline": "2027-01-04",
+      "deadline_label": "ARR submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "ARR submission deadline",
+          "date": "2027-01-04",
+          "date_text": "January 4, 2027",
+          "evidence": [
+            {
+              "url": "https://2027.aclweb.org/",
+              "quote": "ARR submission deadline January 4, 2027"
+            }
+          ]
+        }
+      ],
+      "location": "Kyoto, Japan",
+      "conference_dates": "August 17–22, 2027",
+      "conference_start": "2027-08-17",
+      "conference_end": "2027-08-22",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.aclweb.org/",
+          "quote": "The 65th Annual Meeting of the Association for Computational Linguistics - ACL 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.aclweb.org/",
+            "quote": "The 65th Annual Meeting of the Association for Computational Linguistics (ACL 2027) will take place in Kyoto, Japan"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.aclweb.org/",
+            "quote": "The 65th Annual Meeting of the Association for Computational Linguistics (ACL 2027) will take place in Kyoto, Japan from August 17–22, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.aclweb.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "ijcai-2027",
+      "series": "ijcai",
+      "year": 2027,
+      "name": "IJCAI 2027",
+      "website": "https://2027.ijcai.org/",
+      "dates_url": "https://2027.ijcai.org/",
+      "deadline": "2027-01-11",
+      "deadline_label": "Full paper submission deadline:",
+      "abstract_deadline": "2027-01-04",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract submission deadline:",
+          "date": "2027-01-04",
+          "date_text": "January 4, 2027",
+          "evidence": [
+            {
+              "url": "https://2027.ijcai.org/",
+              "quote": "Abstract submission deadline: January 4, 2027"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Full paper submission deadline:",
+          "date": "2027-01-11",
+          "date_text": "January 11, 2027",
+          "evidence": [
+            {
+              "url": "https://2027.ijcai.org/",
+              "quote": "Full paper submission deadline: January 11, 2027"
+            }
+          ]
+        }
+      ],
+      "location": "Kyoto, Japan",
+      "conference_dates": "August 7 to 13, 2027",
+      "conference_start": "2027-08-07",
+      "conference_end": "2027-08-13",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ijcai.org/",
+          "quote": "Welcome to IJCAI 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.ijcai.org/",
+            "quote": "IJCAI 2027 will take place in Kyoto, Japan, from August 7 to 13, 2027"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ijcai.org/",
+            "quote": "IJCAI 2027 will take place in Kyoto, Japan, from August 7 to 13, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ijcai.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "sigir-2027",
+      "series": "sigir",
+      "year": 2027,
+      "name": "SIGIR 2027",
+      "website": "https://sigir2027.org/",
+      "dates_url": "https://sigir2027.org/pages/submit-tracks.html",
+      "deadline": "2027-01-21",
+      "deadline_label": "Full paper submission",
+      "abstract_deadline": "2027-01-14",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Full paper abstract submission",
+          "date": "2027-01-14",
+          "date_text": "14 January 2027",
+          "evidence": [
+            {
+              "url": "https://sigir2027.org/pages/submit-tracks.html",
+              "quote": "Full paper abstract submission 14 January 2027"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Full paper submission",
+          "date": "2027-01-21",
+          "date_text": "21 January 2027",
+          "evidence": [
+            {
+              "url": "https://sigir2027.org/pages/submit-tracks.html",
+              "quote": "Full paper submission 21 January 2027"
+            }
+          ]
+        }
+      ],
+      "location": "San Jose, California, USA",
+      "conference_dates": "July 19-24, 2027",
+      "conference_start": "2027-07-19",
+      "conference_end": "2027-07-24",
+      "evidence": {
+        "edition": {
+          "url": "https://sigir2027.org/",
+          "quote": "SIGIR 2027"
+        },
+        "location": [
+          {
+            "url": "https://sigir2027.org/",
+            "quote": "SIGIR 2027 50th International ACM SIGIR Conference on Research and Development in Information Retrieval July 19-24, 2027 Signia by Hilton San Jose San Jose, California, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://sigir2027.org/",
+            "quote": "SIGIR 2027 50th International ACM SIGIR Conference on Research and Development in Information Retrieval July 19-24, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://sigir2027.org/",
+        "https://sigir2027.org/pages/submit-tracks.html"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "icml-2027",
+      "series": "icml",
+      "year": 2027,
+      "name": "ICML 2027",
+      "website": "https://icml.cc/",
+      "dates_url": "https://icml.cc/Conferences/2027/Dates",
+      "deadline": "2027-01-22",
+      "deadline_label": "Full Paper Submission Deadline",
+      "abstract_deadline": "2027-01-14",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract Submission Deadline",
+          "date": "2027-01-14",
+          "date_text": "Jan 14 '27 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://icml.cc/Conferences/2027/Dates",
+              "quote": "Abstract Submission Deadline Jan 14 '27 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Full Paper Submission Deadline",
+          "date": "2027-01-22",
+          "date_text": "Jan 22 '27 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://icml.cc/Conferences/2027/Dates",
+              "quote": "Full Paper Submission Deadline Jan 22 '27 (Anywhere on Earth)"
+            }
+          ]
+        }
+      ],
+      "location": "Rio de Janeiro, Brazil",
+      "conference_dates": "July 31 – August 6, 2027",
+      "conference_start": "2027-07-31",
+      "conference_end": "2027-08-06",
+      "evidence": {
+        "edition": {
+          "url": "https://icml.cc/Conferences/2027",
+          "quote": "ICML 2027"
+        },
+        "location": [
+          {
+            "url": "https://icml.cc/Conferences/2027",
+            "quote": "ICML 2027 Forty-Fourth International Conference on Machine Learning Rio de Janeiro, Brazil"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://icml.cc/Conferences/2027",
+            "quote": "ICML 2027 Forty-Fourth International Conference on Machine Learning Rio de Janeiro, Brazil July 31 – August 6, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://icml.cc/Conferences/2027",
+        "https://icml.cc/Conferences/2027/Dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "kdd-2027",
+      "series": "kdd",
+      "year": 2027,
+      "name": "KDD 2027",
+      "website": "https://kdd2027.kdd.org/",
+      "dates_url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+      "deadline": "2027-01-25",
+      "deadline_label": "Research Track Second Cycle: Paper Deadline",
+      "abstract_deadline": "2027-01-18",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Research Track First Cycle: Abstract Deadline",
+          "date": "2026-07-19",
+          "date_text": "Abstract Deadline: July 19, 2026",
+          "evidence": [
+            {
+              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+              "quote": "KDD 2027 First Cycle are: Abstract Deadline: July 19, 2026"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Research Track First Cycle: Paper Deadline",
+          "date": "2026-07-26",
+          "date_text": "Paper Deadline: July 26, 2026",
+          "evidence": [
+            {
+              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+              "quote": "KDD 2027 First Cycle are: Abstract Deadline: July 19, 2026 Paper Deadline: July 26, 2026"
+            }
+          ]
+        },
+        {
+          "kind": "abstract",
+          "label": "Research Track Second Cycle: Abstract Deadline",
+          "date": "2027-01-18",
+          "date_text": "Abstract Deadline: January 18, 2027",
+          "evidence": [
+            {
+              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+              "quote": "KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Research Track Second Cycle: Paper Deadline",
+          "date": "2027-01-25",
+          "date_text": "Paper Deadline: January 25, 2027",
+          "evidence": [
+            {
+              "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+              "quote": "KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027"
+            }
+          ]
+        }
+      ],
+      "location": "San Jose, United States",
+      "conference_dates": "August 1–5, 2027",
+      "conference_start": "2027-08-01",
+      "conference_end": "2027-08-05",
+      "evidence": {
+        "edition": {
+          "url": "https://kdd2027.kdd.org/",
+          "quote": "KDD 2027"
+        },
+        "location": [
+          {
+            "url": "https://kdd2027.kdd.org/",
+            "quote": "ACM KDD 2027 | San Jose, United States"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://kdd2027.kdd.org/",
+            "quote": "ACM KDD 2027 | San Jose, United States August 1–5, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://kdd2027.kdd.org/",
+        "https://kdd2027.kdd.org/research-track-call-for-papers/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "colt-2027",
+      "series": "colt",
+      "year": 2027,
+      "name": "COLT 2027",
+      "website": "https://learningtheory.org/colt2027/",
+      "dates_url": "https://learningtheory.org/colt2027/",
+      "deadline": "2027-01-29",
+      "deadline_label": "Submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Submission deadline",
+          "date": "2027-01-29",
+          "date_text": "January 29, Anywhere on Earth",
+          "evidence": [
+            {
+              "url": "https://learningtheory.org/colt2027/",
+              "quote": "January 29, Anywhere on Earth Submission deadline"
+            },
+            {
+              "url": "https://learningtheory.org/colt2027/",
+              "quote": "All dates are in 2027."
+            }
+          ]
+        }
+      ],
+      "location": "Tokyo, JAPAN",
+      "conference_dates": "June 28 to July 2",
+      "conference_start": "2027-06-28",
+      "conference_end": "2027-07-02",
+      "evidence": {
+        "edition": {
+          "url": "https://learningtheory.org/colt2027/",
+          "quote": "COLT 2027"
+        },
+        "location": [
+          {
+            "url": "https://learningtheory.org/colt2027/",
+            "quote": "takes place June 28 to July 2 in Tokyo, JAPAN"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://learningtheory.org/colt2027/",
+            "quote": "takes place June 28 to July 2"
+          },
+          {
+            "url": "https://learningtheory.org/colt2027/",
+            "quote": "All dates are in 2027."
+          }
+        ]
+      },
+      "official_pages": [
+        "https://learningtheory.org/colt2027/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "ijcnn-2027",
+      "series": "ijcnn",
+      "year": 2027,
+      "name": "IJCNN 2027",
+      "website": "https://ijcnn.org/2027",
+      "dates_url": "https://ijcnn.org/2027",
+      "deadline": "2027-01-31",
+      "deadline_label": "Regular Papers Deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Regular Papers Deadline",
+          "date": "2027-01-31",
+          "date_text": "Jan 31, 2027",
+          "evidence": [
+            {
+              "url": "https://ijcnn.org/2027",
+              "quote": "Jan 31, 2027 Regular Papers Deadline"
+            }
+          ]
+        }
+      ],
+      "location": "Cape Town, South Africa",
+      "conference_dates": "June 14 - 18, 2027",
+      "conference_start": "2027-06-14",
+      "conference_end": "2027-06-18",
+      "evidence": {
+        "edition": {
+          "url": "https://ijcnn.org/2027",
+          "quote": "IJCNN 2027"
+        },
+        "location": [
+          {
+            "url": "https://ijcnn.org/2027",
+            "quote": "June 14 - 18, 2027 | Cape Town, South Africa"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://ijcnn.org/2027",
+            "quote": "June 14 - 18, 2027 | Cape Town, South Africa"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://ijcnn.org/2027"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "interspeech-2027",
+      "series": "interspeech",
+      "year": 2027,
+      "name": "Interspeech 2027",
+      "website": "https://interspeech2027.org/",
+      "dates_url": "https://interspeech2027.org/calls/call_for_papers/",
+      "deadline": "2027-02-09",
+      "deadline_label": "Paper submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline",
+          "date": "2027-02-09",
+          "date_text": "09 Feb 2027",
+          "evidence": [
+            {
+              "url": "https://interspeech2027.org/calls/call_for_papers/",
+              "quote": "09 Feb 2027 Paper submission deadline"
+            }
+          ]
+        }
+      ],
+      "location": "São Paulo, Brazil",
+      "conference_dates": "29 August – 2 September 2027",
+      "conference_start": "2027-08-29",
+      "conference_end": "2027-09-02",
+      "evidence": {
+        "edition": {
+          "url": "https://interspeech2027.org/",
+          "quote": "Interspeech 2027 - Home Page"
+        },
+        "location": [
+          {
+            "url": "https://interspeech2027.org/",
+            "quote": "29 August – 2 September 2027 São Paulo, Brazil"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://interspeech2027.org/",
+            "quote": "29 August – 2 September 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://interspeech2027.org/",
+        "https://interspeech2027.org/calls/call_for_papers/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "uai-2027",
+      "series": "uai",
+      "year": 2027,
+      "name": "UAI 2027",
+      "website": "https://www.auai.org/",
+      "dates_url": "https://www.auai.org/uai2027/important_dates",
+      "deadline": "2027-02-26",
+      "deadline_label": "Paper submission deadline (incl. supp. material)",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline (incl. supp. material)",
+          "date": "2027-02-26",
+          "date_text": "February 26th, 2027 (23:59 Anywhere on Earth, AoE)",
+          "evidence": [
+            {
+              "url": "https://www.auai.org/uai2027/important_dates",
+              "quote": "Paper submission deadline (incl. supp. material) February 26th, 2027 (23:59 Anywhere on Earth, AoE)"
+            }
+          ]
+        }
+      ],
+      "location": "Toronto, Canada",
+      "conference_dates": "16 – 20 August, 2027",
+      "conference_start": "2027-08-16",
+      "conference_end": "2027-08-20",
+      "evidence": {
+        "edition": {
+          "url": "https://www.auai.org/uai2027/",
+          "quote": "uai2027"
+        },
+        "location": [
+          {
+            "url": "https://www.auai.org/uai2027/",
+            "quote": "Menu Toronto, Canada"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://www.auai.org/uai2027/",
+            "quote": "Menu Toronto, Canada 16 – 20 August, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://www.auai.org/uai2027/",
+        "https://www.auai.org/uai2027/important_dates"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "rss-2027",
+      "series": "rss",
+      "year": 2027,
+      "name": "RSS 2027",
+      "website": "https://roboticsconference.org/",
+      "dates_url": "https://roboticsconference.org/",
+      "deadline": "2027-04-16",
+      "deadline_label": "Final paper submission deadline",
+      "abstract_deadline": "2026-12-04",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Extended Abstract submission deadline",
+          "date": "2026-12-04",
+          "date_text": "December 4, 2026",
+          "evidence": [
+            {
+              "url": "https://roboticsconference.org/",
+              "quote": "December 4, 2026 11:59pm AoE Extended Abstract submission deadline"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Final paper submission deadline",
+          "date": "2027-04-16",
+          "date_text": "April 16, 2027",
+          "evidence": [
+            {
+              "url": "https://roboticsconference.org/",
+              "quote": "April 16, 2027 11:59pm AoE Final paper submission deadline"
+            }
+          ]
+        }
+      ],
+      "location": "Athens, Greece",
+      "conference_dates": "July 6–11, 2027",
+      "conference_start": "2027-07-06",
+      "conference_end": "2027-07-11",
+      "evidence": {
+        "edition": {
+          "url": "https://roboticsconference.org/",
+          "quote": "RSS 2027"
+        },
+        "location": [
+          {
+            "url": "https://roboticsconference.org/",
+            "quote": "Robotics: Science and Systems July 6–11, 2027 Athens, Greece"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://roboticsconference.org/",
+            "quote": "Robotics: Science and Systems July 6–11, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://roboticsconference.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    },
+    {
+      "id": "ecai-2027",
+      "series": "ecai",
+      "year": 2027,
+      "name": "ECAI 2027",
+      "website": "https://ecai2027.org/",
+      "dates_url": "https://ecai2027.org/",
+      "deadline": "2027-04-30",
+      "deadline_label": "Main Track full paper submission",
+      "abstract_deadline": "2027-04-26",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Main Track abstract submission",
+          "date": "2027-04-26",
+          "date_text": "Monday, 26 April 2027",
+          "evidence": [
+            {
+              "url": "https://ecai2027.org/",
+              "quote": "Main Track abstract submission Monday, 26 April 2027"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Main Track full paper submission",
+          "date": "2027-04-30",
+          "date_text": "Friday, 30 April 2027",
+          "evidence": [
+            {
+              "url": "https://ecai2027.org/",
+              "quote": "Main Track full paper submission Friday, 30 April 2027"
+            }
+          ]
+        }
+      ],
+      "location": "Athens, Greece",
+      "conference_dates": "2–7 October 2027",
+      "conference_start": "2027-10-02",
+      "conference_end": "2027-10-07",
+      "evidence": {
+        "edition": {
+          "url": "https://ecai2027.org/",
+          "quote": "ECAI 2027 – European Conference on Artificial Intelligence"
+        },
+        "location": [
+          {
+            "url": "https://ecai2027.org/",
+            "quote": "2–7 October 2027 Athens, Greece"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://ecai2027.org/",
+            "quote": "2–7 October 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://ecai2027.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-18",
+      "stale": false
+    }
+  ]
+}
