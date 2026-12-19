@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:22:00Z",
+  "generated_at": "2026-12-19T10:53:05Z",
   "note": "All facts are read from official conference pages; see each record's evidence.",
   "conferences": [
     {
@@ -66,7 +66,7 @@
         "https://eccv.ecva.net/Conferences/2026/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -119,7 +119,7 @@
         "https://2026.emnlp.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -209,7 +209,7 @@
         "https://wacv.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -231,7 +231,7 @@
           "evidence": [
             {
               "url": "https://2027.ieeeicassp.org/important-dates/",
-              "quote": "23 Sep 2026 schedule 7:12 am Full Paper Submission Deadline"
+              "quote": "23 Sep 2026 schedule 2:44 pm Full Paper Submission Deadline"
             }
           ]
         }
@@ -263,7 +263,7 @@
         "https://2027.ieeeicassp.org/important-dates/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -329,7 +329,7 @@
         "https://iclr.cc/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -395,7 +395,7 @@
         "https://aistats.org/aistats2027/dates.html"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -448,7 +448,7 @@
         "https://2027.naacl.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -514,7 +514,7 @@
         "https://facctconference.org/2027/cfp.html"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -580,7 +580,7 @@
         "https://cvpr.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -634,7 +634,7 @@
         "https://2027.ieeeicme.org/about/important-dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -687,7 +687,7 @@
         "https://2027.aclweb.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -752,7 +752,7 @@
         "https://2027.ijcai.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -818,7 +818,7 @@
         "https://sigir2027.org/pages/submit-tracks.html"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -884,7 +884,7 @@
         "https://icml.cc/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -974,7 +974,7 @@
         "https://kdd2027.kdd.org/research-track-call-for-papers/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -1035,7 +1035,7 @@
         "https://learningtheory.org/colt2027/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -1088,7 +1088,7 @@
         "https://ijcnn.org/2027"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -1142,7 +1142,7 @@
         "https://interspeech2027.org/calls/call_for_papers/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -1196,7 +1196,7 @@
         "https://www.auai.org/uai2027/important_dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -1261,7 +1261,7 @@
         "https://roboticsconference.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     },
     {
@@ -1326,7 +1326,7 @@
         "https://ecai2027.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-19",
       "stale": false
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T07:22:00Z",
+  "generated_at": "2026-12-19T10:53:05Z",
   "todos": [
     {
       "scope": "conference",
@@ -8,6 +8,13 @@
       "kind": "robots",
       "url": "https://aaai.org/conference/aaai/aaai-27/",
       "reason": "not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means"
+    },
+    {
+      "scope": "conference",
+      "id": "emnlp-2027",
+      "kind": "no-deadline",
+      "url": "https://2027.emnlp.org/",
+      "reason": "official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /ARR submission deadline.*/ not found on https://2027.emnlp.org/"
     },
     {
       "scope": "conference",
