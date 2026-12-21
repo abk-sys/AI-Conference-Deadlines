@@ -11,24 +11,24 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-20 10:56 UTC** · 12 upcoming · 9 passed
+Last refresh: **2026-12-21 13:16 UTC** · 12 upcoming · 9 passed
 
 Every value below was read from the linked official conference page; the Evidence column quotes the text it came from. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
 
 | Conference | Paper deadline | Time left | Location | Conference dates | Evidence |
 | --- | --- | --- | --- | --- | --- |
-| [ICME 2027](https://2027.ieeeicme.org/) | **2026-12-30** | 11 d | Xiamen, China | July 13-17, 2027 | [“Dec 30, 2026 Regular Paper Submission Deadline”](https://2027.ieeeicme.org/about/important-dates) |
-| [ACL 2027](https://2027.aclweb.org/) | **2027-01-04** | 16 d | Kyoto, Japan | August 17–22, 2027 | [“ARR submission deadline January 4, 2027”](https://2027.aclweb.org/) |
-| [IJCAI 2027](https://2027.ijcai.org/) | **2027-01-11**<br>abstract 2027-01-04 | 23 d | Kyoto, Japan | August 7 to 13, 2027 | [“Full paper submission deadline: January 11, 2027”](https://2027.ijcai.org/) |
-| [SIGIR 2027](https://sigir2027.org/) | **2027-01-21**<br>abstract 2027-01-14 | 33 d | San Jose, California, USA | July 19-24, 2027 | [“Full paper submission 21 January 2027”](https://sigir2027.org/pages/submit-tracks.html) |
-| [ICML 2027](https://icml.cc/) | **2027-01-22**<br>abstract 2027-01-14 | 34 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 | [“Full Paper Submission Deadline Jan 22 '27 (Anywhere on Earth)”](https://icml.cc/Conferences/2027/Dates) |
-| [KDD 2027](https://kdd2027.kdd.org/) | **2027-01-25**<br>abstract 2027-01-18<br>also 2026-07-26 | 37 d | San Jose, United States | August 1–5, 2027 | [“KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027”](https://kdd2027.kdd.org/research-track-call-for-papers/) |
-| [COLT 2027](https://learningtheory.org/colt2027/) | **2027-01-29** | 41 d | Tokyo, JAPAN | June 28 to July 2 | [“January 29, Anywhere on Earth Submission deadline”](https://learningtheory.org/colt2027/) |
-| [IJCNN 2027](https://ijcnn.org/2027) | **2027-01-31** | 43 d | Cape Town, South Africa | June 14 - 18, 2027 | [“Jan 31, 2027 Regular Papers Deadline”](https://ijcnn.org/2027) |
-| [Interspeech 2027](https://interspeech2027.org/) | **2027-02-09** | 52 d | São Paulo, Brazil | 29 August – 2 September 2027 | [“09 Feb 2027 Paper submission deadline”](https://interspeech2027.org/calls/call_for_papers/) |
-| [UAI 2027](https://www.auai.org/) | **2027-02-26** | 69 d | Toronto, Canada | 16 – 20 August, 2027 | [“Paper submission deadline (incl. supp. material) February 26th, 2027 (23:59 Anywhere on Earth, AoE)”](https://www.auai.org/uai2027/important_dates) |
-| [RSS 2027](https://roboticsconference.org/) | **2027-04-16**<br>abstract 2026-12-04 | 118 d | Athens, Greece | July 6–11, 2027 | [“April 16, 2027 11:59pm AoE Final paper submission deadline”](https://roboticsconference.org/) |
-| [ECAI 2027](https://ecai2027.org/) | **2027-04-30**<br>abstract 2027-04-26 | 132 d | Athens, Greece | 2–7 October 2027 | [“Main Track full paper submission Friday, 30 April 2027”](https://ecai2027.org/) |
+| [ICME 2027](https://2027.ieeeicme.org/) | **2026-12-30** | 9 d | Xiamen, China | July 13-17, 2027 | [“Dec 30, 2026 Regular Paper Submission Deadline”](https://2027.ieeeicme.org/about/important-dates) |
+| [ACL 2027](https://2027.aclweb.org/) | **2027-01-04** | 14 d | Kyoto, Japan | August 17–22, 2027 | [“ARR submission deadline January 4, 2027”](https://2027.aclweb.org/) |
+| [IJCAI 2027](https://2027.ijcai.org/) | **2027-01-11**<br>abstract 2027-01-04 | 21 d | Kyoto, Japan | August 7 to 13, 2027 | [“Full paper submission deadline: January 11, 2027”](https://2027.ijcai.org/) |
+| [SIGIR 2027](https://sigir2027.org/) | **2027-01-21**<br>abstract 2027-01-14 | 31 d | San Jose, California, USA | July 19-24, 2027 | [“Full paper submission 21 January 2027”](https://sigir2027.org/pages/submit-tracks.html) |
+| [ICML 2027](https://icml.cc/) | **2027-01-22**<br>abstract 2027-01-14 | 32 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 | [“Full Paper Submission Deadline Jan 22 '27 (Anywhere on Earth)”](https://icml.cc/Conferences/2027/Dates) |
+| [KDD 2027](https://kdd2027.kdd.org/) | **2027-01-25**<br>abstract 2027-01-18<br>also 2026-07-26 | 35 d | San Jose, United States | August 1–5, 2027 | [“KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027”](https://kdd2027.kdd.org/research-track-call-for-papers/) |
+| [COLT 2027](https://learningtheory.org/colt2027/) | **2027-01-29** | 39 d | Tokyo, JAPAN | June 28 to July 2 | [“January 29, Anywhere on Earth Submission deadline”](https://learningtheory.org/colt2027/) |
+| [IJCNN 2027](https://ijcnn.org/2027) | **2027-01-31** | 41 d | Cape Town, South Africa | June 14 - 18, 2027 | [“Jan 31, 2027 Regular Papers Deadline”](https://ijcnn.org/2027) |
+| [Interspeech 2027](https://interspeech2027.org/) | **2027-02-09** | 50 d | São Paulo, Brazil | 29 August – 2 September 2027 | [“09 Feb 2027 Paper submission deadline”](https://interspeech2027.org/calls/call_for_papers/) |
+| [UAI 2027](https://www.auai.org/) | **2027-02-26** | 67 d | Toronto, Canada | 16 – 20 August, 2027 | [“Paper submission deadline (incl. supp. material) February 26th, 2027 (23:59 Anywhere on Earth, AoE)”](https://www.auai.org/uai2027/important_dates) |
+| [RSS 2027](https://roboticsconference.org/) | **2027-04-16**<br>abstract 2026-12-04 | 116 d | Athens, Greece | July 6–11, 2027 | [“April 16, 2027 11:59pm AoE Final paper submission deadline”](https://roboticsconference.org/) |
+| [ECAI 2027](https://ecai2027.org/) | **2027-04-30**<br>abstract 2027-04-26 | 130 d | Athens, Greece | 2–7 October 2027 | [“Main Track full paper submission Friday, 30 April 2027”](https://ecai2027.org/) |
 
 <details>
 <summary>Passed deadlines</summary>
