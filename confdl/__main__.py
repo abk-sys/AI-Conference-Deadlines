@@ -1,4 +1,4 @@
-"""Command line: ``python -m confdl update`` refreshes data/, docs/data/ and README.md."""
+"""Command line: ``python -m confdl update`` refreshes data/ and README.md."""
 from __future__ import annotations
 
 import argparse

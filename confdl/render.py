@@ -124,7 +124,6 @@ def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:
                    "note": "All facts are read from official conference pages; see each record's evidence.",
                    "conferences": result["records"]}
     dump(root / "data/conferences.json", conferences)
-    dump(root / "docs/data/conferences.json", conferences)
     (root / "data/conferences.csv").write_text(to_csv(result["records"]), encoding="utf-8", newline="\n")
     inventory = {
         "schema_version": 2, "generated_at": stamp,
@@ -133,10 +132,8 @@ def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:
         "directories": config.get("directories", []),
         "sites": result["sites"], "rollover_candidates": result["rollover"]}
     dump(root / "data/official_sites.json", inventory)
-    dump(root / "docs/data/official_sites.json", inventory)
     todo = {"schema_version": 2, "generated_at": stamp, "todos": result["todos"]}
     dump(root / "data/todos.json", todo)
-    dump(root / "docs/data/todos.json", todo)
     readme = root / "README.md"
     text = readme.read_text(encoding="utf-8")
     text = replace_block(text, TABLE, readme_table(result["records"], now))

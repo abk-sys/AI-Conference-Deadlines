@@ -4,7 +4,7 @@ An automated tracker of AI-conference paper deadlines. Directory websites are us
 conference websites**; every deadline, date and location shown here is read from the conference's **own
 official site**, and is published together with the exact text it was read from.
 
-- Website: `docs/index.html` (served by GitHub Pages from the `docs/` folder)
+- Website: <https://abk-sys.github.io/AI-Conference-Deadlines/> (`index.html`, served by GitHub Pages from the repository root)
 - Data: [`data/conferences.json`](data/conferences.json) · [`data/conferences.csv`](data/conferences.csv)
 - Official-site inventory: [`data/official_sites.json`](data/official_sites.json)
 - Outstanding work: [`data/todos.json`](data/todos.json) and the [TODO](#todo) section below
@@ -63,7 +63,7 @@ config/sources.json ──► discovery adapter (one per directory site)      Ty
                  official adapter (one per conference site)             Type B: all published facts
                               │  robots.txt · crawl delay · ≤ 4 pages
                               ▼
-                 evidence check ──► data/conferences.{json,csv} · README table · docs/ website
+                 evidence check ──► data/conferences.{json,csv} · README table · index.html website
                               └──► data/todos.json · README TODO
 ```
 
@@ -158,12 +158,13 @@ If the site cannot be parsed reliably, leave it out of the registry: it will be 
 ```bash
 pip install -r requirements.txt
 python -m unittest discover -s tests -v     # offline tests against recorded fixtures
-python -m confdl update                     # live refresh of data/, docs/data/ and README.md
+python -m confdl update                     # live refresh of data/ and README.md
 ```
 
 `.github/workflows/update.yml` runs the refresh daily and commits the result;
-`.github/workflows/test.yml` runs the tests on every push and pull request. To publish the website, enable
-GitHub Pages for the repository with source **Deploy from a branch → `main` → `/docs`**.
+`.github/workflows/test.yml` runs the tests on every push and pull request. The website is `index.html` at the
+repository root, served by GitHub Pages with source **Deploy from a branch → `main` → `/ (root)`**; it reads the
+JSON files in `data/` directly.
 
 Set the `CONFDL_USER_AGENT` environment variable (or repository variable) to add contact details to the
 crawler's User-Agent.
