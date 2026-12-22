@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T12:50:33Z",
+  "generated_at": "2026-12-22T17:32:28Z",
   "note": "All facts are read from official conference pages; see each record's evidence.",
   "conferences": [
     {
@@ -231,7 +231,7 @@
           "evidence": [
             {
               "url": "https://2027.ieeeicassp.org/important-dates/",
-              "quote": "23 Sep 2026 schedule 2:44 pm Full Paper Submission Deadline"
+              "quote": "23 Sep 2026 schedule 10:16 am Full Paper Submission Deadline"
             }
           ]
         }
@@ -584,60 +584,6 @@
       "stale": false
     },
     {
-      "id": "icme-2027",
-      "series": "icme",
-      "year": 2027,
-      "name": "ICME 2027",
-      "website": "https://2027.ieeeicme.org/",
-      "dates_url": "https://2027.ieeeicme.org/about/important-dates",
-      "deadline": "2026-12-30",
-      "deadline_label": "Regular Paper Submission Deadline",
-      "abstract_deadline": null,
-      "deadlines": [
-        {
-          "kind": "paper",
-          "label": "Regular Paper Submission Deadline",
-          "date": "2026-12-30",
-          "date_text": "Dec 30, 2026",
-          "evidence": [
-            {
-              "url": "https://2027.ieeeicme.org/about/important-dates",
-              "quote": "Dec 30, 2026 Regular Paper Submission Deadline"
-            }
-          ]
-        }
-      ],
-      "location": "Xiamen, China",
-      "conference_dates": "July 13-17, 2027",
-      "conference_start": "2027-07-13",
-      "conference_end": "2027-07-17",
-      "evidence": {
-        "edition": {
-          "url": "https://2027.ieeeicme.org/",
-          "quote": "ICME 2027"
-        },
-        "location": [
-          {
-            "url": "https://2027.ieeeicme.org/",
-            "quote": "Xiamen, China | July 13-17, 2027"
-          }
-        ],
-        "conference_dates": [
-          {
-            "url": "https://2027.ieeeicme.org/",
-            "quote": "Xiamen, China | July 13-17, 2027"
-          }
-        ]
-      },
-      "official_pages": [
-        "https://2027.ieeeicme.org/",
-        "https://2027.ieeeicme.org/about/important-dates"
-      ],
-      "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
-    },
-    {
       "id": "acl-2027",
       "series": "acl",
       "year": 2027,
@@ -685,6 +631,60 @@
       },
       "official_pages": [
         "https://2027.aclweb.org/"
+      ],
+      "origin": "directory",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "icme-2027",
+      "series": "icme",
+      "year": 2027,
+      "name": "ICME 2027",
+      "website": "https://2027.ieeeicme.org/",
+      "dates_url": "https://2027.ieeeicme.org/about/important-dates",
+      "deadline": "2027-01-10",
+      "deadline_label": "Regular Paper Submission Deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Regular Paper Submission Deadline",
+          "date": "2027-01-10",
+          "date_text": "Jan 10, 2027",
+          "evidence": [
+            {
+              "url": "https://2027.ieeeicme.org/about/important-dates",
+              "quote": "Jan 10, 2027 Regular Paper Submission Deadline"
+            }
+          ]
+        }
+      ],
+      "location": "Xiamen, China",
+      "conference_dates": "July 13-17, 2027",
+      "conference_start": "2027-07-13",
+      "conference_end": "2027-07-17",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieeeicme.org/",
+          "quote": "ICME 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.ieeeicme.org/",
+            "quote": "Xiamen, China | July 13-17, 2027"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieeeicme.org/",
+            "quote": "Xiamen, China | July 13-17, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieeeicme.org/",
+        "https://2027.ieeeicme.org/about/important-dates"
       ],
       "origin": "directory",
       "last_verified": "2026-12-22",

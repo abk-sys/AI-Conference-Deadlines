@@ -38,19 +38,17 @@ def time_left(rec: dict, now: dt.datetime) -> str:
 
 
 def table(records: list[dict], now: dt.datetime) -> str:
-    rows = ["| Conference | Paper deadline | Time left | Location | Conference dates | Evidence |",
-            "| --- | --- | --- | --- | --- | --- |"]
+    rows = ["| Conference | Paper deadline | Time left | Location | Conference dates |",
+            "| --- | --- | --- | --- | --- |"]
     for r in records:
-        dl = f"**{r['deadline']}**"
+        dl = f"[**{r['deadline']}**]({r['dates_url']})"
         if r["abstract_deadline"]:
             dl += f"<br>abstract {r['abstract_deadline']}"
         others = [d for d in r["deadlines"] if d["kind"] == "paper" and d["date"] != r["deadline"]]
         if others:
             dl += "<br>also " + ", ".join(d["date"] for d in others)
         name = f"[{md(r['name'])}]({r['website']})" + (" ⚠ stale" if r["stale"] else "")
-        quote = md(primary(r)["evidence"][0]["quote"])
-        rows.append(f"| {name} | {dl} | {time_left(r, now)} | {md(r['location'])} | {md(r['conference_dates'])} "
-                    f"| [“{quote}”]({r['dates_url']}) |")
+        rows.append(f"| {name} | {dl} | {time_left(r, now)} | {md(r['location'])} | {md(r['conference_dates'])} |")
     return "\n".join(rows)
 
 
@@ -59,9 +57,9 @@ def readme_table(records: list[dict], now: dt.datetime) -> str:
     passed = [r for r in records if time_left(r, now) == "passed"]
     out = [f"Last refresh: **{now.astimezone(dt.timezone.utc):%Y-%m-%d %H:%M} UTC** · "
            f"{len(upcoming)} upcoming · {len(passed)} passed", "",
-           "Every value below was read from the linked official conference page; the Evidence column quotes "
-           "the text it came from. Deadlines are dates as stated by the conference (most are end of day, "
-           "Anywhere on Earth) — always confirm on the official page.", ""]
+           "Every value below was read from the official conference site; each deadline links to the page it "
+           "came from, and the quoted source text is in `data/conferences.json`. Deadlines are dates as stated by "
+           "the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.", ""]
     out.append(table(upcoming, now) if upcoming else "_No upcoming deadlines are currently published._")
     if passed:
         out += ["", "<details>", "<summary>Passed deadlines</summary>", "", table(passed[::-1], now), "", "</details>"]

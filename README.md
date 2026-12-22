@@ -11,41 +11,41 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-22 12:50 UTC** · 14 upcoming · 9 passed
+Last refresh: **2026-12-22 17:32 UTC** · 14 upcoming · 9 passed
 
-Every value below was read from the linked official conference page; the Evidence column quotes the text it came from. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
+Every value below was read from the official conference site; each deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
 
-| Conference | Paper deadline | Time left | Location | Conference dates | Evidence |
-| --- | --- | --- | --- | --- | --- |
-| [ICME 2027](https://2027.ieeeicme.org/) | **2026-12-30** | 8 d | Xiamen, China | July 13-17, 2027 | [“Dec 30, 2026 Regular Paper Submission Deadline”](https://2027.ieeeicme.org/about/important-dates) |
-| [ACL 2027](https://2027.aclweb.org/) | **2027-01-04** | 13 d | Kyoto, Japan | August 17–22, 2027 | [“ARR submission deadline January 4, 2027”](https://2027.aclweb.org/) |
-| [IJCAI 2027](https://2027.ijcai.org/) | **2027-01-11**<br>abstract 2027-01-04 | 20 d | Kyoto, Japan | August 7 to 13, 2027 | [“Full paper submission deadline: January 11, 2027”](https://2027.ijcai.org/) |
-| [SIGIR 2027](https://sigir2027.org/) | **2027-01-21**<br>abstract 2027-01-14 | 30 d | San Jose, California, USA | July 19-24, 2027 | [“Full paper submission 21 January 2027”](https://sigir2027.org/pages/submit-tracks.html) |
-| [ICML 2027](https://icml.cc/) | **2027-01-22**<br>abstract 2027-01-14 | 31 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 | [“Full Paper Submission Deadline Jan 22 '27 (Anywhere on Earth)”](https://icml.cc/Conferences/2027/Dates) |
-| [KDD 2027](https://kdd2027.kdd.org/) | **2027-01-25**<br>abstract 2027-01-18<br>also 2026-07-26 | 34 d | San Jose, United States | August 1–5, 2027 | [“KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027”](https://kdd2027.kdd.org/research-track-call-for-papers/) |
-| [COLT 2027](https://learningtheory.org/colt2027/) | **2027-01-29** | 38 d | Tokyo, JAPAN | June 28 to July 2 | [“January 29, Anywhere on Earth Submission deadline”](https://learningtheory.org/colt2027/) |
-| [IJCNN 2027](https://ijcnn.org/2027) | **2027-01-31** | 40 d | Cape Town, South Africa | June 14 - 18, 2027 | [“Jan 31, 2027 Regular Papers Deadline”](https://ijcnn.org/2027) |
-| [Interspeech 2027](https://interspeech2027.org/) | **2027-02-09** | 49 d | São Paulo, Brazil | 29 August – 2 September 2027 | [“09 Feb 2027 Paper submission deadline”](https://interspeech2027.org/calls/call_for_papers/) |
-| [UAI 2027](https://www.auai.org/) | **2027-02-26** | 66 d | Toronto, Canada | 16 – 20 August, 2027 | [“Paper submission deadline (incl. supp. material) February 26th, 2027 (23:59 Anywhere on Earth, AoE)”](https://www.auai.org/uai2027/important_dates) |
-| [ICCV 2027](https://iccv.thecvf.com/) | **2027-03-11** | 79 d | Hong Kong Convention and Expo Center | October 3–7, 2027 | [“Submission Deadline Mar 11 '27 (Anywhere on Earth)”](https://iccv.thecvf.com/Conferences/2027/Dates) |
-| [EMNLP 2027](https://2027.emnlp.org/) | **2027-04-05** | 104 d | — | November 2 - 7, 2027 | [“ARR submission deadline (long & short papers) April 5, 2027”](https://2027.emnlp.org/) |
-| [RSS 2027](https://roboticsconference.org/) | **2027-04-16**<br>abstract 2026-12-04 | 115 d | Athens, Greece | July 6–11, 2027 | [“April 16, 2027 11:59pm AoE Final paper submission deadline”](https://roboticsconference.org/) |
-| [ECAI 2027](https://ecai2027.org/) | **2027-04-30**<br>abstract 2027-04-26 | 129 d | Athens, Greece | 2–7 October 2027 | [“Main Track full paper submission Friday, 30 April 2027”](https://ecai2027.org/) |
+| Conference | Paper deadline | Time left | Location | Conference dates |
+| --- | --- | --- | --- | --- |
+| [ACL 2027](https://2027.aclweb.org/) | [**2027-01-04**](https://2027.aclweb.org/) | 13 d | Kyoto, Japan | August 17–22, 2027 |
+| [ICME 2027](https://2027.ieeeicme.org/) | [**2027-01-10**](https://2027.ieeeicme.org/about/important-dates) | 19 d | Xiamen, China | July 13-17, 2027 |
+| [IJCAI 2027](https://2027.ijcai.org/) | [**2027-01-11**](https://2027.ijcai.org/)<br>abstract 2027-01-04 | 20 d | Kyoto, Japan | August 7 to 13, 2027 |
+| [SIGIR 2027](https://sigir2027.org/) | [**2027-01-21**](https://sigir2027.org/pages/submit-tracks.html)<br>abstract 2027-01-14 | 30 d | San Jose, California, USA | July 19-24, 2027 |
+| [ICML 2027](https://icml.cc/) | [**2027-01-22**](https://icml.cc/Conferences/2027/Dates)<br>abstract 2027-01-14 | 31 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 |
+| [KDD 2027](https://kdd2027.kdd.org/) | [**2027-01-25**](https://kdd2027.kdd.org/research-track-call-for-papers/)<br>abstract 2027-01-18<br>also 2026-07-26 | 34 d | San Jose, United States | August 1–5, 2027 |
+| [COLT 2027](https://learningtheory.org/colt2027/) | [**2027-01-29**](https://learningtheory.org/colt2027/) | 38 d | Tokyo, JAPAN | June 28 to July 2 |
+| [IJCNN 2027](https://ijcnn.org/2027) | [**2027-01-31**](https://ijcnn.org/2027) | 40 d | Cape Town, South Africa | June 14 - 18, 2027 |
+| [Interspeech 2027](https://interspeech2027.org/) | [**2027-02-09**](https://interspeech2027.org/calls/call_for_papers/) | 49 d | São Paulo, Brazil | 29 August – 2 September 2027 |
+| [UAI 2027](https://www.auai.org/) | [**2027-02-26**](https://www.auai.org/uai2027/important_dates) | 66 d | Toronto, Canada | 16 – 20 August, 2027 |
+| [ICCV 2027](https://iccv.thecvf.com/) | [**2027-03-11**](https://iccv.thecvf.com/Conferences/2027/Dates) | 79 d | Hong Kong Convention and Expo Center | October 3–7, 2027 |
+| [EMNLP 2027](https://2027.emnlp.org/) | [**2027-04-05**](https://2027.emnlp.org/) | 104 d | — | November 2 - 7, 2027 |
+| [RSS 2027](https://roboticsconference.org/) | [**2027-04-16**](https://roboticsconference.org/)<br>abstract 2026-12-04 | 115 d | Athens, Greece | July 6–11, 2027 |
+| [ECAI 2027](https://ecai2027.org/) | [**2027-04-30**](https://ecai2027.org/)<br>abstract 2027-04-26 | 129 d | Athens, Greece | 2–7 October 2027 |
 
 <details>
 <summary>Passed deadlines</summary>
 
-| Conference | Paper deadline | Time left | Location | Conference dates | Evidence |
-| --- | --- | --- | --- | --- | --- |
-| [CVPR 2027](https://cvpr.thecvf.com/) | **2026-11-16**<br>abstract 2026-11-10 | passed | Seattle WA | June 20–24, 2027 | [“Submission Deadline Nov 16 '26 (Anywhere on Earth)”](https://cvpr.thecvf.com/Conferences/2027/Dates) |
-| [FAccT 2027](https://facctconference.org/) | **2026-11-03**<br>abstract 2026-10-27 | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 | [“Paper submission deadline: November 3, 2026”](https://facctconference.org/2027/cfp.html) |
-| [NAACL 2027](https://2027.naacl.org/) | **2026-10-12** | passed | San Francisco, California | June 1 - 5, 2027 | [“Main submission deadline (ARR) October 12, 2026”](https://2027.naacl.org/) |
-| [AISTATS 2027](https://aistats.org/aistats2027/) | **2026-10-06**<br>abstract 2026-09-29 | passed | Montréal, Canada | May 3, 2027 - May 6, 2027 | [“Paper submission deadline: October 6, 2026”](https://aistats.org/aistats2027/dates.html) |
-| [ICLR 2027](https://iclr.cc/) | **2026-09-25**<br>abstract 2026-09-18 | passed | California | April 26-30, 2027 | [“Paper Deadline Sep 25 '26 (Anywhere on Earth)”](https://iclr.cc/Conferences/2027/Dates) |
-| [ICASSP 2027](https://2027.ieeeicassp.org/) | **2026-09-23** | passed | Toronto, Canada | 16-21 May 2027 | [“23 Sep 2026 schedule 2:44 pm Full Paper Submission Deadline”](https://2027.ieeeicassp.org/important-dates/) |
-| [WACV 2027](https://wacv.thecvf.com/) | **2026-08-28**<br>abstract 2026-08-21<br>also 2026-06-26 | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 | [“Round 2 Paper Submissions Aug 28 '26 (Anywhere on Earth)”](https://wacv.thecvf.com/Conferences/2027/Dates) |
-| [EMNLP 2026](https://2026.emnlp.org/) | **2026-05-25** | passed | Budapest, Hungary | October 24 - 29, 2026 | [“ARR submission deadline (long & short papers) May 25, 2026”](https://2026.emnlp.org/) |
-| [ECCV 2026](https://eccv.ecva.net/) | **2026-03-05**<br>abstract 2026-02-26 | passed | Malmö, Sweden | September 8 – 12th, 2026 | [“Main Conference Submission Deadline Mar 05 '26 10:00 PM UTC”](https://eccv.ecva.net/Conferences/2026/Dates) |
+| Conference | Paper deadline | Time left | Location | Conference dates |
+| --- | --- | --- | --- | --- |
+| [CVPR 2027](https://cvpr.thecvf.com/) | [**2026-11-16**](https://cvpr.thecvf.com/Conferences/2027/Dates)<br>abstract 2026-11-10 | passed | Seattle WA | June 20–24, 2027 |
+| [FAccT 2027](https://facctconference.org/) | [**2026-11-03**](https://facctconference.org/2027/cfp.html)<br>abstract 2026-10-27 | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 |
+| [NAACL 2027](https://2027.naacl.org/) | [**2026-10-12**](https://2027.naacl.org/) | passed | San Francisco, California | June 1 - 5, 2027 |
+| [AISTATS 2027](https://aistats.org/aistats2027/) | [**2026-10-06**](https://aistats.org/aistats2027/dates.html)<br>abstract 2026-09-29 | passed | Montréal, Canada | May 3, 2027 - May 6, 2027 |
+| [ICLR 2027](https://iclr.cc/) | [**2026-09-25**](https://iclr.cc/Conferences/2027/Dates)<br>abstract 2026-09-18 | passed | California | April 26-30, 2027 |
+| [ICASSP 2027](https://2027.ieeeicassp.org/) | [**2026-09-23**](https://2027.ieeeicassp.org/important-dates/) | passed | Toronto, Canada | 16-21 May 2027 |
+| [WACV 2027](https://wacv.thecvf.com/) | [**2026-08-28**](https://wacv.thecvf.com/Conferences/2027/Dates)<br>abstract 2026-08-21<br>also 2026-06-26 | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
+| [EMNLP 2026](https://2026.emnlp.org/) | [**2026-05-25**](https://2026.emnlp.org/) | passed | Budapest, Hungary | October 24 - 29, 2026 |
+| [ECCV 2026](https://eccv.ecva.net/) | [**2026-03-05**](https://eccv.ecva.net/Conferences/2026/Dates)<br>abstract 2026-02-26 | passed | Malmö, Sweden | September 8 – 12th, 2026 |
 
 </details>
 

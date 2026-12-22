@@ -4,219 +4,266 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Conference Deadlines</title>
-<meta name="description" content="AI conference paper deadlines, read from each conference's official website with quoted evidence.">
+<meta name="description" content="AI conference paper deadlines, read from each conference's official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* Layout idea: one "next deadline" board with a live clock, then a month-by-month timeline; reference tables last. */
   :root {
-    color-scheme: light dark;
-    --bg: #f6f4ef; --card: #fffdf9; --ink: #23272e; --muted: #6a707a; --faint: #9197a0;
-    --line: #e6e1d7; --soft: #f0ece4; --accent: #2f6f6a; --accent-soft: #e2efed;
-    --soon: #b4472f; --soon-bg: #f9e7e1; --mid: #94670f; --mid-bg: #f6ecd2; --far: #2c7350; --far-bg: #e1f0e7;
-    --shadow: 0 1px 2px rgba(40, 36, 28, .05), 0 4px 14px rgba(40, 36, 28, .04);
+    color-scheme: light;
+    --bg: #eef1f6; --surface: #ffffff; --ink: #0f1830; --muted: #5a6582; --faint: #8c95ad; --line: #dde2ec;
+    --accent: #2747d4; --board: #14206b; --board-ink: #ffffff; --board-soft: rgba(255, 255, 255, .12);
+    --hot: #d63c2a; --hot-bg: #fde9e5; --warm: #a86a00; --warm-bg: #fbf0d3; --calm: #0b7f63; --calm-bg: #dcf3ea;
+    --track: #e6eaf2; --shadow: 0 1px 2px rgba(15, 24, 48, .06), 0 8px 24px rgba(15, 24, 48, .05);
+    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
   }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #15181c; --card: #1c2025; --ink: #e6e8eb; --muted: #9aa1ab; --faint: #727a85;
-      --line: #2a2f36; --soft: #22272d; --accent: #7cc4bd; --accent-soft: #1f3331;
-      --soon: #f0907a; --soon-bg: #3a231e; --mid: #e3bd63; --mid-bg: #33290f; --far: #7fcf9f; --far-bg: #1b3024;
-      --shadow: none;
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #0a1020; --surface: #121a30; --ink: #e9edf8; --muted: #9aa5c2; --faint: #6b7696; --line: #222c47;
+      --accent: #8aa4ff; --board: #1a2a86; --board-ink: #ffffff; --board-soft: rgba(255, 255, 255, .1);
+      --hot: #ff8b78; --hot-bg: #3b1c1a; --warm: #f1c257; --warm-bg: #33280c; --calm: #62d5b0; --calm-bg: #0f2e27;
+      --track: #1e2742; --shadow: none;
     }
   }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0a1020; --surface: #121a30; --ink: #e9edf8; --muted: #9aa5c2; --faint: #6b7696; --line: #222c47;
+    --accent: #8aa4ff; --board: #1a2a86; --board-ink: #ffffff; --board-soft: rgba(255, 255, 255, .1);
+    --hot: #ff8b78; --hot-bg: #3b1c1a; --warm: #f1c257; --warm-bg: #33280c; --calm: #62d5b0; --calm-bg: #0f2e27;
+    --track: #1e2742; --shadow: none;
+  }
+
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
-         -webkit-font-smoothing: antialiased; }
-  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 72px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--body); -webkit-font-smoothing: antialiased; }
+  main { max-width: 980px; margin: 0 auto; padding: 28px 20px 80px; display: flex; flex-direction: column; gap: 28px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 
-  header h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 10px; letter-spacing: -0.02em; font-weight: 680; }
-  header p { color: var(--muted); margin: 0; max-width: 62ch; }
-  .stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
-  .stat { background: var(--soft); border-radius: 999px; padding: 4px 13px; font-size: .86rem; color: var(--muted); }
-  .stat b { color: var(--ink); font-weight: 650; }
+  .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
+  .top h1 { font: 800 1.35rem/1.2 var(--display); letter-spacing: -0.02em; margin: 0; }
+  .top .stamp { color: var(--muted); font-size: .86rem; }
 
-  .filter { margin: 28px 0 0; }
-  input[type=search] { width: 100%; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px;
-                       background: var(--card); color: var(--ink); font: inherit; }
-  input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-  input[type=search]::placeholder { color: var(--faint); }
+  /* next-deadline board */
+  .board { background: var(--board); color: var(--board-ink); border-radius: 22px; padding: 30px 32px; box-shadow: var(--shadow);
+           display: grid; grid-template-columns: 1fr auto; gap: 24px 36px; align-items: center; }
+  .board[hidden] { display: none; }
+  .board .eyebrow { font: 600 .74rem var(--body); letter-spacing: .14em; text-transform: uppercase; opacity: .72; }
+  .board h2 { font: 800 clamp(2.1rem, 6vw, 3.4rem)/1.02 var(--display); letter-spacing: -0.03em; margin: 8px 0 12px; text-wrap: balance; }
+  .board .what { font-size: 1.02rem; opacity: .92; }
+  .board .where { font-size: .95rem; opacity: .72; margin-top: 2px; }
+  .board .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .btn { display: inline-block; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: .9rem;
+         background: var(--board-ink); color: var(--board); }
+  .btn.ghost { background: var(--board-soft); color: var(--board-ink); }
+  .btn:hover { text-decoration: none; filter: brightness(.94); }
+  .clock { display: grid; grid-template-columns: repeat(4, minmax(64px, 1fr)); gap: 8px; }
+  .clock div { background: var(--board-soft); border-radius: 14px; padding: 12px 6px 9px; text-align: center; }
+  .clock b { display: block; font: 600 1.9rem/1 var(--mono); font-variant-numeric: tabular-nums; }
+  .clock span { display: block; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin-top: 7px; }
 
-  section { margin-top: 52px; }
-  section:first-of-type { margin-top: 30px; }
-  h2 { font-size: 1.18rem; margin: 0 0 4px; letter-spacing: -0.01em; font-weight: 660; }
-  h2 .count { color: var(--faint); font-weight: 500; margin-left: 6px; font-size: .95rem; }
-  .hint { color: var(--muted); font-size: .9rem; margin: 0 0 16px; max-width: 70ch; }
-  .empty { color: var(--muted); padding: 18px 0; margin: 0; }
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+  .tools input { flex: 1 1 260px; padding: 11px 16px; border: 1px solid var(--line); border-radius: 999px;
+                 background: var(--surface); color: var(--ink); font: inherit; }
+  .tools input::placeholder { color: var(--faint); }
+  .tally { color: var(--muted); font-size: .9rem; }
+  .tally b { color: var(--ink); font-weight: 600; }
 
-  /* upcoming deadlines */
-  ul.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-  li.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
-            padding: 16px 18px; display: grid; grid-template-columns: 64px 1fr auto; gap: 4px 18px; align-items: center; }
-  .cal { grid-row: span 2; align-self: start; text-align: center; background: var(--accent-soft); border-radius: 11px; padding: 8px 0 7px; }
-  .cal .mon { font-size: .72rem; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); font-weight: 650; }
-  .cal .day { font-size: 1.55rem; line-height: 1.15; font-weight: 680; font-variant-numeric: tabular-nums; }
-  .cal .yr { font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-  li.card > * { min-width: 0; }
-  .facts, .detail .row { overflow-wrap: anywhere; }
-  .name { font-size: 1.12rem; font-weight: 660; letter-spacing: -0.01em; }
-  .name a { color: var(--ink); }
-  .name a:hover { color: var(--accent); }
-  .facts { color: var(--muted); font-size: .92rem; }
-  .facts span + span::before { content: "·"; margin: 0 8px; color: var(--faint); }
-  .pill { justify-self: end; border-radius: 999px; padding: 5px 13px; font-weight: 650; font-size: .92rem;
-          font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .pill.soon { color: var(--soon); background: var(--soon-bg); }
-  .pill.mid { color: var(--mid); background: var(--mid-bg); }
-  .pill.far { color: var(--far); background: var(--far-bg); }
-  .detail { grid-column: 2 / -1; font-size: .88rem; color: var(--muted); }
-  .detail .row { margin-top: 2px; }
-  .tag { display: inline-block; font-size: .72rem; padding: 1px 8px; border-radius: 999px; background: var(--soft);
-         color: var(--muted); margin-left: 8px; vertical-align: 2px; font-weight: 500; }
-  details.ev { margin-top: 8px; }
-  details.ev summary { cursor: pointer; width: fit-content; color: var(--accent); font-size: .86rem; }
-  details.ev blockquote { margin: 8px 0 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--soft);
-                          border-radius: 0 8px 8px 0; overflow-wrap: anywhere; color: var(--ink); }
-  details.ev blockquote small { display: block; color: var(--muted); margin-top: 3px; }
+  /* timeline */
+  .timeline { display: flex; flex-direction: column; gap: 10px; }
+  .month { display: flex; align-items: baseline; gap: 12px; margin: 18px 4px 2px; }
+  .month:first-child { margin-top: 0; }
+  .month h3 { font: 700 1.05rem var(--display); letter-spacing: -0.01em; margin: 0; }
+  .month span { color: var(--faint); font-size: .84rem; }
+  .month::after { content: ""; flex: 1; height: 1px; background: var(--line); align-self: center; }
 
-  /* tables */
-  .tablewrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+  .row { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); padding: 16px 20px 16px 16px;
+         display: grid; grid-template-columns: 66px 1fr 168px; gap: 4px 18px; align-items: center;
+         border-left: 5px solid var(--tone, var(--line)); }
+  .row > * { min-width: 0; }
+  .row.hot { --tone: var(--hot); --tone-bg: var(--hot-bg); }
+  .row.warm { --tone: var(--warm); --tone-bg: var(--warm-bg); }
+  .row.calm { --tone: var(--calm); --tone-bg: var(--calm-bg); }
+  .row.passed { box-shadow: none; background: transparent; border: 1px dashed var(--line); border-left: 5px solid var(--line); }
+  .when { text-align: center; }
+  .when .m { font: 600 .7rem var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .when .d { font: 600 1.7rem/1.1 var(--mono); font-variant-numeric: tabular-nums; }
+  .when .w { font-size: .72rem; color: var(--faint); }
+  .conf { font: 700 1.2rem/1.25 var(--display); letter-spacing: -0.015em; }
+  .conf a { color: var(--ink); }
+  .conf a:hover { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .92rem; overflow-wrap: anywhere; }
+  .meta span + span::before { content: "·"; margin: 0 8px; color: var(--faint); }
+  .sub { color: var(--faint); font-size: .84rem; margin-top: 3px; overflow-wrap: anywhere; }
+  .sub a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .tag { display: inline-block; font: 500 .7rem var(--body); padding: 2px 8px; border-radius: 999px; background: var(--track);
+         color: var(--muted); margin-left: 8px; vertical-align: 3px; letter-spacing: 0; }
+  .left { text-align: right; }
+  .left .n { font: 600 1.15rem var(--mono); color: var(--tone); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .left .n small { font: 500 .8rem var(--body); color: var(--muted); margin-left: 4px; }
+  .runway { height: 5px; border-radius: 999px; background: var(--track); margin-top: 8px; overflow: hidden; }
+  .runway i { display: block; height: 100%; border-radius: 999px; background: var(--tone); }
+  .row.passed .conf a, .row.passed .when .d { color: var(--muted); }
+  .chip { display: inline-block; border-radius: 999px; padding: 3px 11px; font-size: .78rem; font-weight: 600; white-space: nowrap;
+          background: var(--track); color: var(--muted); }
+  .chip.ok { background: var(--calm-bg); color: var(--calm); }
+  .chip.wait { background: var(--warm-bg); color: var(--warm); }
+  .chip.stop { background: var(--hot-bg); color: var(--hot); }
+  .ago { color: var(--faint); font-size: .8rem; margin-top: 4px; }
+  .empty { color: var(--muted); margin: 0; padding: 8px 4px; }
+
+  /* reference tables */
+  section.ref { display: flex; flex-direction: column; gap: 10px; }
+  section.ref[hidden] { display: none; }
+  section.ref h2 { font: 700 1.2rem var(--display); letter-spacing: -0.015em; margin: 0; }
+  section.ref h2 span { color: var(--faint); font: 500 .9rem var(--body); margin-left: 8px; }
+  section.ref p { color: var(--muted); font-size: .9rem; margin: 0; max-width: 68ch; }
+  .tablewrap { overflow-x: auto; background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); }
   table { width: 100%; border-collapse: collapse; font-size: .9rem; }
-  th, td { text-align: left; padding: 11px 16px; vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; font-size: .76rem; letter-spacing: .06em; text-transform: uppercase;
-       background: var(--soft); white-space: nowrap; }
+  th, td { text-align: left; padding: 11px 18px; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase;
+       border-bottom: 1px solid var(--line); white-space: nowrap; }
   tbody tr + tr td { border-top: 1px solid var(--line); }
-  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
-  td.strong { font-weight: 620; white-space: nowrap; }
-  td.wrap { overflow-wrap: anywhere; color: var(--muted); }
-  td.url { overflow-wrap: anywhere; min-width: 200px; }
-  .badge { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: .78rem; font-weight: 600; white-space: nowrap;
-           background: var(--soft); color: var(--muted); }
-  .badge.ok { background: var(--far-bg); color: var(--far); }
-  .badge.wait { background: var(--mid-bg); color: var(--mid); }
-  .badge.stop { background: var(--soon-bg); color: var(--soon); }
+  td.strong { font-weight: 600; white-space: nowrap; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted); }
+  td.wrap { overflow-wrap: anywhere; color: var(--muted); min-width: 220px; }
+  td.url { overflow-wrap: anywhere; min-width: 190px; font: 500 .84rem var(--mono); color: var(--muted); }
 
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
-  footer p { margin: 0 0 6px; max-width: 75ch; }
+  footer { color: var(--muted); font-size: .86rem; border-top: 1px solid var(--line); padding-top: 18px; }
+  footer p { margin: 0 0 6px; max-width: 72ch; }
 
-  @media (max-width: 640px) {
-    main { padding-top: 32px; }
-    header h1 { font-size: 1.6rem; }
-    li.card { grid-template-columns: 54px 1fr; }
-    .pill { grid-column: 2; justify-self: start; margin-top: 4px; }
-    .detail { grid-column: 1 / -1; }
-    th, td { padding: 10px 12px; }
+  @media (max-width: 720px) {
+    .board { grid-template-columns: 1fr; padding: 24px 22px; }
+    .clock { grid-template-columns: repeat(4, 1fr); }
+    .clock b { font-size: 1.45rem; }
+    .row { grid-template-columns: 56px 1fr; padding-right: 16px; }
+    .left { grid-column: 2; text-align: left; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .runway { flex: 1 1 80px; margin-top: 0; }
+    .ago { margin-top: 0; }
+    th, td { padding: 10px 14px; }
   }
 </style>
 </head>
 <body>
 <main>
-  <header>
+  <div class="top">
     <h1>AI Conference Deadlines</h1>
-    <p>Paper deadlines read directly from each conference's own website, each shown with the text it was taken from.
-       Countdowns assume end of day, Anywhere on Earth (UTC−12).</p>
-    <div class="stats" id="stats"></div>
-  </header>
-
-  <div class="filter">
-    <input id="q" type="search" placeholder="Filter by conference or location…" aria-label="Filter conferences">
+    <span class="stamp" id="stamp"></span>
   </div>
 
-  <section id="upcoming">
-    <h2>Upcoming deadlines<span class="count" id="n-upcoming"></span></h2>
-    <p class="hint">Soonest first. Open “Evidence” on any entry to see the official text behind each date.</p>
-    <ul class="cards" id="cards"></ul>
-    <p class="empty" id="no-upcoming" hidden>No upcoming deadlines match.</p>
-  </section>
+  <div class="board" id="board" hidden>
+    <div>
+      <div class="eyebrow">Next paper deadline</div>
+      <h2 id="b-name"></h2>
+      <div class="what" id="b-what"></div>
+      <div class="where" id="b-where"></div>
+      <div class="links" id="b-links"></div>
+    </div>
+    <div class="clock" aria-label="Time left">
+      <div><b id="c-d">0</b><span>days</span></div>
+      <div><b id="c-h">00</b><span>hours</span></div>
+      <div><b id="c-m">00</b><span>min</span></div>
+      <div><b id="c-s">00</b><span>sec</span></div>
+    </div>
+  </div>
 
-  <section id="passed" hidden>
-    <h2>Passed deadlines<span class="count" id="n-passed"></span></h2>
-    <p class="hint">Most recent first.</p>
-    <div class="tablewrap"><table>
-      <thead><tr><th>Conference</th><th>Paper deadline</th><th>Location</th><th>Conference dates</th><th>Source</th></tr></thead>
-      <tbody id="passed-rows"></tbody>
-    </table></div>
-  </section>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search a conference or a city" aria-label="Search conferences">
+    <span class="tally" id="tally"></span>
+  </div>
 
-  <section id="waiting" hidden>
-    <h2>Not available yet<span class="count" id="n-waiting"></span></h2>
-    <p class="hint">Conferences whose official site could not be read automatically. Nothing is guessed in their place.</p>
+  <div class="timeline" id="timeline"></div>
+
+  <section class="ref" id="waiting" hidden>
+    <h2>Not available yet<span id="n-waiting"></span></h2>
+    <p>These conferences are tracked, but their official site could not be read yet. Nothing is guessed in their place.</p>
     <div class="tablewrap"><table>
       <thead><tr><th>Conference</th><th>Status</th><th>Details</th></tr></thead>
       <tbody id="waiting-rows"></tbody>
     </table></div>
   </section>
 
-  <section id="nextyear" hidden>
-    <h2>Next year's websites<span class="count" id="n-next"></span></h2>
-    <p class="hint">Conference sites move to a new address each year. These addresses are guessed from the current
-      one and are only used once the new site is live and identifies itself as the new edition.</p>
+  <section class="ref" id="nextyear" hidden>
+    <h2>Next year's websites<span id="n-next"></span></h2>
+    <p>Conference sites move to a new address each year. Each address below is predicted from this year's and is
+       used only after the new site goes live.</p>
     <div class="tablewrap"><table>
-      <thead><tr><th>Conference</th><th>Guessed address</th><th>Status</th><th>Last check</th></tr></thead>
+      <thead><tr><th>Conference</th><th>Predicted address</th><th>Status</th><th>Last check</th></tr></thead>
       <tbody id="next-rows"></tbody>
     </table></div>
   </section>
 
   <footer>
-    <p>Directory websites are used only to find official conference sites; every date and location here comes from
-       the official site itself. Always confirm on the official page before submitting.</p>
-    <p>Data: <a href="data/conferences.json">conferences.json</a> · <a href="data/todos.json">todos.json</a> ·
-       <a href="data/official_sites.json">official_sites.json</a></p>
+    <p>Every date and location comes from the conference's own website. Times count down to the end of the deadline
+       day, Anywhere on Earth (UTC−12). Confirm on the official page before you submit.</p>
+    <p>Data, with the source text for every value: <a href="data/conferences.json">conferences.json</a> ·
+       <a href="data/todos.json">todos.json</a> · <a href="data/official_sites.json">official_sites.json</a></p>
   </footer>
 </main>
 <script>
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls;
                                  if (text != null) e.textContent = text; return e; };
-const link = (href, text) => { const a = el('a', null, text); a.href = href; a.rel = 'noopener'; return a; };
+const link = (href, text, cls) => { const a = el('a', cls, text); a.href = href; a.rel = 'noopener'; return a; };
 const utc = iso => new Date(iso + 'T12:00:00Z');
-const fmt = iso => utc(iso).toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
 const part = (iso, opt) => utc(iso).toLocaleDateString('en-GB', { ...opt, timeZone: 'UTC' });
+const fmt = iso => part(iso, { year: 'numeric', month: 'short', day: 'numeric' });
 const due = iso => new Date(iso + 'T23:59:59-12:00');   // end of day, Anywhere on Earth
 const shortUrl = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const cell = (cls, content) => { const td = el('td', cls); td.append(content); return td; };
+const pad = n => String(n).padStart(2, '0');
+const DAY = 864e5, RUNWAY_DAYS = 120;
 const STATUS = {
   'robots': ['Blocked by robots.txt', 'stop'], 'no-adapter': ['Parser not written', 'stop'],
   'not-published': ['Site not published yet', 'wait'], 'edition': ['Site not updated yet', 'wait'],
   'no-deadline': ['Deadline not announced', 'wait'], 'partial': ['Partly collected', 'wait'],
   'layout-changed': ['Page layout changed', 'stop'], 'fetch': ['Temporarily unreachable', 'wait'],
 };
-let records = [], todos = [], inventory = { sites: [], rollover_candidates: [] };
+let records = [], todos = [], inventory = { sites: [], rollover_candidates: [] }, next = null;
 
-function countdown(ms) {
-  const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5);
-  const text = d >= 2 ? `${d} days left` : d === 1 ? `1 day ${h}h left` : `${h}h ${Math.floor(ms % 36e5 / 6e4)}m left`;
-  return [text, d < 14 ? 'soon' : d < 45 ? 'mid' : 'far'];
+function row(r, ms) {
+  const passed = ms < 0, days = Math.floor(Math.abs(ms) / DAY);
+  const tone = passed ? 'passed' : days < 14 ? 'hot' : days < 45 ? 'warm' : 'calm';
+  const li = el('div', 'row ' + tone);
+
+  const when = el('div', 'when');
+  when.append(el('div', 'm', part(r.deadline, { month: 'short' })), el('div', 'd', part(r.deadline, { day: 'numeric' })),
+              el('div', 'w', passed ? part(r.deadline, { year: 'numeric' }) : part(r.deadline, { weekday: 'short' })));
+
+  const main = el('div');
+  const name = el('div', 'conf'); name.append(link(r.website, r.name));
+  if (r.stale) name.append(el('span', 'tag', 'not re-checked recently'));
+  if (r.origin === 'rollover') name.append(el('span', 'tag', 'new site found automatically'));
+  const meta = el('div', 'meta');
+  if (r.location) meta.append(el('span', null, r.location));
+  if (r.conference_dates) meta.append(el('span', null, r.conference_dates));
+  const sub = el('div', 'sub');
+  sub.append(link(r.dates_url, r.deadline_label.replace(/:$/, '')));
+  if (r.abstract_deadline) sub.append(` · abstract due ${fmt(r.abstract_deadline)}`);
+  const other = r.deadlines.filter(d => d.kind === 'paper' && d.date !== r.deadline);
+  if (other.length) sub.append(` · other rounds ${other.map(d => fmt(d.date)).join(', ')}`);
+  main.append(name, meta, sub);
+
+  const left = el('div', 'left');
+  if (passed) {
+    left.append(el('span', 'chip', 'Passed'), el('div', 'ago', days === 0 ? 'today' : days === 1 ? 'yesterday' : `${days} days ago`));
+  } else {
+    const n = el('div', 'n', days >= 1 ? String(days) : `${Math.floor(ms / 36e5)}h ${pad(Math.floor(ms % 36e5 / 6e4))}m`);
+    n.append(el('small', null, days >= 1 ? (days === 1 ? 'day left' : 'days left') : 'left'));
+    const bar = el('div', 'runway'); const fill = el('i');
+    fill.style.width = Math.max(4, Math.round(100 * (1 - Math.min(days, RUNWAY_DAYS) / RUNWAY_DAYS))) + '%';
+    bar.append(fill); left.append(n, bar);
+  }
+  li.append(when, main, left);
+  return li;
 }
 
-function card(r, ms) {
-  const li = el('li', 'card');
-  const cal = el('div', 'cal');
-  cal.append(el('div', 'mon', part(r.deadline, { month: 'short' })), el('div', 'day', part(r.deadline, { day: 'numeric' })),
-             el('div', 'yr', part(r.deadline, { year: 'numeric' })));
-  const head = el('div'); const name = el('div', 'name'); name.append(link(r.website, r.name));
-  if (r.stale) name.append(el('span', 'tag', 'not re-verified recently'));
-  if (r.origin === 'rollover') name.append(el('span', 'tag', 'new site found automatically'));
-  const facts = el('div', 'facts');
-  if (r.location) facts.append(el('span', null, r.location));
-  if (r.conference_dates) facts.append(el('span', null, r.conference_dates));
-  head.append(name, facts);
-  const [text, cls] = countdown(ms);
-  const detail = el('div', 'detail');
-  detail.append(el('div', 'row', `${r.deadline_label.replace(/:$/, '')} — ${fmt(r.deadline)}`));
-  if (r.abstract_deadline) detail.append(el('div', 'row', `Abstract / registration due ${fmt(r.abstract_deadline)}`));
-  const other = r.deadlines.filter(d => d.kind === 'paper' && d.date !== r.deadline);
-  if (other.length) detail.append(el('div', 'row', 'Other rounds: ' + other.map(d => fmt(d.date)).join(', ')));
-  const ev = el('details', 'ev'); ev.append(el('summary', null, 'Evidence'));
-  const quote = (title, e) => { const b = el('blockquote'); b.append(`“${e.quote}”`);
-    const s = el('small'); s.append(title + ' — ', link(e.url, shortUrl(e.url))); b.append(s); ev.append(b); };
-  for (const d of r.deadlines) for (const e of d.evidence) quote(d.label.replace(/:$/, ''), e);
-  for (const e of r.evidence.location) quote('Location', e);
-  for (const e of r.evidence.conference_dates) quote('Conference dates', e);
-  ev.append(el('div', 'row', 'Last verified ' + fmt(r.last_verified)));
-  detail.append(ev);
-  li.append(cal, head, el('div', 'pill ' + cls, text), detail);
-  return li;
+function monthHead(title, count) {
+  const h = el('div', 'month'); h.append(el('h3', null, title), el('span', null, count)); return h;
 }
 
 function render() {
@@ -226,28 +273,50 @@ function render() {
   const upcoming = rows.filter(x => x.ms >= 0).sort((a, b) => a.ms - b.ms);
   const passed = rows.filter(x => x.ms < 0).sort((a, b) => b.ms - a.ms);
 
-  const up = upcoming.filter(x => hit(x.r));
-  $('cards').replaceChildren(...up.map(x => card(x.r, x.ms)));
-  $('no-upcoming').hidden = up.length > 0;
-  $('n-upcoming').textContent = up.length;
+  next = upcoming.length ? upcoming[0].r : null;
+  $('board').hidden = !next;
+  if (next) {
+    $('b-name').textContent = next.name;
+    $('b-what').textContent = `${next.deadline_label.replace(/:$/, '')}, ${part(next.deadline, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`;
+    $('b-where').textContent = [next.location, next.conference_dates].filter(Boolean).join(' · ');
+    $('b-links').replaceChildren(link(next.website, 'Official site', 'btn'), link(next.dates_url, 'Dates page', 'btn ghost'));
+    tick();
+  }
 
-  const pa = passed.filter(x => hit(x.r));
-  $('passed').hidden = passed.length === 0;
-  $('n-passed').textContent = pa.length;
-  $('passed-rows').replaceChildren(...pa.map(({ r }) => {
-    const tr = el('tr');
-    const when = el('span'); when.append(fmt(r.deadline));
-    tr.append(cell('strong', link(r.website, r.name)), cell('num', when), cell(null, r.location || '—'),
-              cell(null, r.conference_dates || '—'), cell('num', link(r.dates_url, 'Official dates')));
-    return tr;
-  }));
+  const out = [], up = upcoming.filter(x => hit(x.r)), pa = passed.filter(x => hit(x.r));
+  let current = '';
+  for (const x of up) {
+    const m = part(x.r.deadline, { month: 'long', year: 'numeric' });
+    if (m !== current) {
+      current = m;
+      const n = up.filter(y => part(y.r.deadline, { month: 'long', year: 'numeric' }) === m).length;
+      out.push(monthHead(m, n === 1 ? '1 deadline' : `${n} deadlines`));
+    }
+    out.push(row(x.r, x.ms));
+  }
+  if (!up.length) out.push(el('p', 'empty', q ? 'No upcoming deadline matches your search.' : 'No upcoming deadlines are published right now.'));
+  if (pa.length) {
+    out.push(monthHead('Passed', pa.length === 1 ? '1 deadline, most recent first' : `${pa.length} deadlines, most recent first`));
+    for (const x of pa) out.push(row(x.r, x.ms));
+  }
+  $('timeline').replaceChildren(...out);
 
-  $('stats').replaceChildren(...[[upcoming.length, 'upcoming'], [passed.length, 'passed'], [todos.length, 'not available yet']]
-    .map(([n, t]) => { const s = el('span', 'stat'); s.append(el('b', null, n), ' ' + t); return s; }));
-  if (window.generatedAt) { const s = el('span', 'stat'); s.append('Updated ', el('b', null, window.generatedAt)); $('stats').append(s); }
+  const tally = $('tally'); tally.replaceChildren();
+  [[upcoming.length, 'upcoming'], [passed.length, 'passed'], [todos.length, 'not available yet']].forEach(([n, t], i) => {
+    if (i) tally.append(' · '); tally.append(el('b', null, n), ' ' + t); });
 }
 
-function renderStatic() {
+function tick() {
+  if (!next) return;
+  const ms = due(next.deadline) - Date.now();
+  if (ms < 0) return render();
+  $('c-d').textContent = Math.floor(ms / DAY);
+  $('c-h').textContent = pad(Math.floor(ms % DAY / 36e5));
+  $('c-m').textContent = pad(Math.floor(ms % 36e5 / 6e4));
+  $('c-s').textContent = pad(Math.floor(ms % 6e4 / 1e3));
+}
+
+function renderTables() {
   const names = Object.fromEntries([...inventory.sites, ...records].filter(x => x.name).map(x => [x.series, x.name.replace(/ \d{4}$/, '')]));
   const title = id => { const m = id.match(/^(.*)-(\d{4})$/); return m ? `${names[m[1]] || m[1].toUpperCase()} ${m[2]}` : id; };
 
@@ -256,31 +325,31 @@ function renderStatic() {
   $('waiting-rows').replaceChildren(...todos.map(t => {
     const [label, cls] = STATUS[t.kind] || ['Needs attention', 'stop'];
     const tr = el('tr');
-    tr.append(cell('strong', t.url ? link(t.url, title(t.id)) : title(t.id)), cell(null, el('span', 'badge ' + cls, label)),
+    tr.append(cell('strong', t.url ? link(t.url, title(t.id)) : title(t.id)), cell(null, el('span', 'chip ' + cls, label)),
               cell('wrap', t.reason));
     return tr;
   }));
 
-  const seen = new Set(), next = [];
+  const seen = new Set(), guesses = [];
   for (const s of inventory.sites.filter(s => s.origin === 'rollover')) {
     seen.add(s.id);
-    next.push({ id: s.id, url: s.url, live: true, checked: s.last_seen,
-                detail: s.status === 'collected' ? 'Live and collected' : 'Live — details not published yet' });
+    guesses.push({ id: s.id, url: s.url, live: true, checked: s.last_seen,
+                   detail: s.status === 'collected' ? 'Live and collected' : 'Live, dates not published yet' });
   }
   for (const c of inventory.rollover_candidates) {
     const id = `${c.series}-${c.year}`;
     if (seen.has(id)) continue;
-    next.push({ id, url: c.url, live: c.status === 'live', checked: c.checked,
-                detail: c.status === 'live' ? 'Live' : /not checked/.test(c.detail) ? 'Not checked (robots.txt)' : 'Not live yet' });
+    guesses.push({ id, url: c.url, live: c.status === 'live', checked: c.checked,
+                   detail: c.status === 'live' ? 'Live' : /not checked/.test(c.detail) ? 'Not checked (robots.txt)' : 'Not live yet' });
   }
-  next.sort((a, b) => b.live - a.live || a.id.localeCompare(b.id));
-  $('nextyear').hidden = next.length === 0;
-  $('n-next').textContent = next.length;
-  $('next-rows').replaceChildren(...next.map(n => {
+  guesses.sort((a, b) => b.live - a.live || a.id.localeCompare(b.id));
+  $('nextyear').hidden = guesses.length === 0;
+  $('n-next').textContent = guesses.length;
+  $('next-rows').replaceChildren(...guesses.map(g => {
     const tr = el('tr');
-    const cls = n.live ? 'ok' : /robots/.test(n.detail) ? 'stop' : 'wait';
-    tr.append(cell('strong', title(n.id)), cell('url', n.live ? link(n.url, shortUrl(n.url)) : shortUrl(n.url)),
-              cell(null, el('span', 'badge ' + cls, n.detail)), cell('num', n.checked ? fmt(n.checked) : '—'));
+    const cls = g.live ? 'ok' : /robots/.test(g.detail) ? 'stop' : '';
+    tr.append(cell('strong', title(g.id)), cell('url', g.live ? link(g.url, shortUrl(g.url)) : shortUrl(g.url)),
+              cell(null, el('span', 'chip ' + cls, g.detail)), cell('num', g.checked ? fmt(g.checked) : ''));
     return tr;
   }));
 }
@@ -290,16 +359,16 @@ async function load() {
   try {
     const [c, t] = await Promise.all([get('data/conferences.json'), get('data/todos.json')]);
     records = c.conferences; todos = t.todos;
-    window.generatedAt = new Date(c.generated_at).toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    $('stamp').textContent = 'Checked against official sites on ' + new Date(c.generated_at)
+      .toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
     inventory = await get('data/official_sites.json').catch(() => inventory);
-    render(); renderStatic();
+    render(); renderTables();
+    setInterval(tick, 1000); setInterval(render, 60000);
   } catch (err) {
-    $('no-upcoming').hidden = false;
-    $('no-upcoming').textContent = 'Could not load the data files (' + err.message + ').';
+    $('timeline').replaceChildren(el('p', 'empty', 'The deadline data could not be loaded (' + err.message + '). Reload the page to try again.'));
   }
 }
 $('q').addEventListener('input', render);
-setInterval(render, 60000);
 load();
 </script>
 </body>
