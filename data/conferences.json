@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T17:32:28Z",
+  "generated_at": "2026-12-22T18:15:15Z",
   "note": "All facts are read from official conference pages; see each record's evidence.",
   "conferences": [
     {
@@ -123,6 +123,64 @@
       "stale": false
     },
     {
+      "id": "corl-2026",
+      "series": "corl",
+      "year": 2026,
+      "name": "CoRL 2026",
+      "website": "https://www.corl.org/",
+      "dates_url": "https://www.corl.org/contributions/instruction-for-authors",
+      "deadline": "2026-05-28",
+      "deadline_label": "Paper submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline",
+          "date": "2026-05-28",
+          "date_text": "Thursday (5/28) EOD",
+          "evidence": [
+            {
+              "url": "https://www.corl.org/contributions/instruction-for-authors",
+              "quote": "Please note that the paper submission deadline is Thursday (5/28) EOD"
+            },
+            {
+              "url": "https://www.corl.org/",
+              "quote": "CoRL 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Austin, Texas, US",
+      "conference_dates": "November 9-12, 2026",
+      "conference_start": "2026-11-09",
+      "conference_end": "2026-11-12",
+      "evidence": {
+        "edition": {
+          "url": "https://www.corl.org/",
+          "quote": "CoRL 2026"
+        },
+        "location": [
+          {
+            "url": "https://www.corl.org/",
+            "quote": "Conference on Robot Learning November 9-12 , 202 6 | Austin , Texas, US"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://www.corl.org/",
+            "quote": "Conference on Robot Learning November 9-12 , 202 6 | Austin , Texas, US"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://www.corl.org/",
+        "https://www.corl.org/contributions/instruction-for-authors"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
       "id": "wacv-2027",
       "series": "wacv",
       "year": 2027,
@@ -209,6 +267,60 @@
         "https://wacv.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "icra-2027",
+      "series": "icra",
+      "year": 2027,
+      "name": "ICRA 2027",
+      "website": "https://2027.ieee-icra.org/",
+      "dates_url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+      "deadline": "2026-09-16",
+      "deadline_label": "Paper submission deadline:",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline:",
+          "date": "2026-09-16",
+          "date_text": "September 16, 2026 (23:59 PST)",
+          "evidence": [
+            {
+              "url": "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/",
+              "quote": "Paper submission deadline: September 16, 2026 (23:59 PST)"
+            }
+          ]
+        }
+      ],
+      "location": "Coex, Seoul, South Korea",
+      "conference_dates": "May 24–28, 2027",
+      "conference_start": "2027-05-24",
+      "conference_end": "2027-05-28",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieee-icra.org/",
+          "quote": "2027 IEEE International Conference on Robotics and Automation (ICRA) IEEE ICRA 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.ieee-icra.org/",
+            "quote": "📍 Coex, Seoul, South Korea"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieee-icra.org/",
+            "quote": "📍 Coex, Seoul, South Korea 📅 May 24–28, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieee-icra.org/",
+        "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"
+      ],
+      "origin": "manual",
       "last_verified": "2026-12-22",
       "stale": false
     },
@@ -395,6 +507,71 @@
         "https://aistats.org/aistats2027/dates.html"
       ],
       "origin": "directory",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "aamas-2027",
+      "series": "aamas",
+      "year": 2027,
+      "name": "AAMAS 2027",
+      "website": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "dates_url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "deadline": "2026-10-08",
+      "deadline_label": "Paper Deadline:",
+      "abstract_deadline": "2026-10-01",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract Deadline:",
+          "date": "2026-10-01",
+          "date_text": "1 Oct 2026",
+          "evidence": [
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+              "quote": "Abstract Deadline: 1 Oct 2026"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Paper Deadline:",
+          "date": "2026-10-08",
+          "date_text": "8 Oct 2026",
+          "evidence": [
+            {
+              "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+              "quote": "Paper Deadline: 8 Oct 2026"
+            }
+          ]
+        }
+      ],
+      "location": "JW Marriott Hotel, Hanoi, Vietnam",
+      "conference_dates": "3–7 May 2027",
+      "conference_start": "2027-05-03",
+      "conference_end": "2027-05-07",
+      "evidence": {
+        "edition": {
+          "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+          "quote": "AAMAS 2027"
+        },
+        "location": [
+          {
+            "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+            "quote": "Venue: JW Marriott Hotel, Hanoi, Vietnam"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+            "quote": "Date: 3–7 May 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+      ],
+      "origin": "manual",
       "last_verified": "2026-12-22",
       "stale": false
     },

@@ -16,14 +16,14 @@ from .official import ADAPTERS
 from .official.base import Doc
 
 
-def bump_year(url: str, year: int) -> str:
+def bump_year(url: str, year: int, step: int = 1) -> str:
     """Replace year tokens for ``year`` in ``url`` with ``year + 1``.
 
     Four-digit years are replaced wherever they stand alone; two-digit years only when
     they directly follow letters or a separator and end a path/host segment
     (``aaai-27/`` or ``icml27.``), to avoid touching unrelated numbers.
     """
-    nxt = year + 1
+    nxt = year + step
     out = re.sub(rf"(?<!\d){year}(?!\d)", str(nxt), url)
     if out != url:
         return out
@@ -32,9 +32,14 @@ def bump_year(url: str, year: int) -> str:
     return scheme + sep + rest
 
 
-def candidate_url(series: str, year: int, url: str) -> str:
+def interval(series: str) -> int:
     adapter = ADAPTERS.get(series)
-    return (adapter and adapter.site_url(year + 1)) or bump_year(url, year)
+    return adapter.interval if adapter else 1
+
+
+def candidate_url(series: str, year: int, url: str) -> str:
+    adapter, step = ADAPTERS.get(series), interval(series)
+    return (adapter and adapter.site_url(year + step)) or bump_year(url, year, step)
 
 
 def shows_edition(series: str, year: int, doc: Doc) -> str | None:
@@ -54,20 +59,21 @@ def shows_edition(series: str, year: int, doc: Doc) -> str | None:
 
 
 def probe(series: str, year: int, url: str, client) -> dict:
-    """Check whether the ``year + 1`` site exists.  Returns a rollover record."""
+    """Check whether the next edition's site exists.  Returns a rollover record."""
+    nxt = year + interval(series)
     cand = candidate_url(series, year, url)
-    rec = {"series": series, "year": year + 1, "url": cand, "guessed_from": url, "status": "pending"}
+    rec = {"series": series, "year": nxt, "url": cand, "guessed_from": url, "status": "pending"}
     try:
         page = client.get(cand)
-    except CrawlRefused as exc:
-        return rec | {"detail": f"not checked: {exc}"}
     except Unreachable:
         return rec | {"detail": "not live yet (host does not exist or is unreachable)"}
+    except CrawlRefused as exc:
+        return rec | {"detail": f"not checked: {exc}"}
     except FetchError as exc:
         return rec | {"detail": f"not live yet ({exc})"}
-    if cand != url and str(year) in page.final_url and str(year + 1) not in page.final_url:
+    if cand != url and str(year) in page.final_url and str(nxt) not in page.final_url:
         return rec | {"detail": f"redirects back to the {year} site ({page.final_url})"}
-    proof = shows_edition(series, year + 1, Doc.from_html(page.final_url, page.html))
+    proof = shows_edition(series, nxt, Doc.from_html(page.final_url, page.html))
     if proof is None:
-        return rec | {"detail": f"reachable, but the page does not identify itself as the {year + 1} edition"}
+        return rec | {"detail": f"reachable, but the page does not identify itself as the {nxt} edition"}
     return rec | {"status": "live", "detail": f"page identifies itself: {proof[:120]!r}"}

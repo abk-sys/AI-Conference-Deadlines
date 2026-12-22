@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T17:32:28Z",
+  "generated_at": "2026-12-22T18:15:15Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {
@@ -27,6 +27,22 @@
       "last_seen": "2026-12-21",
       "status": "robots",
       "name": "AAAI 2027"
+    },
+    {
+      "id": "aamas-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "aamas",
+      "year": 2027,
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "AAMAS 2027"
     },
     {
       "id": "acl-2027",
@@ -78,6 +94,22 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "COLT 2027"
+    },
+    {
+      "id": "corl-2026",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "corl",
+      "year": 2026,
+      "url": "https://www.corl.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "CoRL 2026"
     },
     {
       "id": "cvpr-2027",
@@ -276,6 +308,22 @@
       "name": "ICML 2027"
     },
     {
+      "id": "icra-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "icra",
+      "year": 2027,
+      "url": "https://2027.ieee-icra.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "ICRA 2027"
+    },
+    {
       "id": "ijcai-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -457,6 +505,15 @@
       "checked": "2026-12-22"
     },
     {
+      "series": "aamas",
+      "year": 2028,
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2028/",
+      "guessed_from": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 404 for https://warwick.ac.uk/fac/sci/dcs/aamas2028/)",
+      "checked": "2026-12-22"
+    },
+    {
       "series": "acl",
       "year": 2028,
       "url": "https://2028.aclweb.org/",
@@ -484,6 +541,15 @@
       "checked": "2026-12-22"
     },
     {
+      "series": "corl",
+      "year": 2027,
+      "url": "https://www.corl.org/",
+      "guessed_from": "https://www.corl.org/",
+      "status": "pending",
+      "detail": "reachable, but the page does not identify itself as the 2027 edition",
+      "checked": "2026-12-22"
+    },
+    {
       "series": "cvpr",
       "year": 2028,
       "url": "https://cvpr.thecvf.com/Conferences/2028",
@@ -503,11 +569,11 @@
     },
     {
       "series": "eccv",
-      "year": 2027,
-      "url": "https://eccv.ecva.net/Conferences/2027",
+      "year": 2028,
+      "url": "https://eccv.ecva.net/Conferences/2028",
       "guessed_from": "https://eccv.ecva.net/",
       "status": "pending",
-      "detail": "not live yet (HTTP 404 for https://eccv.ecva.net/Conferences/2027)",
+      "detail": "not live yet (HTTP 404 for https://eccv.ecva.net/Conferences/2028)",
       "checked": "2026-12-22"
     },
     {
@@ -530,11 +596,11 @@
     },
     {
       "series": "iccv",
-      "year": 2028,
-      "url": "https://iccv.thecvf.com/Conferences/2028",
+      "year": 2029,
+      "url": "https://iccv.thecvf.com/Conferences/2029",
       "guessed_from": "https://iccv.thecvf.com/",
       "status": "pending",
-      "detail": "not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2028)",
+      "detail": "not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2029)",
       "checked": "2026-12-22"
     },
     {
@@ -565,6 +631,15 @@
       "checked": "2026-12-22"
     },
     {
+      "series": "icra",
+      "year": 2028,
+      "url": "https://2028.ieee-icra.org/",
+      "guessed_from": "https://2027.ieee-icra.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-22"
+    },
+    {
       "series": "ijcai",
       "year": 2028,
       "url": "https://2028.ijcai.org/",
@@ -579,7 +654,7 @@
       "url": "https://ijcnn.org/2028",
       "guessed_from": "https://ijcnn.org/2027",
       "status": "pending",
-      "detail": "not live yet (HTTP 404 for https://ijcnn.org/2028)",
+      "detail": "not live yet (TimeoutError: The read operation timed out for https://ijcnn.org/2028)",
       "checked": "2026-12-22"
     },
     {

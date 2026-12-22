@@ -10,7 +10,7 @@ from .discovery import DISCOVERY_ADAPTERS, split_slug
 from .http import CrawlRefused, FetchError, Unreachable
 from .official import ADAPTERS
 from .official.base import MAX_PAGES, Doc, Extraction, norm
-from .rollover import probe
+from .rollover import interval, probe
 
 KEEP_PAST_YEARS = 1      # drop inventory entries older than (current year - this)
 STALE_DAYS = 21          # how long a record survives transient fetch failures
@@ -78,7 +78,7 @@ def roll_over(sites: dict[str, dict], client, today: dt.date) -> list[dict]:
         if s["series"] not in newest or s["year"] > newest[s["series"]]["year"]:
             newest[s["series"]] = s
     targets = [s for s in newest.values()
-               if s["year"] <= today.year + 1 and f"{s['series']}-{s['year'] + 1}" not in sites]
+               if s["year"] <= today.year + 1 and f"{s['series']}-{s['year'] + interval(s['series'])}" not in sites]
     with ThreadPoolExecutor(8) as pool:
         results = list(pool.map(lambda s: probe(s["series"], s["year"], s["url"], client), targets))
     stamp, added = today.isoformat(), []
@@ -151,7 +151,9 @@ def collect_site(site: dict, client, today: dt.date):
     hosts = {urlsplit(site["url"]).netloc.removeprefix("www.")} | \
             {urlsplit(adapter.site_url(site["year"]) or site["url"]).netloc.removeprefix("www.")}
     docs: dict[str, Doc] = {}
-    for spec in specs:
+    queue, followed = list(specs), False
+    while queue:
+        spec = queue.pop(0)
         if urlsplit(spec.url).netloc.removeprefix("www.") not in hosts:
             return None, _todo(site, "adapter-bug", f"adapter requested off-site page {spec.url}"), False
         try:
@@ -164,8 +166,14 @@ def collect_site(site: dict, client, today: dt.date):
                 why = (f"the {site['year']} {spec.role} page is not published yet ({exc})" if gone
                        else f"{spec.role} page could not be fetched ({exc})")
                 return None, _todo(site, "not-published" if gone else "fetch", why), not gone
+            if not queue and not followed:
+                followed = True
+                queue = adapter.more_pages(docs, site["year"])[:MAX_PAGES - len(docs)]
             continue
         docs[spec.role] = Doc.from_html(spec.url, page.html)
+        if not queue and not followed:      # pages only reachable through a link on a fetched page
+            followed = True
+            queue = adapter.more_pages(docs, site["year"])[:MAX_PAGES - len(docs)]
 
     try:
         ext = adapter.run(docs, site["year"])

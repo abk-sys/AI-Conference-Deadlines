@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime as dt
 import re
 from dataclasses import dataclass, field
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
@@ -30,15 +31,33 @@ def html_lines(html: str) -> list[str]:
     return [ln for ln in (norm(x) for x in soup.get_text("\n").split("\n")) if ln]
 
 
+def html_links(html: str, base_url: str) -> list[list[str]]:
+    """[link text, absolute URL] for every link on the page (used to find a CFP page whose
+    address changes from year to year)."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for a in soup.find_all("a", href=True):
+        pair = [norm(a.get_text(" ")), urljoin(base_url, a["href"]).split("#")[0]]
+        if pair[0] and pair[1].startswith("http") and pair not in out:
+            out.append(pair)
+    return out
+
+
 @dataclass
 class Doc:
     """One fetched official page, as the ordered list of its visible text lines."""
     url: str
     lines: list[str]
+    links: list[list[str]] = field(default_factory=list)
 
     @classmethod
     def from_html(cls, url: str, html: str) -> "Doc":
-        return cls(url, html_lines(html))
+        return cls(url, html_lines(html), html_links(html, url))
+
+    def link(self, text_pattern: str) -> str | None:
+        """URL of the first link whose text entirely matches ``text_pattern``."""
+        rx = re.compile(text_pattern, re.I)
+        return next((href for text, href in self.links if rx.fullmatch(text)), None)
 
     @property
     def text(self) -> str:
@@ -177,6 +196,7 @@ class Adapter:
     series: str = ""        # slug prefix used in conference ids, e.g. "icml"
     acronym: str = ""       # short display name, e.g. "ICML"
     edition_pattern: str = ""   # regex with one group capturing the edition year on the landing page
+    interval: int = 1           # years between editions (2 for biennial conferences)
 
     def site_url(self, year: int) -> str | None:
         """URL of this conference's site for ``year`` when the site has a known per-year
@@ -185,6 +205,10 @@ class Adapter:
 
     def pages(self, url: str, year: int) -> list[PageSpec]:
         return [PageSpec("home", url)]
+
+    def more_pages(self, docs: dict[str, Doc], year: int) -> list[PageSpec]:
+        """Further pages whose address is only known from a link on an already fetched page."""
+        return []
 
     def extract(self, docs: dict[str, Doc], year: int, out: Extraction) -> None:
         raise NotImplementedError

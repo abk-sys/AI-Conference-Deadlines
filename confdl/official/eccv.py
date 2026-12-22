@@ -7,6 +7,7 @@ class ECCVAdapter(Adapter):
     series = "eccv"
     acronym = "ECCV"
     edition_pattern = r"European Conference on Computer Vision.*ECCV (\d{4})$"
+    interval = 2            # held every second year
     BASE = "https://eccv.ecva.net"
 
     def site_url(self, year):

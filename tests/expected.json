@@ -399,5 +399,52 @@
   "conference_dates": "Monday, Jan 4 through Friday, Jan 8, 2027",
   "conference_start": "2027-01-04",
   "conference_end": "2027-01-08"
+ },
+ "icra-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-09-16",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Coex, Seoul, South Korea",
+  "conference_dates": "May 24–28, 2027",
+  "conference_start": "2027-05-24",
+  "conference_end": "2027-05-28"
+ },
+ "aamas-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-10-01",
+    "Abstract Deadline:"
+   ],
+   [
+    "paper",
+    "2026-10-08",
+    "Paper Deadline:"
+   ]
+  ],
+  "location": "JW Marriott Hotel, Hanoi, Vietnam",
+  "conference_dates": "3–7 May 2027",
+  "conference_start": "2027-05-03",
+  "conference_end": "2027-05-07"
+ },
+ "corl-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "paper",
+    "2026-05-28",
+    "Paper submission deadline"
+   ]
+  ],
+  "location": "Austin, Texas, US",
+  "conference_dates": "November 9-12, 2026",
+  "conference_start": "2026-11-09",
+  "conference_end": "2026-11-12"
  }
 }

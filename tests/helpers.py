@@ -16,12 +16,13 @@ def fixture(slug: str) -> dict:
 
 
 def fixture_docs(slug: str) -> dict:
-    return {role: Doc(p["url"], p["lines"]) for role, p in fixture(slug)["pages"].items()}
+    return {role: Doc(p["url"], p["lines"], p.get("links", [])) for role, p in fixture(slug)["pages"].items()}
 
 
-def as_html(lines) -> str:
+def as_html(lines, links=()) -> str:
     esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;")   # noqa: E731
-    return "<html><body>" + "".join(f"<p>{esc(ln)}</p>" for ln in lines) + "</body></html>"
+    anchors = "".join(f'<a href="{href}">{esc(text)}</a>' for text, href in links)
+    return "<html><body>" + "".join(f"<p>{esc(ln)}</p>" for ln in lines) + anchors + "</body></html>"
 
 
 class FakeClient:
@@ -35,7 +36,7 @@ class FakeClient:
 
     def add_fixture(self, slug):
         for p in fixture(slug)["pages"].values():
-            self.pages[p["url"]] = as_html(p["lines"])
+            self.pages[p["url"]] = as_html(p["lines"], p.get("links", []))
         return self
 
     def check(self, url):

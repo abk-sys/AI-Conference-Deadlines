@@ -7,7 +7,20 @@
       "enabled": true
     }
   ],
-  "official_sites": [],
+  "official_sites": [
+    {
+      "id": "aamas-2027",
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
+    },
+    {
+      "id": "corl-2026",
+      "url": "https://www.corl.org/"
+    },
+    {
+      "id": "icra-2027",
+      "url": "https://2027.ieee-icra.org/"
+    }
+  ],
   "rollover": {
     "enabled": true
   }

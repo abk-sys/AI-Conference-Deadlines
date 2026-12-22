@@ -41,6 +41,8 @@ class Dates(unittest.TestCase):
         self.assertIsNone(parse_date("August 7 to 13, 2027"))
         self.assertIsNone(parse_date("May 3, 2027 - May 6, 2027"))
         self.assertIsNone(parse_date("TBD"))
+        self.assertIsNone(parse_date("Thursday (5/28) EOD"))                     # month/day needs a year
+        self.assertEqual(parse_date("Thursday (5/28) EOD", 2026), D(2026, 5, 28))
         self.assertIsNone(parse_date("February 30, 2027"))
 
     def test_ranges(self):
@@ -176,6 +178,12 @@ class Rollover(unittest.TestCase):
         res = probe("acl", 2027, "https://2027.aclweb.org/", refused)
         self.assertEqual(res["status"], "pending")
         self.assertEqual(refused.requested, [])
+
+    def test_biennial_conferences_skip_a_year(self):
+        client = FakeClient({"https://eccv.ecva.net/Conferences/2028": as_html(
+            ["The 20th European Conference on Computer Vision -- ECCV 2028"])})
+        res = probe("eccv", 2026, "https://eccv.ecva.net/", client)
+        self.assertEqual((res["year"], res["status"]), (2028, "live"))
 
     def test_platform_sites_use_the_adapters_year_pattern(self):
         client = FakeClient({"https://icml.cc/Conferences/2028": as_html(["ICML 2028"])})

@@ -7,6 +7,7 @@ class ICCVAdapter(Adapter):
     series = "iccv"
     acronym = "ICCV"
     edition_pattern = r"^ICCV (\d{4})$"
+    interval = 2            # held every second year
     BASE = "https://iccv.thecvf.com"
 
     def site_url(self, year):

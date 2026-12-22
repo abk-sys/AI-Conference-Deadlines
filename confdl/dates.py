@@ -21,6 +21,9 @@ _DMY = re.compile(rf"(?<![\d:]){_DAY}\s+(?:of\s+)?{_MONTH}(?:\s*,?\s*{_YEAR})?",
 _RANGE = re.compile(r"\d(?:st|nd|rd|th)?\s*(?:[-–—]|\bto\b|\bthrough\b)\s*(?:[A-Za-z]+\.?,?\s+){0,2}\d", re.I)
 
 
+_SLASH = re.compile(r"\((\d{1,2})/(\d{1,2})\)")
+
+
 def _build(m: re.Match, default_year: int | None) -> dt.date | None:
     year = m.group("year") or (m.group("yy") and "20" + m.group("yy")) or default_year
     if not year:
@@ -42,6 +45,13 @@ def parse_date(text: str, default_year: int | None = None) -> dt.date | None:
     if _RANGE.search(text):
         return None
     days, found = set(), set()
+    if default_year:
+        for m in _SLASH.finditer(text):          # "(5/28)": month/day, US order
+            try:
+                found.add(dt.date(default_year, int(m.group(1)), int(m.group(2))))
+                days.add((int(m.group(1)), int(m.group(2))))
+            except ValueError:
+                pass
     for rx in (_MDY, _DMY):
         for m in rx.finditer(text):
             days.add((m.group("mon").lower()[:3], int(m.group("day"))))
