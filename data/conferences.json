@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:15:15Z",
+  "generated_at": "2026-12-22T18:23:15Z",
   "note": "All facts are read from official conference pages; see each record's evidence.",
   "conferences": [
     {
@@ -66,6 +66,72 @@
         "https://eccv.ecva.net/Conferences/2026/Dates"
       ],
       "origin": "directory",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "neurips-2026",
+      "series": "neurips",
+      "year": 2026,
+      "name": "NeurIPS 2026",
+      "website": "https://neurips.cc/",
+      "dates_url": "https://neurips.cc/Conferences/2026/Dates",
+      "deadline": "2026-05-06",
+      "deadline_label": "Full Paper Submission Deadline",
+      "abstract_deadline": "2026-05-04",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Paper Abstract Submission Deadline",
+          "date": "2026-05-04",
+          "date_text": "May 04 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://neurips.cc/Conferences/2026/Dates",
+              "quote": "Paper Abstract Submission Deadline May 04 '26 (Anywhere on Earth)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Full Paper Submission Deadline",
+          "date": "2026-05-06",
+          "date_text": "May 06 '26 (Anywhere on Earth)",
+          "evidence": [
+            {
+              "url": "https://neurips.cc/Conferences/2026/Dates",
+              "quote": "Full Paper Submission Deadline May 06 '26 (Anywhere on Earth)"
+            }
+          ]
+        }
+      ],
+      "location": "Sydney",
+      "conference_dates": "Dec 6 - 12",
+      "conference_start": "2026-12-06",
+      "conference_end": "2026-12-12",
+      "evidence": {
+        "edition": {
+          "url": "https://neurips.cc/Conferences/2026",
+          "quote": "NeurIPS 2026"
+        },
+        "location": [
+          {
+            "url": "https://neurips.cc/Conferences/2026",
+            "quote": "NeurIPS 2026 The Fortieth Annual Conference on Neural Information Processing Systems Sydney"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://neurips.cc/Conferences/2026",
+            "quote": "NeurIPS 2026 The Fortieth Annual Conference on Neural Information Processing Systems Sydney (Main) Dec 6 - 12"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://neurips.cc/Conferences/2026",
+        "https://neurips.cc/Conferences/2026/Dates"
+      ],
+      "origin": "manual",
       "last_verified": "2026-12-22",
       "stale": false
     },
@@ -175,6 +241,59 @@
       "official_pages": [
         "https://www.corl.org/",
         "https://www.corl.org/contributions/instruction-for-authors"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "eacl-2027",
+      "series": "eacl",
+      "year": 2027,
+      "name": "EACL 2027",
+      "website": "https://2027.eacl.org/",
+      "dates_url": "https://2027.eacl.org/",
+      "deadline": "2026-08-03",
+      "deadline_label": "ARR submission deadline (long & short papers):",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "ARR submission deadline (long & short papers):",
+          "date": "2026-08-03",
+          "date_text": "August 3, 2026",
+          "evidence": [
+            {
+              "url": "https://2027.eacl.org/",
+              "quote": "ARR submission deadline (long & short papers): August 3, 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Athens, Greece",
+      "conference_dates": "March 9-14, 2027",
+      "conference_start": "2027-03-09",
+      "conference_end": "2027-03-14",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.eacl.org/",
+          "quote": "Welcome to the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL). EACL 2027 will proudly be hosted in the historic and vibrant city of Athens, Greece, from March 9–14, 2027."
+        },
+        "location": [
+          {
+            "url": "https://2027.eacl.org/",
+            "quote": "of the Association for Computational Linguistics Athens, Greece"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.eacl.org/",
+            "quote": "of the Association for Computational Linguistics Athens, Greece March 9-14, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.eacl.org/"
       ],
       "origin": "manual",
       "last_verified": "2026-12-22",
@@ -319,6 +438,71 @@
       "official_pages": [
         "https://2027.ieee-icra.org/",
         "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "hri-2027",
+      "series": "hri",
+      "year": 2027,
+      "name": "HRI 2027",
+      "website": "https://humanrobotinteraction.org/2027/",
+      "dates_url": "https://humanrobotinteraction.org/2027/",
+      "deadline": "2026-09-18",
+      "deadline_label": "Submission Deadline",
+      "abstract_deadline": "2026-09-11",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract Submission Deadline",
+          "date": "2026-09-11",
+          "date_text": "September 11, 2026",
+          "evidence": [
+            {
+              "url": "https://humanrobotinteraction.org/2027/",
+              "quote": "Abstract Submission Deadline September 11, 2026"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Submission Deadline",
+          "date": "2026-09-18",
+          "date_text": "September 18, 2026",
+          "evidence": [
+            {
+              "url": "https://humanrobotinteraction.org/2027/",
+              "quote": "Submission Deadline September 18, 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Santa Clara, CA, USA",
+      "conference_dates": "March 8–12, 2027",
+      "conference_start": "2027-03-08",
+      "conference_end": "2027-03-12",
+      "evidence": {
+        "edition": {
+          "url": "https://humanrobotinteraction.org/2027/",
+          "quote": "HRI 2027"
+        },
+        "location": [
+          {
+            "url": "https://humanrobotinteraction.org/2027/",
+            "quote": "March 8–12, 2027 Santa Clara, CA, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://humanrobotinteraction.org/2027/",
+            "quote": "March 8–12, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://humanrobotinteraction.org/2027/"
       ],
       "origin": "manual",
       "last_verified": "2026-12-22",
@@ -629,6 +813,72 @@
       "stale": false
     },
     {
+      "id": "www-2027",
+      "series": "www",
+      "year": 2027,
+      "name": "WWW 2027",
+      "website": "https://www2027.thewebconf.org/",
+      "dates_url": "https://www2027.thewebconf.org/important-dates/",
+      "deadline": "2026-10-25",
+      "deadline_label": "Paper Submission",
+      "abstract_deadline": "2026-10-18",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract Submission",
+          "date": "2026-10-18",
+          "date_text": "18 October 2026",
+          "evidence": [
+            {
+              "url": "https://www2027.thewebconf.org/important-dates/",
+              "quote": "Abstract Submission 18 October 2026"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Paper Submission",
+          "date": "2026-10-25",
+          "date_text": "25 October 2026",
+          "evidence": [
+            {
+              "url": "https://www2027.thewebconf.org/important-dates/",
+              "quote": "Paper Submission 25 October 2026"
+            }
+          ]
+        }
+      ],
+      "location": "Dublin Royal Convention Centre, Dublin, Ireland",
+      "conference_dates": "May 12-14, 2027",
+      "conference_start": "2027-05-12",
+      "conference_end": "2027-05-14",
+      "evidence": {
+        "edition": {
+          "url": "https://www2027.thewebconf.org/",
+          "quote": "The Web Conference 2027 - Dublin, Ireland"
+        },
+        "location": [
+          {
+            "url": "https://www2027.thewebconf.org/",
+            "quote": "📅 May 12-14, 2027: Main conference 📍 Dublin Royal Convention Centre, Dublin, Ireland"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://www2027.thewebconf.org/",
+            "quote": "📅 May 12-14, 2027: Main conference"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://www2027.thewebconf.org/",
+        "https://www2027.thewebconf.org/important-dates/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
       "id": "facct-2027",
       "series": "facct",
       "year": 2027,
@@ -695,6 +945,59 @@
       "stale": false
     },
     {
+      "id": "l4dc-2027",
+      "series": "l4dc",
+      "year": 2027,
+      "name": "L4DC 2027",
+      "website": "https://l4dc.org/",
+      "dates_url": "https://l4dc.org/",
+      "deadline": "2026-11-13",
+      "deadline_label": "Paper submission",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "label": "Paper submission",
+          "date": "2026-11-13",
+          "date_text": "Paper submission: Nov 13, 2026 (FIRM!!)",
+          "evidence": [
+            {
+              "url": "https://l4dc.org/",
+              "quote": "Paper submission: Nov 13, 2026 (FIRM!!)"
+            }
+          ]
+        }
+      ],
+      "location": "Stockholm, Sweden",
+      "conference_dates": "June 16-18, 2027",
+      "conference_start": "2027-06-16",
+      "conference_end": "2027-06-18",
+      "evidence": {
+        "edition": {
+          "url": "https://l4dc.org/",
+          "quote": "L4DC 2027"
+        },
+        "location": [
+          {
+            "url": "https://l4dc.org/",
+            "quote": "9th Annual Learning for Dynamics & Control Conference Stockholm, Sweden"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://l4dc.org/",
+            "quote": "9th Annual Learning for Dynamics & Control Conference Stockholm, Sweden June 16-18, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://l4dc.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
       "id": "cvpr-2027",
       "series": "cvpr",
       "year": 2027,
@@ -757,6 +1060,71 @@
         "https://cvpr.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "icaps-2027",
+      "series": "icaps",
+      "year": 2027,
+      "name": "ICAPS 2027",
+      "website": "https://icaps27.icaps-conference.org/",
+      "dates_url": "https://icaps27.icaps-conference.org/",
+      "deadline": "2026-12-14",
+      "deadline_label": "Paper submission deadline",
+      "abstract_deadline": "2026-12-07",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Abstract submission deadline",
+          "date": "2026-12-07",
+          "date_text": "Dec 7, 2026",
+          "evidence": [
+            {
+              "url": "https://icaps27.icaps-conference.org/",
+              "quote": "Dec 7, 2026 Abstract submission deadline"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Paper submission deadline",
+          "date": "2026-12-14",
+          "date_text": "Dec 14, 2026",
+          "evidence": [
+            {
+              "url": "https://icaps27.icaps-conference.org/",
+              "quote": "Dec 14, 2026 Paper submission deadline"
+            }
+          ]
+        }
+      ],
+      "location": "Columbia, SC, USA",
+      "conference_dates": "June 27, 2027 to July 2, 2027",
+      "conference_start": "2027-06-27",
+      "conference_end": "2027-07-02",
+      "evidence": {
+        "edition": {
+          "url": "https://icaps27.icaps-conference.org/",
+          "quote": "ICAPS 2027"
+        },
+        "location": [
+          {
+            "url": "https://icaps27.icaps-conference.org/",
+            "quote": "Columbia, SC, USA From June 27, 2027 to July 2, 2027"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://icaps27.icaps-conference.org/",
+            "quote": "From June 27, 2027 to July 2, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://icaps27.icaps-conference.org/"
+      ],
+      "origin": "manual",
       "last_verified": "2026-12-22",
       "stale": false
     },
@@ -1319,6 +1687,72 @@
         "https://interspeech2027.org/calls/call_for_papers/"
       ],
       "origin": "directory",
+      "last_verified": "2026-12-22",
+      "stale": false
+    },
+    {
+      "id": "miccai-2027",
+      "series": "miccai",
+      "year": 2027,
+      "name": "MICCAI 2027",
+      "website": "https://conferences.miccai.org/2027/en/",
+      "dates_url": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+      "deadline": "2027-02-25",
+      "deadline_label": "Main Conference Paper Submission (Including Supplementary Material)",
+      "abstract_deadline": "2027-02-11",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "label": "Paper Abstract Registration (Intention to Submit)",
+          "date": "2027-02-11",
+          "date_text": "Thursday, February 11, 2027, 23:59 Pacific Standard Time (PST)",
+          "evidence": [
+            {
+              "url": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+              "quote": "Thursday, February 11, 2027, 23:59 Pacific Standard Time (PST) 11 Thursday February 2027 23:59 Pacific Standard Time (PST) Paper Abstract Registration (Intention to Submit)"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "label": "Main Conference Paper Submission (Including Supplementary Material)",
+          "date": "2027-02-25",
+          "date_text": "Thursday, February 25, 2027, 23:59 Pacific Standard Time (PST)",
+          "evidence": [
+            {
+              "url": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html",
+              "quote": "Thursday, February 25, 2027, 23:59 Pacific Standard Time (PST) 25 Thursday February 2027 23:59 Pacific Standard Time (PST) Main Conference Paper Submission (Including Supplementary Material)"
+            }
+          ]
+        }
+      ],
+      "location": "New Zealand International Convention Centre in Auckland",
+      "conference_dates": "27 September - 01 October 2027",
+      "conference_start": "2027-09-27",
+      "conference_end": "2027-10-01",
+      "evidence": {
+        "edition": {
+          "url": "https://conferences.miccai.org/2027/en/",
+          "quote": "MICCAI 2027 | 30th Medical Image Computing Conference - Auckland, New Zealand"
+        },
+        "location": [
+          {
+            "url": "https://conferences.miccai.org/2027/en/",
+            "quote": "The 30th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI 2027) will be held from September 27th to October 1st, 2027 at the New Zealand International Convention Centre in Auckland"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://conferences.miccai.org/2027/en/",
+            "quote": "AND COMPUTER ASSISTED INTERVENTION 27 September - 01 October 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://conferences.miccai.org/2027/en/",
+        "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
+      ],
+      "origin": "manual",
       "last_verified": "2026-12-22",
       "stale": false
     },

@@ -17,8 +17,36 @@
       "url": "https://www.corl.org/"
     },
     {
+      "id": "eacl-2027",
+      "url": "https://2027.eacl.org/"
+    },
+    {
+      "id": "hri-2027",
+      "url": "https://humanrobotinteraction.org/2027/"
+    },
+    {
+      "id": "icaps-2027",
+      "url": "https://icaps27.icaps-conference.org/"
+    },
+    {
       "id": "icra-2027",
       "url": "https://2027.ieee-icra.org/"
+    },
+    {
+      "id": "l4dc-2027",
+      "url": "https://l4dc.org/"
+    },
+    {
+      "id": "miccai-2027",
+      "url": "https://conferences.miccai.org/2027/en/"
+    },
+    {
+      "id": "neurips-2026",
+      "url": "https://neurips.cc/"
+    },
+    {
+      "id": "www-2027",
+      "url": "https://www2027.thewebconf.org/"
     }
   ],
   "rollover": {

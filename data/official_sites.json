@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:15:15Z",
+  "generated_at": "2026-12-22T18:23:15Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {
@@ -129,6 +129,22 @@
       "name": "CVPR 2027"
     },
     {
+      "id": "eacl-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "eacl",
+      "year": 2027,
+      "url": "https://2027.eacl.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "EACL 2027"
+    },
+    {
       "id": "ecai-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -208,6 +224,51 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "FAccT 2027"
+    },
+    {
+      "id": "hri-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "hri",
+      "year": 2027,
+      "url": "https://humanrobotinteraction.org/2027/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "HRI 2027"
+    },
+    {
+      "id": "icaps-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "icaps",
+      "year": 2027,
+      "url": "https://icaps27.icaps-conference.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "ICAPS 2027"
+    },
+    {
+      "id": "icaps-2028",
+      "first_seen": "2026-12-22",
+      "discovered_via": [],
+      "series": "icaps",
+      "year": 2028,
+      "url": "https://icaps28.icaps-conference.org/",
+      "origin": "rollover",
+      "last_seen": "2026-12-22",
+      "guessed_from": "icaps-2027",
+      "status": "no-deadline",
+      "name": "ICAPS 2028"
     },
     {
       "id": "icassp-2027",
@@ -392,6 +453,38 @@
       "name": "KDD 2027"
     },
     {
+      "id": "l4dc-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "l4dc",
+      "year": 2027,
+      "url": "https://l4dc.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "L4DC 2027"
+    },
+    {
+      "id": "miccai-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "miccai",
+      "year": 2027,
+      "url": "https://conferences.miccai.org/2027/en/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "MICCAI 2027"
+    },
+    {
       "id": "naacl-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -407,6 +500,22 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "NAACL 2027"
+    },
+    {
+      "id": "neurips-2026",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "neurips",
+      "year": 2026,
+      "url": "https://neurips.cc/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "NeurIPS 2026"
     },
     {
       "id": "neurips-2027",
@@ -492,6 +601,22 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "WACV 2027"
+    },
+    {
+      "id": "www-2027",
+      "first_seen": "2026-12-22",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "www",
+      "year": 2027,
+      "url": "https://www2027.thewebconf.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-22",
+      "status": "collected",
+      "name": "WWW 2027"
     }
   ],
   "rollover_candidates": [
@@ -559,6 +684,15 @@
       "checked": "2026-12-22"
     },
     {
+      "series": "eacl",
+      "year": 2028,
+      "url": "https://2028.eacl.org/",
+      "guessed_from": "https://2027.eacl.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-22"
+    },
+    {
       "series": "ecai",
       "year": 2028,
       "url": "https://ecai2028.org/",
@@ -592,6 +726,24 @@
       "guessed_from": "https://facctconference.org/",
       "status": "pending",
       "detail": "reachable, but the page does not identify itself as the 2028 edition",
+      "checked": "2026-12-22"
+    },
+    {
+      "series": "hri",
+      "year": 2028,
+      "url": "https://humanrobotinteraction.org/2028/",
+      "guessed_from": "https://humanrobotinteraction.org/2027/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 404 for https://humanrobotinteraction.org/2028/)",
+      "checked": "2026-12-22"
+    },
+    {
+      "series": "icaps",
+      "year": 2028,
+      "url": "https://icaps28.icaps-conference.org/",
+      "guessed_from": "https://icaps27.icaps-conference.org/",
+      "status": "live",
+      "detail": "page identifies itself: 'ICAPS 2028'",
       "checked": "2026-12-22"
     },
     {
@@ -654,7 +806,7 @@
       "url": "https://ijcnn.org/2028",
       "guessed_from": "https://ijcnn.org/2027",
       "status": "pending",
-      "detail": "not live yet (TimeoutError: The read operation timed out for https://ijcnn.org/2028)",
+      "detail": "not live yet (HTTP 404 for https://ijcnn.org/2028)",
       "checked": "2026-12-22"
     },
     {
@@ -673,6 +825,24 @@
       "guessed_from": "https://kdd2027.kdd.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-22"
+    },
+    {
+      "series": "l4dc",
+      "year": 2028,
+      "url": "https://l4dc.org/",
+      "guessed_from": "https://l4dc.org/",
+      "status": "pending",
+      "detail": "reachable, but the page does not identify itself as the 2028 edition",
+      "checked": "2026-12-22"
+    },
+    {
+      "series": "miccai",
+      "year": 2028,
+      "url": "https://conferences.miccai.org/2028/en/",
+      "guessed_from": "https://conferences.miccai.org/2027/en/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 404 for https://conferences.miccai.org/2028/en/)",
       "checked": "2026-12-22"
     },
     {
@@ -718,6 +888,15 @@
       "guessed_from": "https://wacv.thecvf.com/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://wacv.thecvf.com/Conferences/2028)",
+      "checked": "2026-12-22"
+    },
+    {
+      "series": "www",
+      "year": 2028,
+      "url": "https://www2028.thewebconf.org/",
+      "guessed_from": "https://www2027.thewebconf.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
       "checked": "2026-12-22"
     }
   ]

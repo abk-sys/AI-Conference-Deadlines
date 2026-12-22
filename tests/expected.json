@@ -446,5 +446,109 @@
   "conference_dates": "November 9-12, 2026",
   "conference_start": "2026-11-09",
   "conference_end": "2026-11-12"
+ },
+ "eacl-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-08-03",
+    "ARR submission deadline (long & short papers):"
+   ]
+  ],
+  "location": "Athens, Greece",
+  "conference_dates": "March 9-14, 2027",
+  "conference_start": "2027-03-09",
+  "conference_end": "2027-03-14"
+ },
+ "hri-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-09-11",
+    "Abstract Submission Deadline"
+   ],
+   [
+    "paper",
+    "2026-09-18",
+    "Submission Deadline"
+   ]
+  ],
+  "location": "Santa Clara, CA, USA",
+  "conference_dates": "March 8–12, 2027",
+  "conference_start": "2027-03-08",
+  "conference_end": "2027-03-12"
+ },
+ "icaps-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-12-07",
+    "Abstract submission deadline"
+   ],
+   [
+    "paper",
+    "2026-12-14",
+    "Paper submission deadline"
+   ]
+  ],
+  "location": "Columbia, SC, USA",
+  "conference_dates": "June 27, 2027 to July 2, 2027",
+  "conference_start": "2027-06-27",
+  "conference_end": "2027-07-02"
+ },
+ "l4dc-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-11-13",
+    "Paper submission"
+   ]
+  ],
+  "location": "Stockholm, Sweden",
+  "conference_dates": "June 16-18, 2027",
+  "conference_start": "2027-06-16",
+  "conference_end": "2027-06-18"
+ },
+ "miccai-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2027-02-11",
+    "Paper Abstract Registration (Intention to Submit)"
+   ],
+   [
+    "paper",
+    "2027-02-25",
+    "Main Conference Paper Submission (Including Supplementary Material)"
+   ]
+  ],
+  "location": "New Zealand International Convention Centre in Auckland",
+  "conference_dates": "27 September - 01 October 2027",
+  "conference_start": "2027-09-27",
+  "conference_end": "2027-10-01"
+ },
+ "www-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-10-18",
+    "Abstract Submission"
+   ],
+   [
+    "paper",
+    "2026-10-25",
+    "Paper Submission"
+   ]
+  ],
+  "location": "Dublin Royal Convention Centre, Dublin, Ireland",
+  "conference_dates": "May 12-14, 2027",
+  "conference_start": "2027-05-12",
+  "conference_end": "2027-05-14"
  }
 }

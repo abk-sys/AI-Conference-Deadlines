@@ -11,7 +11,7 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-22 18:15 UTC** · 14 upcoming · 12 passed
+Last refresh: **2026-12-22 18:23 UTC** · 15 upcoming · 18 passed
 
 Every value below was read from the official conference site; each deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
 
@@ -26,6 +26,7 @@ Every value below was read from the official conference site; each deadline link
 | [COLT 2027](https://learningtheory.org/colt2027/) | [**2027-01-29**](https://learningtheory.org/colt2027/) | 38 d | Tokyo, JAPAN | June 28 to July 2 |
 | [IJCNN 2027](https://ijcnn.org/2027) | [**2027-01-31**](https://ijcnn.org/2027) | 40 d | Cape Town, South Africa | June 14 - 18, 2027 |
 | [Interspeech 2027](https://interspeech2027.org/) | [**2027-02-09**](https://interspeech2027.org/calls/call_for_papers/) | 49 d | São Paulo, Brazil | 29 August – 2 September 2027 |
+| [MICCAI 2027](https://conferences.miccai.org/2027/en/) | [**2027-02-25**](https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html)<br>abstract 2027-02-11 | 65 d | New Zealand International Convention Centre in Auckland | 27 September - 01 October 2027 |
 | [UAI 2027](https://www.auai.org/) | [**2027-02-26**](https://www.auai.org/uai2027/important_dates) | 66 d | Toronto, Canada | 16 – 20 August, 2027 |
 | [ICCV 2027](https://iccv.thecvf.com/) | [**2027-03-11**](https://iccv.thecvf.com/Conferences/2027/Dates) | 79 d | Hong Kong Convention and Expo Center | October 3–7, 2027 |
 | [EMNLP 2027](https://2027.emnlp.org/) | [**2027-04-05**](https://2027.emnlp.org/) | 104 d | — | November 2 - 7, 2027 |
@@ -37,17 +38,23 @@ Every value below was read from the official conference site; each deadline link
 
 | Conference | Paper deadline | Time left | Location | Conference dates |
 | --- | --- | --- | --- | --- |
+| [ICAPS 2027](https://icaps27.icaps-conference.org/) | [**2026-12-14**](https://icaps27.icaps-conference.org/)<br>abstract 2026-12-07 | passed | Columbia, SC, USA | June 27, 2027 to July 2, 2027 |
 | [CVPR 2027](https://cvpr.thecvf.com/) | [**2026-11-16**](https://cvpr.thecvf.com/Conferences/2027/Dates)<br>abstract 2026-11-10 | passed | Seattle WA | June 20–24, 2027 |
+| [L4DC 2027](https://l4dc.org/) | [**2026-11-13**](https://l4dc.org/) | passed | Stockholm, Sweden | June 16-18, 2027 |
 | [FAccT 2027](https://facctconference.org/) | [**2026-11-03**](https://facctconference.org/2027/cfp.html)<br>abstract 2026-10-27 | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 |
+| [WWW 2027](https://www2027.thewebconf.org/) | [**2026-10-25**](https://www2027.thewebconf.org/important-dates/)<br>abstract 2026-10-18 | passed | Dublin Royal Convention Centre, Dublin, Ireland | May 12-14, 2027 |
 | [NAACL 2027](https://2027.naacl.org/) | [**2026-10-12**](https://2027.naacl.org/) | passed | San Francisco, California | June 1 - 5, 2027 |
 | [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) | [**2026-10-08**](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)<br>abstract 2026-10-01 | passed | JW Marriott Hotel, Hanoi, Vietnam | 3–7 May 2027 |
 | [AISTATS 2027](https://aistats.org/aistats2027/) | [**2026-10-06**](https://aistats.org/aistats2027/dates.html)<br>abstract 2026-09-29 | passed | Montréal, Canada | May 3, 2027 - May 6, 2027 |
 | [ICLR 2027](https://iclr.cc/) | [**2026-09-25**](https://iclr.cc/Conferences/2027/Dates)<br>abstract 2026-09-18 | passed | California | April 26-30, 2027 |
 | [ICASSP 2027](https://2027.ieeeicassp.org/) | [**2026-09-23**](https://2027.ieeeicassp.org/important-dates/) | passed | Toronto, Canada | 16-21 May 2027 |
+| [HRI 2027](https://humanrobotinteraction.org/2027/) | [**2026-09-18**](https://humanrobotinteraction.org/2027/)<br>abstract 2026-09-11 | passed | Santa Clara, CA, USA | March 8–12, 2027 |
 | [ICRA 2027](https://2027.ieee-icra.org/) | [**2026-09-16**](https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/) | passed | Coex, Seoul, South Korea | May 24–28, 2027 |
 | [WACV 2027](https://wacv.thecvf.com/) | [**2026-08-28**](https://wacv.thecvf.com/Conferences/2027/Dates)<br>abstract 2026-08-21<br>also 2026-06-26 | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
+| [EACL 2027](https://2027.eacl.org/) | [**2026-08-03**](https://2027.eacl.org/) | passed | Athens, Greece | March 9-14, 2027 |
 | [CoRL 2026](https://www.corl.org/) | [**2026-05-28**](https://www.corl.org/contributions/instruction-for-authors) | passed | Austin, Texas, US | November 9-12, 2026 |
 | [EMNLP 2026](https://2026.emnlp.org/) | [**2026-05-25**](https://2026.emnlp.org/) | passed | Budapest, Hungary | October 24 - 29, 2026 |
+| [NeurIPS 2026](https://neurips.cc/) | [**2026-05-06**](https://neurips.cc/Conferences/2026/Dates)<br>abstract 2026-05-04 | passed | Sydney | Dec 6 - 12 |
 | [ECCV 2026](https://eccv.ecva.net/) | [**2026-03-05**](https://eccv.ecva.net/Conferences/2026/Dates)<br>abstract 2026-02-26 | passed | Malmö, Sweden | September 8 – 12th, 2026 |
 
 </details>
@@ -136,7 +143,7 @@ collected or shown. A confirmed site is then collected by the same adapter as an
 
 - `directories` — Type A sources. `adapter` names a module registered in `confdl/discovery/__init__.py`.
 - `official_sites` — manual Type B entries, for conferences no directory lists (or to correct a directory's
-  URL; a manual entry wins). AAMAS, CoRL and ICRA are added this way.
+  URL; a manual entry wins). AAMAS, CoRL, EACL, HRI, ICAPS, ICRA, L4DC, MICCAI and WWW are added this way.
 - `data/official_sites.json` is generated: do not edit it by hand.
 
 ### Adding a directory (Type A) site
@@ -188,6 +195,7 @@ Generated on every run: sources and conferences the tracker could not collect, a
 | --- | --- | --- | --- |
 | aaai-2027 | https://aaai.org/conference/aaai/aaai-27/ | not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
 | emnlp-2027 | https://2027.emnlp.org/ | published without location: not found where the adapter reads them | Update the adapter's location / dates rule for the current page layout. |
+| icaps-2028 | https://icaps28.icaps-conference.org/ | official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /Paper submission deadline/ not found on https://icaps28.icaps-conference.org/ | Usually nothing (deadline not announced yet). If it is announced, update the adapter's label. |
 | icassp-2028 | https://2028.ieeeicassp.org/ | the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicassp.org/important-dates/) | Nothing — retried automatically on every run until the pages exist. |
 | neurips-2027 | https://neurips.cc/Conferences/FutureMeetings | the 2027 home page is not published yet (HTTP 404 for https://neurips.cc/Conferences/2027) | Nothing — retried automatically on every run until the pages exist. |
 
@@ -203,24 +211,29 @@ Generated on every run: sources and conferences the tracker could not collect, a
 | colt | 2028 | https://learningtheory.org/colt2028/ | not live yet (HTTP 404 for https://learningtheory.org/colt2028/) |
 | corl | 2027 | https://www.corl.org/ | reachable, but the page does not identify itself as the 2027 edition |
 | cvpr | 2028 | https://cvpr.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://cvpr.thecvf.com/Conferences/2028) |
+| eacl | 2028 | https://2028.eacl.org/ | not live yet (host does not exist or is unreachable) |
 | ecai | 2028 | https://ecai2028.org/ | not live yet (host does not exist or is unreachable) |
 | eccv | 2028 | https://eccv.ecva.net/Conferences/2028 | not live yet (HTTP 404 for https://eccv.ecva.net/Conferences/2028) |
 | emnlp | 2028 | https://2028.emnlp.org/ | not live yet (host does not exist or is unreachable) |
 | facct | 2028 | https://facctconference.org/ | reachable, but the page does not identify itself as the 2028 edition |
+| hri | 2028 | https://humanrobotinteraction.org/2028/ | not live yet (HTTP 404 for https://humanrobotinteraction.org/2028/) |
 | iccv | 2029 | https://iccv.thecvf.com/Conferences/2029 | not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2029) |
 | iclr | 2028 | https://iclr.cc/Conferences/2028 | not live yet (HTTP 404 for https://iclr.cc/Conferences/2028) |
 | icme | 2028 | https://2028.ieeeicme.org/ | not live yet (host does not exist or is unreachable) |
 | icml | 2028 | https://icml.cc/Conferences/2028 | not live yet (HTTP 404 for https://icml.cc/Conferences/2028) |
 | icra | 2028 | https://2028.ieee-icra.org/ | not live yet (host does not exist or is unreachable) |
 | ijcai | 2028 | https://2028.ijcai.org/ | not live yet (host does not exist or is unreachable) |
-| ijcnn | 2028 | https://ijcnn.org/2028 | not live yet (TimeoutError: The read operation timed out for https://ijcnn.org/2028) |
+| ijcnn | 2028 | https://ijcnn.org/2028 | not live yet (HTTP 404 for https://ijcnn.org/2028) |
 | interspeech | 2028 | https://interspeech2028.org/ | not live yet (host does not exist or is unreachable) |
 | kdd | 2028 | https://kdd2028.kdd.org/ | not live yet (host does not exist or is unreachable) |
+| l4dc | 2028 | https://l4dc.org/ | reachable, but the page does not identify itself as the 2028 edition |
+| miccai | 2028 | https://conferences.miccai.org/2028/en/ | not live yet (HTTP 404 for https://conferences.miccai.org/2028/en/) |
 | naacl | 2028 | https://2028.naacl.org/ | not live yet (host does not exist or is unreachable) |
 | rss | 2028 | https://roboticsconference.org/ | reachable, but the page does not identify itself as the 2028 edition |
 | sigir | 2028 | https://sigir2028.org/ | not live yet (host does not exist or is unreachable) |
 | uai | 2028 | https://www.auai.org/uai2028/ | not live yet (HTTP 404 for https://www.auai.org/uai2028/) |
 | wacv | 2028 | https://wacv.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://wacv.thecvf.com/Conferences/2028) |
+| www | 2028 | https://www2028.thewebconf.org/ | not live yet (host does not exist or is unreachable) |
 
 </details>
 

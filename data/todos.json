@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:15:15Z",
+  "generated_at": "2026-12-22T18:23:15Z",
   "todos": [
     {
       "scope": "source",
@@ -22,6 +22,13 @@
       "kind": "partial",
       "url": "https://2027.emnlp.org/",
       "reason": "published without location: not found where the adapter reads them"
+    },
+    {
+      "scope": "conference",
+      "id": "icaps-2028",
+      "kind": "no-deadline",
+      "url": "https://icaps28.icaps-conference.org/",
+      "reason": "official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /Paper submission deadline/ not found on https://icaps28.icaps-conference.org/"
     },
     {
       "scope": "conference",

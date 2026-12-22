@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   /* Layout idea: one "next deadline" board with a live clock, then one month-by-month timeline that runs from
-     confirmed deadlines straight into tentative next editions; a short reference table last. */
+     confirmed deadlines straight into tentative editions. */
   :root {
     color-scheme: light;
     --bg: #eef1f6; --surface: #ffffff; --ink: #0f1830; --muted: #5a6582; --faint: #8c95ad; --line: #dde2ec;
@@ -118,23 +118,6 @@
   .chip.stop { background: var(--hot-bg); color: var(--hot); }
   .empty { color: var(--muted); margin: 0; padding: 8px 4px; }
 
-  /* reference tables */
-  section.ref { display: flex; flex-direction: column; gap: 10px; }
-  section.ref[hidden] { display: none; }
-  section.ref h2 { font: 700 1.2rem var(--display); letter-spacing: -0.015em; margin: 0; }
-  section.ref h2 span { color: var(--faint); font: 500 .9rem var(--body); margin-left: 8px; }
-  section.ref p { color: var(--muted); font-size: .9rem; margin: 0; max-width: 68ch; }
-  .tablewrap { overflow-x: auto; background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); }
-  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
-  th, td { text-align: left; padding: 11px 18px; vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase;
-       border-bottom: 1px solid var(--line); white-space: nowrap; }
-  tbody tr + tr td { border-top: 1px solid var(--line); }
-  td.strong { font-weight: 600; white-space: nowrap; }
-  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted); }
-  td.wrap { overflow-wrap: anywhere; color: var(--muted); min-width: 220px; }
-  td.url { overflow-wrap: anywhere; min-width: 190px; font: 500 .84rem var(--mono); color: var(--muted); }
-
   footer { color: var(--muted); font-size: .86rem; border-top: 1px solid var(--line); padding-top: 18px; }
   footer p { margin: 0 0 6px; max-width: 72ch; }
 
@@ -145,7 +128,6 @@
     .row { grid-template-columns: 56px 1fr; padding-right: 16px; }
     .left { grid-column: 2; text-align: left; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
     .runway { flex: 1 1 80px; margin-top: 0; }
-    th, td { padding: 10px 14px; }
   }
 </style>
 </head>
@@ -179,18 +161,9 @@
 
   <div class="timeline" id="timeline"></div>
 
-  <section class="ref" id="waiting" hidden>
-    <h2>Not available yet<span id="n-waiting"></span></h2>
-    <p>These conferences are tracked, but their official site could not be read yet. Nothing is guessed in their place.</p>
-    <div class="tablewrap"><table>
-      <thead><tr><th>Conference</th><th>Status</th><th>Details</th></tr></thead>
-      <tbody id="waiting-rows"></tbody>
-    </table></div>
-  </section>
-
   <footer>
     <p>Every date and location comes from the conference's own website. Times count down to the end of the deadline
-       day, Anywhere on Earth (UTC−12). Entries marked tentative are next editions whose site is not published yet;
+       day, Anywhere on Earth (UTC−12). Entries marked tentative are editions whose official details are not available yet;
        their month is only the month of the previous edition's deadline. Confirm on the official page before you submit.</p>
     <p>Data, with the source text for every value: <a href="data/conferences.json">conferences.json</a> ·
        <a href="data/todos.json">todos.json</a> · <a href="data/official_sites.json">official_sites.json</a></p>
@@ -209,12 +182,15 @@ const shortUrl = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const cell = (cls, content) => { const td = el('td', cls); td.append(content); return td; };
 const pad = n => String(n).padStart(2, '0');
 const DAY = 864e5, RUNWAY_DAYS = 120;
-const STATUS = {
-  'robots': ['Blocked by robots.txt', 'stop'], 'no-adapter': ['Parser not written', 'stop'],
-  'not-published': ['Site not published yet', 'wait'], 'edition': ['Site not updated yet', 'wait'],
-  'no-deadline': ['Deadline not announced', 'wait'], 'partial': ['Partly collected', 'wait'],
-  'layout-changed': ['Page layout changed', 'stop'], 'fetch': ['Temporarily unreachable', 'wait'],
-  'discovery-failed': ['Directory unreachable', 'wait'], 'discovery-entry': ['Directory entry unclear', 'wait'],
+// How each "not collected" reason from data/todos.json reads on a tentative row.
+const WHY = {
+  'robots': 'official site does not allow automated reading, check it directly',
+  'not-published': 'this edition\'s site is not published yet',
+  'edition': 'official site still shows the previous edition',
+  'no-deadline': 'site is live, deadline not announced yet',
+  'no-adapter': 'site is not read automatically yet',
+  'layout-changed': 'site layout changed, being updated',
+  'fetch': 'site temporarily unreachable',
 };
 let records = [], todos = [], inventory = { sites: [], rollover_candidates: [] }, next = null;
 
@@ -255,19 +231,23 @@ function row(r, ms) {
 function tentativeList() {
   const names = Object.fromEntries([...inventory.sites, ...records].filter(x => x.name).map(x => [x.series, x.name.replace(/ \d{4}$/, '')]));
   const have = new Set(records.map(r => r.id)), seen = new Set(), out = [];
-  const add = (series, year, url, state) => {
+  const add = (series, year, url, linked, why) => {
     const id = `${series}-${year}`;
     if (have.has(id) || seen.has(id)) return;
     seen.add(id);
     const base = records.filter(r => r.series === series && r.year < year).sort((a, b) => b.year - a.year)[0];
     let month = null;
     if (base) { const d = utc(base.deadline); d.setUTCFullYear(d.getUTCFullYear() + (year - base.year)); month = d.toISOString().slice(0, 7); }
-    out.push({ id, name: `${names[series] || series.toUpperCase()} ${year}`, url, state, base, month });
+    out.push({ id, name: `${names[series] || series.toUpperCase()} ${year}`, url, linked, why, base, month });
   };
-  for (const s of inventory.sites.filter(s => s.origin === 'rollover' && s.status !== 'collected'))
-    add(s.series, s.year, s.url, 'live');
+  // 1. editions that are tracked but could not be collected (generated: data/todos.json)
+  for (const t of todos.filter(t => t.scope === 'conference' && WHY[t.kind])) {
+    const m = t.id.match(/^(.*)-(\d{4})$/);
+    if (m) add(m[1], +m[2], t.url, t.kind !== 'not-published', WHY[t.kind]);
+  }
+  // 2. next editions predicted from this year's address (generated: data/official_sites.json)
   for (const c of inventory.rollover_candidates)
-    add(c.series, c.year, c.url, c.status === 'live' ? 'live' : /not checked/.test(c.detail) ? 'blocked' : 'pending');
+    add(c.series, c.year, c.url, false, /not checked/.test(c.detail) ? WHY.robots : 'new site not published yet');
   return out.sort((a, b) => (a.month || '9999').localeCompare(b.month || '9999') || a.name.localeCompare(b.name));
 }
 
@@ -278,12 +258,11 @@ function tentativeRow(t) {
                            el('div', 'w', t.month.slice(0, 4)));
   else when.append(el('div', 'm', 'date'), el('div', 'd', 'TBA'));
   const main = el('div');
-  const name = el('div', 'conf'); name.append(t.state === 'live' ? link(t.url, t.name) : t.name);
+  const name = el('div', 'conf'); name.append(t.linked ? link(t.url, t.name) : t.name);
   const meta = el('div', 'meta');
   meta.append(el('span', null, 'Deadline tentative'), el('span', null, 'Location tentative'), el('span', null, 'Conference dates tentative'));
   const sub = el('div', 'sub');
-  const site = { live: 'new site is live, dates not announced yet', blocked: 'site cannot be checked automatically', pending: 'new site not published yet' }[t.state];
-  sub.append(t.base ? `Last edition's deadline was ${fmt(t.base.deadline)} · ${site}` : site[0].toUpperCase() + site.slice(1));
+  sub.append(t.base ? `Last edition's deadline was ${fmt(t.base.deadline)} · ${t.why}` : t.why[0].toUpperCase() + t.why.slice(1));
   main.append(name, meta, sub);
   const left = el('div', 'left'); left.append(el('span', 'chip', 'Tentative'));
   li.append(when, main, left);
@@ -337,7 +316,7 @@ function render() {
   $('timeline').replaceChildren(...out);
 
   const tally = $('tally'); tally.replaceChildren();
-  [[upcoming.length, 'confirmed'], [tentative.length, 'tentative'], [todos.length, 'not available yet']].forEach(([n, t], i) => {
+  [[upcoming.length, 'confirmed'], [tentative.length, 'tentative']].forEach(([n, t], i) => {
     if (i) tally.append(' · '); tally.append(el('b', null, n), ' ' + t); });
 }
 
@@ -351,22 +330,6 @@ function tick() {
   $('c-s').textContent = pad(Math.floor(ms % 6e4 / 1e3));
 }
 
-function renderTables() {
-  const names = Object.fromEntries([...inventory.sites, ...records].filter(x => x.name).map(x => [x.series, x.name.replace(/ \d{4}$/, '')]));
-  const title = id => { const m = id.match(/^(.*)-(\d{4})$/); return m ? `${names[m[1]] || m[1].toUpperCase()} ${m[2]}` : id; };
-
-  $('waiting').hidden = todos.length === 0;
-  $('n-waiting').textContent = todos.length;
-  $('waiting-rows').replaceChildren(...todos.map(t => {
-    const [label, cls] = STATUS[t.kind] || ['Needs attention', 'stop'];
-    const tr = el('tr');
-    tr.append(cell('strong', t.url ? link(t.url, title(t.id)) : title(t.id)), cell(null, el('span', 'chip ' + cls, label)),
-              cell('wrap', t.reason));
-    return tr;
-  }));
-
-}
-
 async function load() {
   const get = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(u + ': HTTP ' + r.status); return r.json(); });
   try {
@@ -375,7 +338,7 @@ async function load() {
     $('stamp').textContent = 'Checked against official sites on ' + new Date(c.generated_at)
       .toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
     inventory = await get('data/official_sites.json').catch(() => inventory);
-    render(); renderTables();
+    render();
     setInterval(tick, 1000); setInterval(render, 60000);
   } catch (err) {
     $('timeline').replaceChildren(el('p', 'empty', 'The deadline data could not be loaded (' + err.message + '). Reload the page to try again.'));
