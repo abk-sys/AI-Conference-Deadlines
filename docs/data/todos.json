@@ -1,7 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T13:16:02Z",
+  "generated_at": "2026-12-22T12:50:33Z",
   "todos": [
+    {
+      "scope": "source",
+      "id": "opencurious",
+      "kind": "discovery-failed",
+      "url": "https://www.opencurious.com/ai-conference-deadlines",
+      "reason": "directory could not be parsed reliably (HTTP 402 for https://www.opencurious.com/ai-conference-deadlines); previously discovered sites were kept, nothing was guessed"
+    },
     {
       "scope": "conference",
       "id": "aaai-2027",
@@ -12,9 +19,9 @@
     {
       "scope": "conference",
       "id": "emnlp-2027",
-      "kind": "no-deadline",
+      "kind": "partial",
       "url": "https://2027.emnlp.org/",
-      "reason": "official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /ARR submission deadline.*/ not found on https://2027.emnlp.org/"
+      "reason": "published without location: not found where the adapter reads them"
     },
     {
       "scope": "conference",
@@ -22,13 +29,6 @@
       "kind": "not-published",
       "url": "https://2028.ieeeicassp.org/",
       "reason": "the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicassp.org/important-dates/)"
-    },
-    {
-      "scope": "conference",
-      "id": "iccv-2027",
-      "kind": "no-deadline",
-      "url": "https://iccv.thecvf.com/",
-      "reason": "official pages do not (yet) state a paper deadline in the place this adapter reads: section 'Main Conference Paper Submission' not found on https://iccv.thecvf.com/Conferences/2027/Dates"
     },
     {
       "scope": "conference",
