@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T01:24:15Z",
+  "generated_at": "2026-12-23T01:27:18Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {

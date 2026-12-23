@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T01:24:15Z",
+  "generated_at": "2026-12-23T01:27:18Z",
   "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence; records with source 'secondary' come from the third-party listing named in 'secondary' because the official site could not be read. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
   "series": {
     "aaai": {
@@ -11,7 +11,8 @@
         "machine learning",
         "reasoning",
         "planning"
-      ]
+      ],
+      "fits": "any area of AI, methods or applications"
     },
     "aamas": {
       "name": "AAMAS",
@@ -20,7 +21,8 @@
         "multi-agent systems",
         "game theory",
         "reinforcement learning"
-      ]
+      ],
+      "fits": "agent theory, algorithms and systems"
     },
     "acc": {
       "name": "ACC",
@@ -30,7 +32,8 @@
         "estimation",
         "optimization",
         "applications"
-      ]
+      ],
+      "fits": "control theory and applications"
     },
     "acl": {
       "name": "ACL",
@@ -39,7 +42,8 @@
         "NLP",
         "language models",
         "computational linguistics"
-      ]
+      ],
+      "fits": "NLP methods, resources and analysis"
     },
     "aistats": {
       "name": "AISTATS",
@@ -49,7 +53,8 @@
         "statistics",
         "probabilistic inference",
         "optimization"
-      ]
+      ],
+      "fits": "statistically grounded ML methods"
     },
     "allerton": {
       "name": "Allerton",
@@ -60,7 +65,8 @@
         "computing",
         "information theory",
         "optimization"
-      ]
+      ],
+      "fits": "theory in communication, control, computing"
     },
     "alt": {
       "name": "ALT",
@@ -70,7 +76,8 @@
         "online learning",
         "statistics",
         "optimization"
-      ]
+      ],
+      "fits": "theory papers with proofs"
     },
     "ccta": {
       "name": "CCTA",
@@ -80,7 +87,8 @@
         "applications",
         "automation",
         "mechatronics"
-      ]
+      ],
+      "fits": "control applications and experiments"
     },
     "cdc": {
       "name": "CDC",
@@ -91,7 +99,8 @@
         "optimization",
         "dynamical systems",
         "estimation"
-      ]
+      ],
+      "fits": "control theory with rigorous analysis"
     },
     "colt": {
       "name": "COLT",
@@ -101,7 +110,8 @@
         "statistics",
         "online learning",
         "optimization"
-      ]
+      ],
+      "fits": "theory papers with proofs"
     },
     "corl": {
       "name": "CoRL",
@@ -111,7 +121,8 @@
         "reinforcement learning",
         "imitation learning",
         "manipulation"
-      ]
+      ],
+      "fits": "learning methods shown on robots"
     },
     "cvpr": {
       "name": "CVPR",
@@ -121,7 +132,8 @@
         "pattern recognition",
         "deep learning",
         "generative models"
-      ]
+      ],
+      "fits": "vision methods with strong experiments"
     },
     "eacl": {
       "name": "EACL",
@@ -130,7 +142,8 @@
         "NLP",
         "language models",
         "computational linguistics"
-      ]
+      ],
+      "fits": "NLP methods, resources and analysis"
     },
     "ec": {
       "name": "EC",
@@ -140,7 +153,8 @@
         "mechanism design",
         "economics",
         "algorithms"
-      ]
+      ],
+      "fits": "economics meets computation, theory or empirical"
     },
     "ecai": {
       "name": "ECAI",
@@ -150,7 +164,8 @@
         "machine learning",
         "knowledge representation",
         "reasoning"
-      ]
+      ],
+      "fits": "any area of AI, methods or applications"
     },
     "ecc": {
       "name": "ECC",
@@ -160,7 +175,8 @@
         "estimation",
         "optimization",
         "systems theory"
-      ]
+      ],
+      "fits": "control theory and applications"
     },
     "eccv": {
       "name": "ECCV",
@@ -170,7 +186,8 @@
         "3D vision",
         "deep learning",
         "generative models"
-      ]
+      ],
+      "fits": "vision methods with strong experiments"
     },
     "emnlp": {
       "name": "EMNLP",
@@ -179,7 +196,8 @@
         "NLP",
         "language models",
         "empirical methods"
-      ]
+      ],
+      "fits": "empirical NLP methods and resources"
     },
     "eusipco": {
       "name": "EUSIPCO",
@@ -189,7 +207,8 @@
         "communications",
         "audio",
         "machine learning"
-      ]
+      ],
+      "fits": "signal-processing theory and applications"
     },
     "facct": {
       "name": "FAccT",
@@ -199,7 +218,8 @@
         "accountability",
         "transparency",
         "AI ethics"
-      ]
+      ],
+      "fits": "interdisciplinary, sociotechnical work"
     },
     "focs": {
       "name": "FOCS",
@@ -209,7 +229,8 @@
         "algorithms",
         "complexity",
         "optimization"
-      ]
+      ],
+      "fits": "theoretical computer science, proofs"
     },
     "globecom": {
       "name": "GLOBECOM",
@@ -218,7 +239,8 @@
         "communications",
         "wireless",
         "networking"
-      ]
+      ],
+      "fits": "communications engineering"
     },
     "hri": {
       "name": "HRI",
@@ -227,7 +249,8 @@
         "human-robot interaction",
         "robotics",
         "HCI"
-      ]
+      ],
+      "fits": "user studies, design and robot systems"
     },
     "hscc": {
       "name": "HSCC+ICCPS",
@@ -237,7 +260,8 @@
         "cyber-physical systems",
         "verification",
         "control"
-      ]
+      ],
+      "fits": "formal methods and systems for CPS"
     },
     "icaps": {
       "name": "ICAPS",
@@ -247,7 +271,8 @@
         "scheduling",
         "search",
         "reinforcement learning"
-      ]
+      ],
+      "fits": "planning algorithms and applications"
     },
     "icassp": {
       "name": "ICASSP",
@@ -257,7 +282,8 @@
         "speech",
         "audio",
         "machine learning"
-      ]
+      ],
+      "fits": "short signal-processing papers"
     },
     "iccv": {
       "name": "ICCV",
@@ -267,7 +293,8 @@
         "3D vision",
         "deep learning",
         "generative models"
-      ]
+      ],
+      "fits": "vision methods with strong experiments"
     },
     "icip": {
       "name": "ICIP",
@@ -277,7 +304,8 @@
         "video",
         "signal processing",
         "computer vision"
-      ]
+      ],
+      "fits": "image and video processing methods"
     },
     "iclr": {
       "name": "ICLR",
@@ -287,7 +315,8 @@
         "deep learning",
         "generative models",
         "optimization"
-      ]
+      ],
+      "fits": "deep-learning methods, empirical or theoretical"
     },
     "icme": {
       "name": "ICME",
@@ -297,7 +326,8 @@
         "image and video",
         "audio",
         "deep learning"
-      ]
+      ],
+      "fits": "multimedia methods and systems"
     },
     "icml": {
       "name": "ICML",
@@ -307,7 +337,8 @@
         "deep learning",
         "optimization",
         "learning theory"
-      ]
+      ],
+      "fits": "new ML methods or theory"
     },
     "icra": {
       "name": "ICRA",
@@ -317,7 +348,8 @@
         "automation",
         "control",
         "perception"
-      ]
+      ],
+      "fits": "robotics methods with experiments"
     },
     "ijcai": {
       "name": "IJCAI",
@@ -327,7 +359,8 @@
         "machine learning",
         "knowledge representation",
         "multi-agent systems"
-      ]
+      ],
+      "fits": "any area of AI, methods or applications"
     },
     "ijcnn": {
       "name": "IJCNN",
@@ -336,7 +369,8 @@
         "neural networks",
         "deep learning",
         "computational intelligence"
-      ]
+      ],
+      "fits": "neural-network methods and applications"
     },
     "infocom": {
       "name": "INFOCOM",
@@ -346,7 +380,8 @@
         "communications",
         "wireless",
         "distributed systems"
-      ]
+      ],
+      "fits": "networking theory and systems"
     },
     "interspeech": {
       "name": "Interspeech",
@@ -356,7 +391,8 @@
         "audio",
         "spoken language",
         "speech recognition"
-      ]
+      ],
+      "fits": "speech science and speech technology"
     },
     "isit": {
       "name": "ISIT",
@@ -366,7 +402,8 @@
         "coding",
         "communications",
         "statistics"
-      ]
+      ],
+      "fits": "information-theoretic results with proofs"
     },
     "ismp": {
       "name": "ISMP",
@@ -376,7 +413,8 @@
         "convex optimization",
         "integer programming",
         "operations research"
-      ]
+      ],
+      "fits": "optimization talks, no proceedings"
     },
     "itw": {
       "name": "ITW",
@@ -386,7 +424,8 @@
         "coding",
         "security",
         "learning"
-      ]
+      ],
+      "fits": "focused information-theory topics"
     },
     "kdd": {
       "name": "KDD",
@@ -396,7 +435,8 @@
         "applied ML",
         "graph learning",
         "recommender systems"
-      ]
+      ],
+      "fits": "data-science methods; separate applied track"
     },
     "l4dc": {
       "name": "L4DC",
@@ -406,7 +446,8 @@
         "learning",
         "dynamical systems",
         "reinforcement learning"
-      ]
+      ],
+      "fits": "theory linking learning and control"
     },
     "miccai": {
       "name": "MICCAI",
@@ -415,7 +456,8 @@
         "medical imaging",
         "computer-assisted intervention",
         "deep learning"
-      ]
+      ],
+      "fits": "medical-imaging methods with clinical validation"
     },
     "naacl": {
       "name": "NAACL",
@@ -424,7 +466,8 @@
         "NLP",
         "language models",
         "computational linguistics"
-      ]
+      ],
+      "fits": "NLP methods, resources and analysis"
     },
     "neurips": {
       "name": "NeurIPS",
@@ -434,7 +477,8 @@
         "deep learning",
         "optimization",
         "generative models"
-      ]
+      ],
+      "fits": "new ML methods, theory or benchmarks"
     },
     "rss": {
       "name": "RSS",
@@ -444,7 +488,8 @@
         "manipulation",
         "planning",
         "perception"
-      ]
+      ],
+      "fits": "foundational robotics research"
     },
     "sdm": {
       "name": "SIAM SDM",
@@ -453,7 +498,8 @@
         "data mining",
         "machine learning",
         "statistics"
-      ]
+      ],
+      "fits": "data-mining methods and applications"
     },
     "sigir": {
       "name": "SIGIR",
@@ -462,7 +508,8 @@
         "information retrieval",
         "search",
         "recommender systems"
-      ]
+      ],
+      "fits": "retrieval methods and their evaluation"
     },
     "soda": {
       "name": "SODA",
@@ -472,7 +519,8 @@
         "discrete mathematics",
         "theoretical CS",
         "combinatorial optimization"
-      ]
+      ],
+      "fits": "algorithms with rigorous analysis"
     },
     "stoc": {
       "name": "STOC",
@@ -482,7 +530,8 @@
         "algorithms",
         "complexity",
         "optimization"
-      ]
+      ],
+      "fits": "theoretical computer science, proofs"
     },
     "uai": {
       "name": "UAI",
@@ -492,7 +541,8 @@
         "causality",
         "graphical models",
         "Bayesian inference"
-      ]
+      ],
+      "fits": "probabilistic modelling and reasoning"
     },
     "wacv": {
       "name": "WACV",
@@ -502,7 +552,8 @@
         "applications",
         "video",
         "biometrics"
-      ]
+      ],
+      "fits": "applied vision and working systems"
     },
     "www": {
       "name": "The Web Conference",
@@ -512,7 +563,8 @@
         "data mining",
         "social networks",
         "search"
-      ]
+      ],
+      "fits": "research centred on the web"
     }
   },
   "conferences": [
@@ -599,7 +651,8 @@
         "3D vision",
         "deep learning",
         "generative models"
-      ]
+      ],
+      "fits": "vision methods with strong experiments"
     },
     {
       "id": "focs-2026",
@@ -670,7 +723,8 @@
         "algorithms",
         "complexity",
         "optimization"
-      ]
+      ],
+      "fits": "theoretical computer science, proofs"
     },
     {
       "id": "sdm-2026",
@@ -756,7 +810,8 @@
         "data mining",
         "machine learning",
         "statistics"
-      ]
+      ],
+      "fits": "data-mining methods and applications"
     },
     {
       "id": "globecom-2026",
@@ -829,7 +884,8 @@
         "communications",
         "wireless",
         "networking"
-      ]
+      ],
+      "fits": "communications engineering"
     },
     {
       "id": "neurips-2026",
@@ -914,7 +970,8 @@
         "deep learning",
         "optimization",
         "generative models"
-      ]
+      ],
+      "fits": "new ML methods, theory or benchmarks"
     },
     {
       "id": "emnlp-2026",
@@ -984,7 +1041,8 @@
         "NLP",
         "language models",
         "empirical methods"
-      ]
+      ],
+      "fits": "empirical NLP methods and resources"
     },
     {
       "id": "corl-2026",
@@ -1060,7 +1118,8 @@
         "reinforcement learning",
         "imitation learning",
         "manipulation"
-      ]
+      ],
+      "fits": "learning methods shown on robots"
     },
     {
       "id": "allerton-2026",
@@ -1132,7 +1191,8 @@
         "computing",
         "information theory",
         "optimization"
-      ]
+      ],
+      "fits": "theory in communication, control, computing"
     },
     {
       "id": "soda-2027",
@@ -1206,7 +1266,8 @@
         "discrete mathematics",
         "theoretical CS",
         "combinatorial optimization"
-      ]
+      ],
+      "fits": "algorithms with rigorous analysis"
     },
     {
       "id": "aaai-2027",
@@ -1293,7 +1354,8 @@
         "machine learning",
         "reasoning",
         "planning"
-      ]
+      ],
+      "fits": "any area of AI, methods or applications"
     },
     {
       "id": "infocom-2027",
@@ -1377,7 +1439,8 @@
         "communications",
         "wireless",
         "distributed systems"
-      ]
+      ],
+      "fits": "networking theory and systems"
     },
     {
       "id": "eacl-2027",
@@ -1447,7 +1510,8 @@
         "NLP",
         "language models",
         "computational linguistics"
-      ]
+      ],
+      "fits": "NLP methods, resources and analysis"
     },
     {
       "id": "wacv-2027",
@@ -1565,7 +1629,8 @@
         "applications",
         "video",
         "biometrics"
-      ]
+      ],
+      "fits": "applied vision and working systems"
     },
     {
       "id": "icra-2027",
@@ -1637,7 +1702,8 @@
         "automation",
         "control",
         "perception"
-      ]
+      ],
+      "fits": "robotics methods with experiments"
     },
     {
       "id": "hri-2027",
@@ -1720,7 +1786,8 @@
         "human-robot interaction",
         "robotics",
         "HCI"
-      ]
+      ],
+      "fits": "user studies, design and robot systems"
     },
     {
       "id": "icassp-2027",
@@ -1792,7 +1859,8 @@
         "speech",
         "audio",
         "machine learning"
-      ]
+      ],
+      "fits": "short signal-processing papers"
     },
     {
       "id": "iclr-2027",
@@ -1877,7 +1945,8 @@
         "deep learning",
         "generative models",
         "optimization"
-      ]
+      ],
+      "fits": "deep-learning methods, empirical or theoretical"
     },
     {
       "id": "acc-2027",
@@ -1968,7 +2037,8 @@
         "estimation",
         "optimization",
         "applications"
-      ]
+      ],
+      "fits": "control theory and applications"
     },
     {
       "id": "aistats-2027",
@@ -2053,7 +2123,8 @@
         "statistics",
         "probabilistic inference",
         "optimization"
-      ]
+      ],
+      "fits": "statistically grounded ML methods"
     },
     {
       "id": "aamas-2027",
@@ -2136,7 +2207,8 @@
         "multi-agent systems",
         "game theory",
         "reinforcement learning"
-      ]
+      ],
+      "fits": "agent theory, algorithms and systems"
     },
     {
       "id": "itw-2027",
@@ -2208,7 +2280,8 @@
         "coding",
         "security",
         "learning"
-      ]
+      ],
+      "fits": "focused information-theory topics"
     },
     {
       "id": "alt-2027",
@@ -2280,7 +2353,8 @@
         "online learning",
         "statistics",
         "optimization"
-      ]
+      ],
+      "fits": "theory papers with proofs"
     },
     {
       "id": "naacl-2027",
@@ -2350,7 +2424,8 @@
         "NLP",
         "language models",
         "computational linguistics"
-      ]
+      ],
+      "fits": "NLP methods, resources and analysis"
     },
     {
       "id": "www-2027",
@@ -2435,7 +2510,8 @@
         "data mining",
         "social networks",
         "search"
-      ]
+      ],
+      "fits": "research centred on the web"
     },
     {
       "id": "ecc-2027",
@@ -2504,7 +2580,8 @@
         "estimation",
         "optimization",
         "systems theory"
-      ]
+      ],
+      "fits": "control theory and applications"
     },
     {
       "id": "stoc-2027",
@@ -2575,7 +2652,8 @@
         "algorithms",
         "complexity",
         "optimization"
-      ]
+      ],
+      "fits": "theoretical computer science, proofs"
     },
     {
       "id": "facct-2027",
@@ -2660,7 +2738,8 @@
         "accountability",
         "transparency",
         "AI ethics"
-      ]
+      ],
+      "fits": "interdisciplinary, sociotechnical work"
     },
     {
       "id": "hscc-2027",
@@ -2745,7 +2824,8 @@
         "cyber-physical systems",
         "verification",
         "control"
-      ]
+      ],
+      "fits": "formal methods and systems for CPS"
     },
     {
       "id": "l4dc-2027",
@@ -2816,7 +2896,8 @@
         "learning",
         "dynamical systems",
         "reinforcement learning"
-      ]
+      ],
+      "fits": "theory linking learning and control"
     },
     {
       "id": "cvpr-2027",
@@ -2901,7 +2982,8 @@
         "pattern recognition",
         "deep learning",
         "generative models"
-      ]
+      ],
+      "fits": "vision methods with strong experiments"
     },
     {
       "id": "icaps-2027",
@@ -2985,7 +3067,8 @@
         "scheduling",
         "search",
         "reinforcement learning"
-      ]
+      ],
+      "fits": "planning algorithms and applications"
     },
     {
       "id": "acl-2027",
@@ -3055,7 +3138,8 @@
         "NLP",
         "language models",
         "computational linguistics"
-      ]
+      ],
+      "fits": "NLP methods, resources and analysis"
     },
     {
       "id": "icme-2027",
@@ -3127,7 +3211,8 @@
         "image and video",
         "audio",
         "deep learning"
-      ]
+      ],
+      "fits": "multimedia methods and systems"
     },
     {
       "id": "ijcai-2027",
@@ -3211,7 +3296,8 @@
         "machine learning",
         "knowledge representation",
         "multi-agent systems"
-      ]
+      ],
+      "fits": "any area of AI, methods or applications"
     },
     {
       "id": "isit-2027",
@@ -3282,7 +3368,8 @@
         "coding",
         "communications",
         "statistics"
-      ]
+      ],
+      "fits": "information-theoretic results with proofs"
     },
     {
       "id": "ismp-2027",
@@ -3353,7 +3440,8 @@
         "convex optimization",
         "integer programming",
         "operations research"
-      ]
+      ],
+      "fits": "optimization talks, no proceedings"
     },
     {
       "id": "sigir-2027",
@@ -3437,7 +3525,8 @@
         "information retrieval",
         "search",
         "recommender systems"
-      ]
+      ],
+      "fits": "retrieval methods and their evaluation"
     },
     {
       "id": "icml-2027",
@@ -3522,7 +3611,8 @@
         "deep learning",
         "optimization",
         "learning theory"
-      ]
+      ],
+      "fits": "new ML methods or theory"
     },
     {
       "id": "kdd-2027",
@@ -3640,7 +3730,8 @@
         "applied ML",
         "graph learning",
         "recommender systems"
-      ]
+      ],
+      "fits": "data-science methods; separate applied track"
     },
     {
       "id": "colt-2027",
@@ -3719,7 +3810,8 @@
         "statistics",
         "online learning",
         "optimization"
-      ]
+      ],
+      "fits": "theory papers with proofs"
     },
     {
       "id": "ijcnn-2027",
@@ -3789,7 +3881,8 @@
         "neural networks",
         "deep learning",
         "computational intelligence"
-      ]
+      ],
+      "fits": "neural-network methods and applications"
     },
     {
       "id": "ec-2027",
@@ -3860,7 +3953,8 @@
         "mechanism design",
         "economics",
         "algorithms"
-      ]
+      ],
+      "fits": "economics meets computation, theory or empirical"
     },
     {
       "id": "eusipco-2027",
@@ -3931,7 +4025,8 @@
         "communications",
         "audio",
         "machine learning"
-      ]
+      ],
+      "fits": "signal-processing theory and applications"
     },
     {
       "id": "ccta-2027",
@@ -4002,7 +4097,8 @@
         "applications",
         "automation",
         "mechatronics"
-      ]
+      ],
+      "fits": "control applications and experiments"
     },
     {
       "id": "interspeech-2027",
@@ -4074,7 +4170,8 @@
         "audio",
         "spoken language",
         "speech recognition"
-      ]
+      ],
+      "fits": "speech science and speech technology"
     },
     {
       "id": "miccai-2027",
@@ -4158,7 +4255,8 @@
         "medical imaging",
         "computer-assisted intervention",
         "deep learning"
-      ]
+      ],
+      "fits": "medical-imaging methods with clinical validation"
     },
     {
       "id": "uai-2027",
@@ -4230,7 +4328,8 @@
         "causality",
         "graphical models",
         "Bayesian inference"
-      ]
+      ],
+      "fits": "probabilistic modelling and reasoning"
     },
     {
       "id": "iccv-2027",
@@ -4302,7 +4401,8 @@
         "3D vision",
         "deep learning",
         "generative models"
-      ]
+      ],
+      "fits": "vision methods with strong experiments"
     },
     {
       "id": "cdc-2027",
@@ -4394,7 +4494,8 @@
         "optimization",
         "dynamical systems",
         "estimation"
-      ]
+      ],
+      "fits": "control theory with rigorous analysis"
     },
     {
       "id": "icip-2027",
@@ -4466,7 +4567,8 @@
         "video",
         "signal processing",
         "computer vision"
-      ]
+      ],
+      "fits": "image and video processing methods"
     },
     {
       "id": "emnlp-2027",
@@ -4531,7 +4633,8 @@
         "NLP",
         "language models",
         "empirical methods"
-      ]
+      ],
+      "fits": "empirical NLP methods and resources"
     },
     {
       "id": "rss-2027",
@@ -4615,7 +4718,8 @@
         "manipulation",
         "planning",
         "perception"
-      ]
+      ],
+      "fits": "foundational robotics research"
     },
     {
       "id": "ecai-2027",
@@ -4699,7 +4803,8 @@
         "machine learning",
         "knowledge representation",
         "reasoning"
-      ]
+      ],
+      "fits": "any area of AI, methods or applications"
     }
   ]
 }

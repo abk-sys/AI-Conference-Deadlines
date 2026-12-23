@@ -120,6 +120,7 @@
   .dots i.on { background: var(--ink); border-color: var(--ink); }
   .row.tentative .dots i.on { background: var(--muted); border-color: var(--muted); }
   .kw { font-size: .72rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  .fits { font-size: .78rem; color: var(--muted); margin-left: 4px; }
   .dues { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 18px; font-size: .95rem; margin-bottom: 3px; }
   .due em { font-style: normal; font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
   .due.now { font-weight: 600; color: var(--ink); }
@@ -198,8 +199,10 @@
     <p>Where a conference's own site does not allow automated reading, its dates are taken from a secondary listing
        instead. Those entries are marked "unverified" with a link to the listing, and switch back to the official
        site automatically as soon as it can be read.</p>
-    <p>The five dots are an editorial rating of a venue's standing in its own field, and the area labels are editorial
-       too; neither comes from the conference sites.</p>
+    <p>The area labels and the "Takes" note describe what a venue usually covers, to help you judge whether a paper is
+       in scope. They are editorial, as are the five dots (a rating of the venue's standing in its own field); none of
+       them comes from the conference sites, and none of them says whether a paper will be accepted. Read the call for
+       papers before deciding where to submit.</p>
     <p id="untracked" hidden></p>
     <p>Data, with the source text for every value: <a href="data/conferences.json">conferences.json</a> ·
        <a href="data/todos.json">todos.json</a> · <a href="data/official_sites.json">official_sites.json</a></p>
@@ -242,7 +245,7 @@ function confirmedEntries(now) {
     const abstractOpen = rd.abstract_deadline && due(rd.abstract_deadline) >= now;
     const target = abstractOpen ? rd.abstract_deadline : rd.deadline;
     out.push({ kind: 'confirmed', r, rd, target, phase: abstractOpen || /abstract only/i.test(rd.track) ? 'abstract' : 'full paper', ms: due(target) - now,
-               name: r.name, rating: r.rating, keywords: r.keywords || [], text: `${r.name} ${rd.track} ${r.location || ''} ${(r.keywords || []).join(' ')}` });
+               name: r.name, rating: r.rating, keywords: r.keywords || [], fits: r.fits, text: `${r.name} ${rd.track} ${r.location || ''} ${(r.keywords || []).join(' ')} ${r.fits || ''}` });
   }
   return out;
 }
@@ -266,7 +269,7 @@ function tentativeEntries(now) {
       const target = abs && due(abs) >= now ? abs : paper;
       const meta = series[s] || {};
       out.push({ kind: 'tentative', name, url, linked, why, base, rd, target, ms: due(target) - now,
-                 rating: meta.rating, keywords: meta.keywords || [], text: `${name} ${rd.track} ${(meta.keywords || []).join(' ')}` });
+                 rating: meta.rating, keywords: meta.keywords || [], fits: meta.fits, text: `${name} ${rd.track} ${(meta.keywords || []).join(' ')} ${meta.fits || ''}` });
     }
   };
   for (const t of todos.filter(t => t.scope === 'conference' && WHY[t.kind])) {
@@ -292,6 +295,7 @@ function head(e, href) {
   if (e.rd.track) name.append(el('span', 'tag', e.rd.track));
   const info = el('div', 'info'); info.append(dots(e.rating));
   for (const k of e.keywords) info.append(el('span', 'kw', k));
+  if (e.fits) info.append(el('span', 'fits', 'Takes: ' + e.fits));
   return [name, info];
 }
 

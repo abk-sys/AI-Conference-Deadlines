@@ -139,7 +139,7 @@ def enrich(records: list[dict], series: dict) -> None:
         r["rounds"] = rounds(r["deadlines"])
         r.setdefault("source", "official")
         meta = series.get(r["series"], {})
-        r["rating"], r["keywords"] = meta.get("rating"), meta.get("keywords", [])
+        r["rating"], r["keywords"], r["fits"] = meta.get("rating"), meta.get("keywords", []), meta.get("fits")
 
 
 def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:

@@ -11,7 +11,7 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-23 01:24 UTC** · 23 upcoming · 34 passed
+Last refresh: **2026-12-23 01:27 UTC** · 23 upcoming · 34 passed
 
 Dates, locations and deadlines below were read from the official conference site; each paper deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. A conference with several submission rounds has one row per round. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page. *Standing* and *Areas* are editorial (`config/series.json`), not taken from any website. Rows marked *unverified* come from a secondary listing because the official site cannot be read automatically; they are replaced as soon as it can. **This table is produced by an automated collector, which can make mistakes: verify every date on the conference's own website.**
 
