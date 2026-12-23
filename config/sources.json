@@ -21,6 +21,10 @@
       "url": "https://allerton.csl.illinois.edu/"
     },
     {
+      "id": "alt-2027",
+      "url": "https://algorithmiclearningtheory.org/alt2027/"
+    },
+    {
       "id": "ccta-2027",
       "url": "https://ccta2027.ieeecss.org/"
     },
@@ -37,12 +41,20 @@
       "url": "https://2027.eacl.org/"
     },
     {
+      "id": "ec-2027",
+      "url": "https://ec27.sigecom.org/"
+    },
+    {
       "id": "ecc-2027",
       "url": "https://ecc27.euca-ecc.org/"
     },
     {
       "id": "eusipco-2027",
       "url": "https://eusipco2027.de/"
+    },
+    {
+      "id": "focs-2026",
+      "url": "https://focs.computer.org/2026/"
     },
     {
       "id": "globecom-2027",
@@ -77,6 +89,10 @@
       "url": "https://2027.ieee-isit.org/"
     },
     {
+      "id": "ismp-2027",
+      "url": "https://ismp2027.mathopt.nl/"
+    },
+    {
       "id": "itw-2027",
       "url": "https://2027.ieee-itw.org/"
     },
@@ -91,6 +107,10 @@
     {
       "id": "neurips-2026",
       "url": "https://neurips.cc/"
+    },
+    {
+      "id": "stoc-2027",
+      "url": "https://acm-stoc.org/stoc2027/"
     },
     {
       "id": "www-2027",

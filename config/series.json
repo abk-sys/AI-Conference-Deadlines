@@ -5,28 +5,38 @@
       "name": "AAAI",
       "rating": 5,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "reasoning",
+        "planning"
       ]
     },
     "aamas": {
       "name": "AAMAS",
       "rating": 4,
       "keywords": [
-        "multi-agent systems"
+        "multi-agent systems",
+        "game theory",
+        "reinforcement learning"
       ]
     },
     "acc": {
       "name": "ACC",
       "rating": 4,
       "keywords": [
-        "control"
+        "control",
+        "estimation",
+        "optimization",
+        "applications"
       ]
     },
     "acl": {
       "name": "ACL",
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     "aistats": {
@@ -34,7 +44,9 @@
       "rating": 4,
       "keywords": [
         "machine learning",
-        "statistics"
+        "statistics",
+        "probabilistic inference",
+        "optimization"
       ]
     },
     "allerton": {
@@ -43,7 +55,19 @@
       "keywords": [
         "communication",
         "control",
-        "computing"
+        "computing",
+        "information theory",
+        "optimization"
+      ]
+    },
+    "alt": {
+      "name": "ALT",
+      "rating": 3,
+      "keywords": [
+        "learning theory",
+        "online learning",
+        "statistics",
+        "optimization"
       ]
     },
     "ccta": {
@@ -51,7 +75,9 @@
       "rating": 2,
       "keywords": [
         "control",
-        "applications"
+        "applications",
+        "automation",
+        "mechatronics"
       ]
     },
     "cdc": {
@@ -60,70 +86,107 @@
       "keywords": [
         "control",
         "decision",
-        "optimization"
+        "optimization",
+        "dynamical systems",
+        "estimation"
       ]
     },
     "colt": {
       "name": "COLT",
       "rating": 5,
       "keywords": [
-        "learning theory"
+        "learning theory",
+        "statistics",
+        "online learning",
+        "optimization"
       ]
     },
     "corl": {
       "name": "CoRL",
       "rating": 4,
       "keywords": [
-        "robot learning"
+        "robot learning",
+        "reinforcement learning",
+        "imitation learning",
+        "manipulation"
       ]
     },
     "cvpr": {
       "name": "CVPR",
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "pattern recognition",
+        "deep learning",
+        "generative models"
       ]
     },
     "eacl": {
       "name": "EACL",
       "rating": 4,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
+      ]
+    },
+    "ec": {
+      "name": "EC",
+      "rating": 5,
+      "keywords": [
+        "game theory",
+        "mechanism design",
+        "economics",
+        "algorithms"
       ]
     },
     "ecai": {
       "name": "ECAI",
       "rating": 3,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "knowledge representation",
+        "reasoning"
       ]
     },
     "ecc": {
       "name": "ECC",
       "rating": 3,
       "keywords": [
-        "control"
+        "control",
+        "estimation",
+        "optimization",
+        "systems theory"
       ]
     },
     "eccv": {
       "name": "ECCV",
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "3D vision",
+        "deep learning",
+        "generative models"
       ]
     },
     "emnlp": {
       "name": "EMNLP",
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "empirical methods"
       ]
     },
     "eusipco": {
       "name": "EUSIPCO",
       "rating": 3,
       "keywords": [
-        "signal processing"
+        "signal processing",
+        "communications",
+        "audio",
+        "machine learning"
       ]
     },
     "facct": {
@@ -131,21 +194,37 @@
       "rating": 4,
       "keywords": [
         "fairness",
+        "accountability",
+        "transparency",
         "AI ethics"
+      ]
+    },
+    "focs": {
+      "name": "FOCS",
+      "rating": 5,
+      "keywords": [
+        "theoretical CS",
+        "algorithms",
+        "complexity",
+        "optimization"
       ]
     },
     "globecom": {
       "name": "GLOBECOM",
       "rating": 3,
       "keywords": [
-        "communications"
+        "communications",
+        "wireless",
+        "networking"
       ]
     },
     "hri": {
       "name": "HRI",
       "rating": 4,
       "keywords": [
-        "human-robot interaction"
+        "human-robot interaction",
+        "robotics",
+        "HCI"
       ]
     },
     "hscc": {
@@ -153,7 +232,9 @@
       "rating": 4,
       "keywords": [
         "hybrid systems",
-        "cyber-physical systems"
+        "cyber-physical systems",
+        "verification",
+        "control"
       ]
     },
     "icaps": {
@@ -161,7 +242,9 @@
       "rating": 4,
       "keywords": [
         "planning",
-        "scheduling"
+        "scheduling",
+        "search",
+        "reinforcement learning"
       ]
     },
     "icassp": {
@@ -170,14 +253,18 @@
       "keywords": [
         "signal processing",
         "speech",
-        "audio"
+        "audio",
+        "machine learning"
       ]
     },
     "iccv": {
       "name": "ICCV",
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "3D vision",
+        "deep learning",
+        "generative models"
       ]
     },
     "icip": {
@@ -185,50 +272,68 @@
       "rating": 3,
       "keywords": [
         "image processing",
-        "signal processing"
+        "video",
+        "signal processing",
+        "computer vision"
       ]
     },
     "iclr": {
       "name": "ICLR",
       "rating": 5,
       "keywords": [
-        "machine learning",
-        "representation learning"
+        "representation learning",
+        "deep learning",
+        "generative models",
+        "optimization"
       ]
     },
     "icme": {
       "name": "ICME",
       "rating": 3,
       "keywords": [
-        "multimedia"
+        "multimedia",
+        "image and video",
+        "audio",
+        "deep learning"
       ]
     },
     "icml": {
       "name": "ICML",
       "rating": 5,
       "keywords": [
-        "machine learning"
+        "machine learning",
+        "deep learning",
+        "optimization",
+        "learning theory"
       ]
     },
     "icra": {
       "name": "ICRA",
       "rating": 5,
       "keywords": [
-        "robotics"
+        "robotics",
+        "automation",
+        "control",
+        "perception"
       ]
     },
     "ijcai": {
       "name": "IJCAI",
       "rating": 5,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "knowledge representation",
+        "multi-agent systems"
       ]
     },
     "ijcnn": {
       "name": "IJCNN",
       "rating": 3,
       "keywords": [
-        "neural networks"
+        "neural networks",
+        "deep learning",
+        "computational intelligence"
       ]
     },
     "infocom": {
@@ -236,7 +341,9 @@
       "rating": 5,
       "keywords": [
         "networking",
-        "communications"
+        "communications",
+        "wireless",
+        "distributed systems"
       ]
     },
     "interspeech": {
@@ -244,7 +351,9 @@
       "rating": 4,
       "keywords": [
         "speech",
-        "audio"
+        "audio",
+        "spoken language",
+        "speech recognition"
       ]
     },
     "isit": {
@@ -252,14 +361,29 @@
       "rating": 5,
       "keywords": [
         "information theory",
-        "coding"
+        "coding",
+        "communications",
+        "statistics"
+      ]
+    },
+    "ismp": {
+      "name": "ISMP",
+      "rating": 4,
+      "keywords": [
+        "mathematical optimization",
+        "convex optimization",
+        "integer programming",
+        "operations research"
       ]
     },
     "itw": {
       "name": "ITW",
       "rating": 3,
       "keywords": [
-        "information theory"
+        "information theory",
+        "coding",
+        "security",
+        "learning"
       ]
     },
     "kdd": {
@@ -267,7 +391,9 @@
       "rating": 5,
       "keywords": [
         "data mining",
-        "applied ML"
+        "applied ML",
+        "graph learning",
+        "recommender systems"
       ]
     },
     "l4dc": {
@@ -275,21 +401,27 @@
       "rating": 3,
       "keywords": [
         "control",
-        "learning"
+        "learning",
+        "dynamical systems",
+        "reinforcement learning"
       ]
     },
     "miccai": {
       "name": "MICCAI",
       "rating": 4,
       "keywords": [
-        "medical imaging"
+        "medical imaging",
+        "computer-assisted intervention",
+        "deep learning"
       ]
     },
     "naacl": {
       "name": "NAACL",
       "rating": 4,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     "neurips": {
@@ -297,21 +429,38 @@
       "rating": 5,
       "keywords": [
         "machine learning",
-        "deep learning"
+        "deep learning",
+        "optimization",
+        "generative models"
       ]
     },
     "rss": {
       "name": "RSS",
       "rating": 5,
       "keywords": [
-        "robotics"
+        "robotics",
+        "manipulation",
+        "planning",
+        "perception"
       ]
     },
     "sigir": {
       "name": "SIGIR",
       "rating": 5,
       "keywords": [
-        "information retrieval"
+        "information retrieval",
+        "search",
+        "recommender systems"
+      ]
+    },
+    "stoc": {
+      "name": "STOC",
+      "rating": 5,
+      "keywords": [
+        "theoretical CS",
+        "algorithms",
+        "complexity",
+        "optimization"
       ]
     },
     "uai": {
@@ -319,7 +468,9 @@
       "rating": 4,
       "keywords": [
         "probabilistic ML",
-        "causality"
+        "causality",
+        "graphical models",
+        "Bayesian inference"
       ]
     },
     "wacv": {
@@ -327,7 +478,9 @@
       "rating": 3,
       "keywords": [
         "computer vision",
-        "applications"
+        "applications",
+        "video",
+        "biometrics"
       ]
     },
     "www": {
@@ -335,7 +488,9 @@
       "rating": 5,
       "keywords": [
         "web",
-        "data mining"
+        "data mining",
+        "social networks",
+        "search"
       ]
     }
   }

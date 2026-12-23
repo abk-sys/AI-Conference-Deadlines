@@ -230,7 +230,7 @@ function confirmedEntries(now) {
     if (due(rd.deadline) < now) continue;
     const abstractOpen = rd.abstract_deadline && due(rd.abstract_deadline) >= now;
     const target = abstractOpen ? rd.abstract_deadline : rd.deadline;
-    out.push({ kind: 'confirmed', r, rd, target, phase: abstractOpen ? 'abstract' : 'full paper', ms: due(target) - now,
+    out.push({ kind: 'confirmed', r, rd, target, phase: abstractOpen || /abstract only/i.test(rd.track) ? 'abstract' : 'full paper', ms: due(target) - now,
                name: r.name, rating: r.rating, keywords: r.keywords || [], text: `${r.name} ${rd.track} ${r.location || ''} ${(r.keywords || []).join(' ')}` });
   }
   return out;
@@ -302,8 +302,8 @@ function row(e, now) {
   if (r.stale) name.append(el('span', 'tag', 'not re-checked recently'));
   const dues = el('div', 'dues');
   if (rd.abstract_deadline) dues.append(dueLine('Abstract', rd.abstract_deadline, e.phase === 'abstract' ? 'now' : 'gone'));
-  dues.append(dueLine('Full paper', rd.deadline, e.phase === 'abstract' ? 'later' : 'now'));
-  dues.append(link(r.dates_url, 'official dates', 'src'));
+  const talkOnly = /abstract only/i.test(rd.track);
+  dues.append(dueLine(talkOnly ? 'Abstract' : 'Full paper', rd.deadline, e.phase === 'abstract' && !talkOnly ? 'later' : 'now'));
   const meta = el('div', 'meta');
   meta.append(el('span', null, r.location || 'Location tentative'), el('span', null, r.conference_dates || 'Conference dates tentative'));
   main.append(name, info, dues, meta);
@@ -356,7 +356,7 @@ function render() {
     $('b-name').textContent = r.name + (rd.track ? ` · ${rd.track}` : '');
     const long = iso => part(iso, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     $('b-what').textContent = next.phase === 'abstract'
-      ? `Abstract due ${long(rd.abstract_deadline)} · full paper due ${fmt(rd.deadline)}`
+      ? (rd.abstract_deadline && due(rd.abstract_deadline) >= now ? `Abstract due ${long(rd.abstract_deadline)} · full paper due ${fmt(rd.deadline)}` : `Abstract due ${long(rd.deadline)}`)
       : `Full paper due ${long(rd.deadline)}`;
     $('b-where').textContent = [r.location, r.conference_dates].filter(Boolean).join(' · ');
     $('b-links').replaceChildren(link(r.website, 'Official site', 'btn'), link(r.dates_url, 'Dates page', 'btn ghost'));

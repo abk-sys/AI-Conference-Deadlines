@@ -1,34 +1,44 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T00:57:29Z",
+  "generated_at": "2026-12-23T01:17:16Z",
   "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
   "series": {
     "aaai": {
       "name": "AAAI",
       "rating": 5,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "reasoning",
+        "planning"
       ]
     },
     "aamas": {
       "name": "AAMAS",
       "rating": 4,
       "keywords": [
-        "multi-agent systems"
+        "multi-agent systems",
+        "game theory",
+        "reinforcement learning"
       ]
     },
     "acc": {
       "name": "ACC",
       "rating": 4,
       "keywords": [
-        "control"
+        "control",
+        "estimation",
+        "optimization",
+        "applications"
       ]
     },
     "acl": {
       "name": "ACL",
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     "aistats": {
@@ -36,7 +46,9 @@
       "rating": 4,
       "keywords": [
         "machine learning",
-        "statistics"
+        "statistics",
+        "probabilistic inference",
+        "optimization"
       ]
     },
     "allerton": {
@@ -45,7 +57,19 @@
       "keywords": [
         "communication",
         "control",
-        "computing"
+        "computing",
+        "information theory",
+        "optimization"
+      ]
+    },
+    "alt": {
+      "name": "ALT",
+      "rating": 3,
+      "keywords": [
+        "learning theory",
+        "online learning",
+        "statistics",
+        "optimization"
       ]
     },
     "ccta": {
@@ -53,7 +77,9 @@
       "rating": 2,
       "keywords": [
         "control",
-        "applications"
+        "applications",
+        "automation",
+        "mechatronics"
       ]
     },
     "cdc": {
@@ -62,70 +88,107 @@
       "keywords": [
         "control",
         "decision",
-        "optimization"
+        "optimization",
+        "dynamical systems",
+        "estimation"
       ]
     },
     "colt": {
       "name": "COLT",
       "rating": 5,
       "keywords": [
-        "learning theory"
+        "learning theory",
+        "statistics",
+        "online learning",
+        "optimization"
       ]
     },
     "corl": {
       "name": "CoRL",
       "rating": 4,
       "keywords": [
-        "robot learning"
+        "robot learning",
+        "reinforcement learning",
+        "imitation learning",
+        "manipulation"
       ]
     },
     "cvpr": {
       "name": "CVPR",
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "pattern recognition",
+        "deep learning",
+        "generative models"
       ]
     },
     "eacl": {
       "name": "EACL",
       "rating": 4,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
+      ]
+    },
+    "ec": {
+      "name": "EC",
+      "rating": 5,
+      "keywords": [
+        "game theory",
+        "mechanism design",
+        "economics",
+        "algorithms"
       ]
     },
     "ecai": {
       "name": "ECAI",
       "rating": 3,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "knowledge representation",
+        "reasoning"
       ]
     },
     "ecc": {
       "name": "ECC",
       "rating": 3,
       "keywords": [
-        "control"
+        "control",
+        "estimation",
+        "optimization",
+        "systems theory"
       ]
     },
     "eccv": {
       "name": "ECCV",
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "3D vision",
+        "deep learning",
+        "generative models"
       ]
     },
     "emnlp": {
       "name": "EMNLP",
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "empirical methods"
       ]
     },
     "eusipco": {
       "name": "EUSIPCO",
       "rating": 3,
       "keywords": [
-        "signal processing"
+        "signal processing",
+        "communications",
+        "audio",
+        "machine learning"
       ]
     },
     "facct": {
@@ -133,21 +196,37 @@
       "rating": 4,
       "keywords": [
         "fairness",
+        "accountability",
+        "transparency",
         "AI ethics"
+      ]
+    },
+    "focs": {
+      "name": "FOCS",
+      "rating": 5,
+      "keywords": [
+        "theoretical CS",
+        "algorithms",
+        "complexity",
+        "optimization"
       ]
     },
     "globecom": {
       "name": "GLOBECOM",
       "rating": 3,
       "keywords": [
-        "communications"
+        "communications",
+        "wireless",
+        "networking"
       ]
     },
     "hri": {
       "name": "HRI",
       "rating": 4,
       "keywords": [
-        "human-robot interaction"
+        "human-robot interaction",
+        "robotics",
+        "HCI"
       ]
     },
     "hscc": {
@@ -155,7 +234,9 @@
       "rating": 4,
       "keywords": [
         "hybrid systems",
-        "cyber-physical systems"
+        "cyber-physical systems",
+        "verification",
+        "control"
       ]
     },
     "icaps": {
@@ -163,7 +244,9 @@
       "rating": 4,
       "keywords": [
         "planning",
-        "scheduling"
+        "scheduling",
+        "search",
+        "reinforcement learning"
       ]
     },
     "icassp": {
@@ -172,14 +255,18 @@
       "keywords": [
         "signal processing",
         "speech",
-        "audio"
+        "audio",
+        "machine learning"
       ]
     },
     "iccv": {
       "name": "ICCV",
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "3D vision",
+        "deep learning",
+        "generative models"
       ]
     },
     "icip": {
@@ -187,50 +274,68 @@
       "rating": 3,
       "keywords": [
         "image processing",
-        "signal processing"
+        "video",
+        "signal processing",
+        "computer vision"
       ]
     },
     "iclr": {
       "name": "ICLR",
       "rating": 5,
       "keywords": [
-        "machine learning",
-        "representation learning"
+        "representation learning",
+        "deep learning",
+        "generative models",
+        "optimization"
       ]
     },
     "icme": {
       "name": "ICME",
       "rating": 3,
       "keywords": [
-        "multimedia"
+        "multimedia",
+        "image and video",
+        "audio",
+        "deep learning"
       ]
     },
     "icml": {
       "name": "ICML",
       "rating": 5,
       "keywords": [
-        "machine learning"
+        "machine learning",
+        "deep learning",
+        "optimization",
+        "learning theory"
       ]
     },
     "icra": {
       "name": "ICRA",
       "rating": 5,
       "keywords": [
-        "robotics"
+        "robotics",
+        "automation",
+        "control",
+        "perception"
       ]
     },
     "ijcai": {
       "name": "IJCAI",
       "rating": 5,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "knowledge representation",
+        "multi-agent systems"
       ]
     },
     "ijcnn": {
       "name": "IJCNN",
       "rating": 3,
       "keywords": [
-        "neural networks"
+        "neural networks",
+        "deep learning",
+        "computational intelligence"
       ]
     },
     "infocom": {
@@ -238,7 +343,9 @@
       "rating": 5,
       "keywords": [
         "networking",
-        "communications"
+        "communications",
+        "wireless",
+        "distributed systems"
       ]
     },
     "interspeech": {
@@ -246,7 +353,9 @@
       "rating": 4,
       "keywords": [
         "speech",
-        "audio"
+        "audio",
+        "spoken language",
+        "speech recognition"
       ]
     },
     "isit": {
@@ -254,14 +363,29 @@
       "rating": 5,
       "keywords": [
         "information theory",
-        "coding"
+        "coding",
+        "communications",
+        "statistics"
+      ]
+    },
+    "ismp": {
+      "name": "ISMP",
+      "rating": 4,
+      "keywords": [
+        "mathematical optimization",
+        "convex optimization",
+        "integer programming",
+        "operations research"
       ]
     },
     "itw": {
       "name": "ITW",
       "rating": 3,
       "keywords": [
-        "information theory"
+        "information theory",
+        "coding",
+        "security",
+        "learning"
       ]
     },
     "kdd": {
@@ -269,7 +393,9 @@
       "rating": 5,
       "keywords": [
         "data mining",
-        "applied ML"
+        "applied ML",
+        "graph learning",
+        "recommender systems"
       ]
     },
     "l4dc": {
@@ -277,21 +403,27 @@
       "rating": 3,
       "keywords": [
         "control",
-        "learning"
+        "learning",
+        "dynamical systems",
+        "reinforcement learning"
       ]
     },
     "miccai": {
       "name": "MICCAI",
       "rating": 4,
       "keywords": [
-        "medical imaging"
+        "medical imaging",
+        "computer-assisted intervention",
+        "deep learning"
       ]
     },
     "naacl": {
       "name": "NAACL",
       "rating": 4,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     "neurips": {
@@ -299,21 +431,38 @@
       "rating": 5,
       "keywords": [
         "machine learning",
-        "deep learning"
+        "deep learning",
+        "optimization",
+        "generative models"
       ]
     },
     "rss": {
       "name": "RSS",
       "rating": 5,
       "keywords": [
-        "robotics"
+        "robotics",
+        "manipulation",
+        "planning",
+        "perception"
       ]
     },
     "sigir": {
       "name": "SIGIR",
       "rating": 5,
       "keywords": [
-        "information retrieval"
+        "information retrieval",
+        "search",
+        "recommender systems"
+      ]
+    },
+    "stoc": {
+      "name": "STOC",
+      "rating": 5,
+      "keywords": [
+        "theoretical CS",
+        "algorithms",
+        "complexity",
+        "optimization"
       ]
     },
     "uai": {
@@ -321,7 +470,9 @@
       "rating": 4,
       "keywords": [
         "probabilistic ML",
-        "causality"
+        "causality",
+        "graphical models",
+        "Bayesian inference"
       ]
     },
     "wacv": {
@@ -329,7 +480,9 @@
       "rating": 3,
       "keywords": [
         "computer vision",
-        "applications"
+        "applications",
+        "video",
+        "biometrics"
       ]
     },
     "www": {
@@ -337,7 +490,9 @@
       "rating": 5,
       "keywords": [
         "web",
-        "data mining"
+        "data mining",
+        "social networks",
+        "search"
       ]
     }
   },
@@ -420,7 +575,80 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "3D vision",
+        "deep learning",
+        "generative models"
+      ]
+    },
+    {
+      "id": "focs-2026",
+      "series": "focs",
+      "year": 2026,
+      "name": "FOCS 2026",
+      "website": "https://focs.computer.org/2026/",
+      "dates_url": "https://focs.computer.org/2026/",
+      "deadline": "2026-04-01",
+      "deadline_label": "Submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Submission deadline",
+          "date": "2026-04-01",
+          "date_text": "April 1, 2026",
+          "evidence": [
+            {
+              "url": "https://focs.computer.org/2026/",
+              "quote": "Submission deadline April 1, 2026"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-04-01",
+          "deadline_label": "Submission deadline"
+        }
+      ],
+      "location": "New York City, USA",
+      "conference_dates": "November 8-11, 2026",
+      "conference_start": "2026-11-08",
+      "conference_end": "2026-11-11",
+      "evidence": {
+        "edition": {
+          "url": "https://focs.computer.org/2026/",
+          "quote": "FOCS 2026"
+        },
+        "location": [
+          {
+            "url": "https://focs.computer.org/2026/",
+            "quote": "November 8-11, 2026 New York City, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://focs.computer.org/2026/",
+            "quote": "November 8-11, 2026"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://focs.computer.org/2026/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "theoretical CS",
+        "algorithms",
+        "complexity",
+        "optimization"
       ]
     },
     {
@@ -502,7 +730,9 @@
       "rating": 5,
       "keywords": [
         "machine learning",
-        "deep learning"
+        "deep learning",
+        "optimization",
+        "generative models"
       ]
     },
     {
@@ -569,7 +799,9 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "empirical methods"
       ]
     },
     {
@@ -641,7 +873,10 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "robot learning"
+        "robot learning",
+        "reinforcement learning",
+        "imitation learning",
+        "manipulation"
       ]
     },
     {
@@ -710,7 +945,9 @@
       "keywords": [
         "communication",
         "control",
-        "computing"
+        "computing",
+        "information theory",
+        "optimization"
       ]
     },
     {
@@ -791,7 +1028,9 @@
       "rating": 5,
       "keywords": [
         "networking",
-        "communications"
+        "communications",
+        "wireless",
+        "distributed systems"
       ]
     },
     {
@@ -858,7 +1097,9 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     {
@@ -973,7 +1214,9 @@
       "rating": 3,
       "keywords": [
         "computer vision",
-        "applications"
+        "applications",
+        "video",
+        "biometrics"
       ]
     },
     {
@@ -1041,7 +1284,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "robotics"
+        "robotics",
+        "automation",
+        "control",
+        "perception"
       ]
     },
     {
@@ -1121,7 +1367,9 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "human-robot interaction"
+        "human-robot interaction",
+        "robotics",
+        "HCI"
       ]
     },
     {
@@ -1191,7 +1439,8 @@
       "keywords": [
         "signal processing",
         "speech",
-        "audio"
+        "audio",
+        "machine learning"
       ]
     },
     {
@@ -1272,8 +1521,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "machine learning",
-        "representation learning"
+        "representation learning",
+        "deep learning",
+        "generative models",
+        "optimization"
       ]
     },
     {
@@ -1360,7 +1611,10 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "control"
+        "control",
+        "estimation",
+        "optimization",
+        "applications"
       ]
     },
     {
@@ -1442,7 +1696,9 @@
       "rating": 4,
       "keywords": [
         "machine learning",
-        "statistics"
+        "statistics",
+        "probabilistic inference",
+        "optimization"
       ]
     },
     {
@@ -1522,7 +1778,9 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "multi-agent systems"
+        "multi-agent systems",
+        "game theory",
+        "reinforcement learning"
       ]
     },
     {
@@ -1590,7 +1848,81 @@
       "stale": false,
       "rating": 3,
       "keywords": [
-        "information theory"
+        "information theory",
+        "coding",
+        "security",
+        "learning"
+      ]
+    },
+    {
+      "id": "alt-2027",
+      "series": "alt",
+      "year": 2027,
+      "name": "ALT 2027",
+      "website": "https://algorithmiclearningtheory.org/alt2027/",
+      "dates_url": "https://algorithmiclearningtheory.org/alt2027/call-for-papers/",
+      "deadline": "2026-10-12",
+      "deadline_label": "Paper submission deadline:",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper submission deadline:",
+          "date": "2026-10-12",
+          "date_text": "October 12, 2026, 11:59 p.m. AoE",
+          "evidence": [
+            {
+              "url": "https://algorithmiclearningtheory.org/alt2027/call-for-papers/",
+              "quote": "Paper submission deadline: October 12, 2026, 11:59 p.m. AoE"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-10-12",
+          "deadline_label": "Paper submission deadline:"
+        }
+      ],
+      "location": "Leiden, Netherlands",
+      "conference_dates": "March 9-12, 2027",
+      "conference_start": "2027-03-09",
+      "conference_end": "2027-03-12",
+      "evidence": {
+        "edition": {
+          "url": "https://algorithmiclearningtheory.org/alt2027/",
+          "quote": "ALT 2027"
+        },
+        "location": [
+          {
+            "url": "https://algorithmiclearningtheory.org/alt2027/",
+            "quote": "Leiden, Netherlands March 9-12, 2027 ALT 2027"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://algorithmiclearningtheory.org/alt2027/",
+            "quote": "Leiden, Netherlands March 9-12, 2027 ALT 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://algorithmiclearningtheory.org/alt2027/",
+        "https://algorithmiclearningtheory.org/alt2027/call-for-papers/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "learning theory",
+        "online learning",
+        "statistics",
+        "optimization"
       ]
     },
     {
@@ -1657,7 +1989,9 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     {
@@ -1739,7 +2073,79 @@
       "rating": 5,
       "keywords": [
         "web",
-        "data mining"
+        "data mining",
+        "social networks",
+        "search"
+      ]
+    },
+    {
+      "id": "stoc-2027",
+      "series": "stoc",
+      "year": 2027,
+      "name": "STOC 2027",
+      "website": "https://acm-stoc.org/stoc2027/",
+      "dates_url": "https://acm-stoc.org/stoc2027/",
+      "deadline": "2026-11-02",
+      "deadline_label": "STOC Paper Submission Deadline:",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "STOC Paper Submission Deadline:",
+          "date": "2026-11-02",
+          "date_text": "November 2, 2026",
+          "evidence": [
+            {
+              "url": "https://acm-stoc.org/stoc2027/",
+              "quote": "STOC Paper Submission Deadline: Monday, November 2, 2026"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-11-02",
+          "deadline_label": "STOC Paper Submission Deadline:"
+        }
+      ],
+      "location": "Atlanta, Georgia, USA",
+      "conference_dates": "June 6-11, 2027",
+      "conference_start": "2027-06-06",
+      "conference_end": "2027-06-11",
+      "evidence": {
+        "edition": {
+          "url": "https://acm-stoc.org/stoc2027/",
+          "quote": "STOC 2027 - 59th ACM Symposium on Theory of Computing"
+        },
+        "location": [
+          {
+            "url": "https://acm-stoc.org/stoc2027/",
+            "quote": "held in Atlanta, Georgia, USA in conjunction with the"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://acm-stoc.org/stoc2027/",
+            "quote": "Conference Dates: June 6-11, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://acm-stoc.org/stoc2027/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "theoretical CS",
+        "algorithms",
+        "complexity",
+        "optimization"
       ]
     },
     {
@@ -1821,6 +2227,8 @@
       "rating": 4,
       "keywords": [
         "fairness",
+        "accountability",
+        "transparency",
         "AI ethics"
       ]
     },
@@ -1903,7 +2311,9 @@
       "rating": 4,
       "keywords": [
         "hybrid systems",
-        "cyber-physical systems"
+        "cyber-physical systems",
+        "verification",
+        "control"
       ]
     },
     {
@@ -1971,7 +2381,9 @@
       "rating": 3,
       "keywords": [
         "control",
-        "learning"
+        "learning",
+        "dynamical systems",
+        "reinforcement learning"
       ]
     },
     {
@@ -2052,7 +2464,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "pattern recognition",
+        "deep learning",
+        "generative models"
       ]
     },
     {
@@ -2133,7 +2548,9 @@
       "rating": 4,
       "keywords": [
         "planning",
-        "scheduling"
+        "scheduling",
+        "search",
+        "reinforcement learning"
       ]
     },
     {
@@ -2200,7 +2617,9 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "computational linguistics"
       ]
     },
     {
@@ -2268,7 +2687,10 @@
       "stale": false,
       "rating": 3,
       "keywords": [
-        "multimedia"
+        "multimedia",
+        "image and video",
+        "audio",
+        "deep learning"
       ]
     },
     {
@@ -2348,7 +2770,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "knowledge representation",
+        "multi-agent systems"
       ]
     },
     {
@@ -2416,7 +2841,79 @@
       "rating": 5,
       "keywords": [
         "information theory",
-        "coding"
+        "coding",
+        "communications",
+        "statistics"
+      ]
+    },
+    {
+      "id": "ismp-2027",
+      "series": "ismp",
+      "year": 2027,
+      "name": "ISMP 2027",
+      "website": "https://ismp2027.mathopt.nl/",
+      "dates_url": "https://ismp2027.mathopt.nl/",
+      "deadline": "2027-01-15",
+      "deadline_label": "Submission deadline contributed talks",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "Contributed talks (abstract only)",
+          "label": "Submission deadline contributed talks",
+          "date": "2027-01-15",
+          "date_text": "January 15, 2027",
+          "evidence": [
+            {
+              "url": "https://ismp2027.mathopt.nl/",
+              "quote": "January 15, 2027 Submission deadline contributed talks"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "Contributed talks (abstract only)",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-01-15",
+          "deadline_label": "Submission deadline contributed talks"
+        }
+      ],
+      "location": "Amsterdam, The Netherlands",
+      "conference_dates": "July 25th through July 30th, 2027",
+      "conference_start": "2027-07-25",
+      "conference_end": "2027-07-30",
+      "evidence": {
+        "edition": {
+          "url": "https://ismp2027.mathopt.nl/",
+          "quote": "ISMP 2027 | International Symposium on Mathematical Programming, Amsterdam"
+        },
+        "location": [
+          {
+            "url": "https://ismp2027.mathopt.nl/",
+            "quote": "The 26th International Symposium on Mathematical Programming will be held in Amsterdam, The Netherlands, from July 25th through July 30th, 2027. The event is the symposium of the Mathematical Optimization Society (MOS)."
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://ismp2027.mathopt.nl/",
+            "quote": "The 26th International Symposium on Mathematical Programming will be held in Amsterdam, The Netherlands, from July 25th through July 30th, 2027. The event is the symposium of the Mathematical Optimization Society (MOS)."
+          }
+        ]
+      },
+      "official_pages": [
+        "https://ismp2027.mathopt.nl/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "mathematical optimization",
+        "convex optimization",
+        "integer programming",
+        "operations research"
       ]
     },
     {
@@ -2497,7 +2994,9 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "information retrieval"
+        "information retrieval",
+        "search",
+        "recommender systems"
       ]
     },
     {
@@ -2578,7 +3077,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "machine learning"
+        "machine learning",
+        "deep learning",
+        "optimization",
+        "learning theory"
       ]
     },
     {
@@ -2693,7 +3195,9 @@
       "rating": 5,
       "keywords": [
         "data mining",
-        "applied ML"
+        "applied ML",
+        "graph learning",
+        "recommender systems"
       ]
     },
     {
@@ -2768,7 +3272,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "learning theory"
+        "learning theory",
+        "statistics",
+        "online learning",
+        "optimization"
       ]
     },
     {
@@ -2835,7 +3342,79 @@
       "stale": false,
       "rating": 3,
       "keywords": [
-        "neural networks"
+        "neural networks",
+        "deep learning",
+        "computational intelligence"
+      ]
+    },
+    {
+      "id": "ec-2027",
+      "series": "ec",
+      "year": 2027,
+      "name": "EC 2027",
+      "website": "https://ec27.sigecom.org/",
+      "dates_url": "https://ec27.sigecom.org/",
+      "deadline": "2027-02-04",
+      "deadline_label": "Paper and two-page summary submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper and two-page summary submission deadline",
+          "date": "2027-02-04",
+          "date_text": "Thursday, February 4, 2027 (11:59 pm AoE)",
+          "evidence": [
+            {
+              "url": "https://ec27.sigecom.org/",
+              "quote": "Thursday, February 4, 2027 (11:59 pm AoE) Paper and two-page summary submission deadline"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-02-04",
+          "deadline_label": "Paper and two-page summary submission deadline"
+        }
+      ],
+      "location": "Chicago, Illinois",
+      "conference_dates": "July 12-16, 2027",
+      "conference_start": "2027-07-12",
+      "conference_end": "2027-07-16",
+      "evidence": {
+        "edition": {
+          "url": "https://ec27.sigecom.org/",
+          "quote": "Home - EC 2027"
+        },
+        "location": [
+          {
+            "url": "https://ec27.sigecom.org/",
+            "quote": "The Twenty-Eighth ACM Conference on Economics and Computation (EC'27) will take place in Chicago, Illinois, between July 12-16, 2027."
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://ec27.sigecom.org/",
+            "quote": "The Twenty-Eighth ACM Conference on Economics and Computation (EC'27) will take place in Chicago, Illinois, between July 12-16, 2027."
+          }
+        ]
+      },
+      "official_pages": [
+        "https://ec27.sigecom.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "game theory",
+        "mechanism design",
+        "economics",
+        "algorithms"
       ]
     },
     {
@@ -2902,7 +3481,10 @@
       "stale": false,
       "rating": 3,
       "keywords": [
-        "signal processing"
+        "signal processing",
+        "communications",
+        "audio",
+        "machine learning"
       ]
     },
     {
@@ -2970,7 +3552,9 @@
       "rating": 2,
       "keywords": [
         "control",
-        "applications"
+        "applications",
+        "automation",
+        "mechatronics"
       ]
     },
     {
@@ -3039,7 +3623,9 @@
       "rating": 4,
       "keywords": [
         "speech",
-        "audio"
+        "audio",
+        "spoken language",
+        "speech recognition"
       ]
     },
     {
@@ -3120,7 +3706,9 @@
       "stale": false,
       "rating": 4,
       "keywords": [
-        "medical imaging"
+        "medical imaging",
+        "computer-assisted intervention",
+        "deep learning"
       ]
     },
     {
@@ -3189,7 +3777,9 @@
       "rating": 4,
       "keywords": [
         "probabilistic ML",
-        "causality"
+        "causality",
+        "graphical models",
+        "Bayesian inference"
       ]
     },
     {
@@ -3257,7 +3847,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "computer vision"
+        "computer vision",
+        "3D vision",
+        "deep learning",
+        "generative models"
       ]
     },
     {
@@ -3346,7 +3939,9 @@
       "keywords": [
         "control",
         "decision",
-        "optimization"
+        "optimization",
+        "dynamical systems",
+        "estimation"
       ]
     },
     {
@@ -3415,7 +4010,9 @@
       "rating": 3,
       "keywords": [
         "image processing",
-        "signal processing"
+        "video",
+        "signal processing",
+        "computer vision"
       ]
     },
     {
@@ -3477,7 +4074,9 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "NLP"
+        "NLP",
+        "language models",
+        "empirical methods"
       ]
     },
     {
@@ -3557,7 +4156,10 @@
       "stale": false,
       "rating": 5,
       "keywords": [
-        "robotics"
+        "robotics",
+        "manipulation",
+        "planning",
+        "perception"
       ]
     },
     {
@@ -3637,7 +4239,10 @@
       "stale": false,
       "rating": 3,
       "keywords": [
-        "general AI"
+        "general AI",
+        "machine learning",
+        "knowledge representation",
+        "reasoning"
       ]
     }
   ]

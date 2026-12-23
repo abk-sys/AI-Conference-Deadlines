@@ -3,7 +3,7 @@ from importlib import import_module
 
 from .base import Adapter
 
-MODULES = ['aamas', 'acc', 'acl', 'aistats', 'allerton', 'ccta', 'cdc', 'colt', 'corl', 'cvpr', 'eacl', 'ecai', 'eccv', 'emnlp', 'eusipco', 'facct', 'hri', 'hscc', 'icaps', 'icassp', 'iccv', 'icip', 'iclr', 'icme', 'icml', 'icra', 'ijcai', 'ijcnn', 'infocom', 'interspeech', 'isit', 'itw', 'kdd', 'l4dc', 'miccai', 'naacl', 'neurips', 'rss', 'sigir', 'uai', 'wacv', 'www']
+MODULES = ['aamas', 'acc', 'acl', 'aistats', 'allerton', 'alt', 'ccta', 'cdc', 'colt', 'corl', 'cvpr', 'eacl', 'ec', 'ecai', 'eccv', 'emnlp', 'eusipco', 'facct', 'focs', 'hri', 'hscc', 'icaps', 'icassp', 'iccv', 'icip', 'iclr', 'icme', 'icml', 'icra', 'ijcai', 'ijcnn', 'infocom', 'interspeech', 'isit', 'ismp', 'itw', 'kdd', 'l4dc', 'miccai', 'naacl', 'neurips', 'rss', 'sigir', 'stoc', 'uai', 'wacv', 'www']
 
 ADAPTERS: dict[str, Adapter] = {}
 for _name in MODULES:

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T00:57:29Z",
+  "generated_at": "2026-12-23T01:17:16Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {
@@ -124,6 +124,22 @@
       "name": "Allerton 2026"
     },
     {
+      "id": "alt-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "alt",
+      "year": 2027,
+      "url": "https://algorithmiclearningtheory.org/alt2027/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "ALT 2027"
+    },
+    {
       "id": "ccta-2027",
       "first_seen": "2026-12-23",
       "discovered_via": [
@@ -220,6 +236,22 @@
       "last_seen": "2026-12-23",
       "status": "collected",
       "name": "EACL 2027"
+    },
+    {
+      "id": "ec-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "ec",
+      "year": 2027,
+      "url": "https://ec27.sigecom.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "EC 2027"
     },
     {
       "id": "ecai-2027",
@@ -333,6 +365,22 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "FAccT 2027"
+    },
+    {
+      "id": "focs-2026",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "focs",
+      "year": 2026,
+      "url": "https://focs.computer.org/2026/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "FOCS 2026"
     },
     {
       "id": "globecom-2027",
@@ -638,6 +686,22 @@
       "name": "ISIT 2027"
     },
     {
+      "id": "ismp-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "ismp",
+      "year": 2027,
+      "url": "https://ismp2027.mathopt.nl/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "ISMP 2027"
+    },
+    {
       "id": "itw-2027",
       "first_seen": "2026-12-23",
       "discovered_via": [
@@ -787,6 +851,22 @@
       "name": "SIGIR 2027"
     },
     {
+      "id": "stoc-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "stoc",
+      "year": 2027,
+      "url": "https://acm-stoc.org/stoc2027/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "STOC 2027"
+    },
+    {
       "id": "uai-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -857,15 +937,6 @@
       "checked": "2026-12-23"
     },
     {
-      "series": "acc",
-      "year": 2028,
-      "url": "https://acc2028.a2c2.org/",
-      "guessed_from": "https://acc2027.a2c2.org/",
-      "status": "live",
-      "detail": "page identifies itself: 'ACC 2028 – San francisco, CA, USA'",
-      "checked": "2026-12-23"
-    },
-    {
       "series": "acl",
       "year": 2028,
       "url": "https://2028.aclweb.org/",
@@ -890,6 +961,15 @@
       "guessed_from": "https://allerton.csl.illinois.edu/",
       "status": "pending",
       "detail": "reachable, but the page does not identify itself as the 2027 edition",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "alt",
+      "year": 2028,
+      "url": "https://algorithmiclearningtheory.org/alt2028/",
+      "guessed_from": "https://algorithmiclearningtheory.org/alt2027/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 404 for https://algorithmiclearningtheory.org/alt2028/)",
       "checked": "2026-12-23"
     },
     {
@@ -942,6 +1022,15 @@
       "year": 2028,
       "url": "https://2028.eacl.org/",
       "guessed_from": "https://2027.eacl.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "ec",
+      "year": 2028,
+      "url": "https://ec28.sigecom.org/",
+      "guessed_from": "https://ec27.sigecom.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
       "checked": "2026-12-23"
@@ -1001,6 +1090,15 @@
       "checked": "2026-12-23"
     },
     {
+      "series": "focs",
+      "year": 2027,
+      "url": "https://focs.computer.org/2027/",
+      "guessed_from": "https://focs.computer.org/2026/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 404 for https://focs.computer.org/2027/)",
+      "checked": "2026-12-23"
+    },
+    {
       "series": "globecom",
       "year": 2028,
       "url": "https://globecom2028.ieee-globecom.org/",
@@ -1034,15 +1132,6 @@
       "guessed_from": "https://iccv.thecvf.com/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2029)",
-      "checked": "2026-12-23"
-    },
-    {
-      "series": "icip",
-      "year": 2028,
-      "url": "https://2028.ieeeicip.org/",
-      "guessed_from": "https://2027.ieeeicip.org/",
-      "status": "live",
-      "detail": "page identifies itself: 'IEEE ICIP 2028'",
       "checked": "2026-12-23"
     },
     {
@@ -1127,6 +1216,15 @@
       "checked": "2026-12-23"
     },
     {
+      "series": "ismp",
+      "year": 2030,
+      "url": "https://ismp2030.mathopt.nl/",
+      "guessed_from": "https://ismp2027.mathopt.nl/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
+    },
+    {
       "series": "itw",
       "year": 2028,
       "url": "https://2028.ieee-itw.org/",
@@ -1187,6 +1285,15 @@
       "guessed_from": "https://sigir2027.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "stoc",
+      "year": 2028,
+      "url": "https://acm-stoc.org/stoc2028/",
+      "guessed_from": "https://acm-stoc.org/stoc2027/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 404 for https://acm-stoc.org/stoc2028/)",
       "checked": "2026-12-23"
     },
     {

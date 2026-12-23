@@ -84,6 +84,20 @@
   "conference_start": "2026-09-15",
   "conference_end": "2026-09-18"
  },
+ "alt-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-10-12",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Leiden, Netherlands",
+  "conference_dates": "March 9-12, 2027",
+  "conference_start": "2027-03-09",
+  "conference_end": "2027-03-12"
+ },
  "ccta-2027": {
   "edition": 2027,
   "deadlines": [
@@ -178,6 +192,20 @@
   "conference_start": "2027-03-09",
   "conference_end": "2027-03-14"
  },
+ "ec-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-02-04",
+    "Paper and two-page summary submission deadline"
+   ]
+  ],
+  "location": "Chicago, Illinois",
+  "conference_dates": "July 12-16, 2027",
+  "conference_start": "2027-07-12",
+  "conference_end": "2027-07-16"
+ },
  "ecai-2027": {
   "edition": 2027,
   "deadlines": [
@@ -262,6 +290,20 @@
   "conference_dates": "June 21–24, 2027",
   "conference_start": "2027-06-21",
   "conference_end": "2027-06-24"
+ },
+ "focs-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "paper",
+    "2026-04-01",
+    "Submission deadline"
+   ]
+  ],
+  "location": "New York City, USA",
+  "conference_dates": "November 8-11, 2026",
+  "conference_start": "2026-11-08",
+  "conference_end": "2026-11-11"
  },
  "hri-2027": {
   "edition": 2027,
@@ -502,6 +544,20 @@
   "conference_start": "2027-06-27",
   "conference_end": "2027-07-02"
  },
+ "ismp-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-01-15",
+    "Submission deadline contributed talks"
+   ]
+  ],
+  "location": "Amsterdam, The Netherlands",
+  "conference_dates": "July 25th through July 30th, 2027",
+  "conference_start": "2027-07-25",
+  "conference_end": "2027-07-30"
+ },
  "itw-2027": {
   "edition": 2027,
   "deadlines": [
@@ -648,6 +704,20 @@
   "conference_dates": "July 19-24, 2027",
   "conference_start": "2027-07-19",
   "conference_end": "2027-07-24"
+ },
+ "stoc-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-11-02",
+    "STOC Paper Submission Deadline:"
+   ]
+  ],
+  "location": "Atlanta, Georgia, USA",
+  "conference_dates": "June 6-11, 2027",
+  "conference_start": "2027-06-06",
+  "conference_end": "2027-06-11"
  },
  "uai-2027": {
   "edition": 2027,
