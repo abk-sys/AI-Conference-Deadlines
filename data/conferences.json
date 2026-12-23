@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T01:17:16Z",
-  "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
+  "generated_at": "2026-12-23T01:24:15Z",
+  "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence; records with source 'secondary' come from the third-party listing named in 'secondary' because the official site could not be read. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
   "series": {
     "aaai": {
       "name": "AAAI",
@@ -446,6 +446,15 @@
         "perception"
       ]
     },
+    "sdm": {
+      "name": "SIAM SDM",
+      "rating": 3,
+      "keywords": [
+        "data mining",
+        "machine learning",
+        "statistics"
+      ]
+    },
     "sigir": {
       "name": "SIGIR",
       "rating": 5,
@@ -453,6 +462,16 @@
         "information retrieval",
         "search",
         "recommender systems"
+      ]
+    },
+    "soda": {
+      "name": "SODA",
+      "rating": 5,
+      "keywords": [
+        "algorithms",
+        "discrete mathematics",
+        "theoretical CS",
+        "combinatorial optimization"
       ]
     },
     "stoc": {
@@ -570,6 +589,7 @@
         "https://eccv.ecva.net/Conferences/2026",
         "https://eccv.ecva.net/Conferences/2026/Dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -640,6 +660,7 @@
       "official_pages": [
         "https://focs.computer.org/2026/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -649,6 +670,165 @@
         "algorithms",
         "complexity",
         "optimization"
+      ]
+    },
+    {
+      "id": "sdm-2026",
+      "series": "sdm",
+      "year": 2026,
+      "name": "SDM 2026",
+      "website": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
+      "dates_url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sdm.yml",
+      "deadline": "2026-04-17",
+      "deadline_label": "Paper deadline",
+      "abstract_deadline": "2026-04-10",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "track": "",
+          "label": "Abstract deadline",
+          "date": "2026-04-10",
+          "date_text": "2026-04-10",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/DB/sdm.yml",
+              "quote": "abstract_deadline: '2026-04-10 23:59:59'"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper deadline",
+          "date": "2026-04-17",
+          "date_text": "2026-04-17",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/DB/sdm.yml",
+              "quote": "deadline: '2026-04-17 23:59:59'"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-04-10",
+          "abstract_label": "Abstract deadline",
+          "deadline": "2026-04-17",
+          "deadline_label": "Paper deadline"
+        }
+      ],
+      "location": "Salt Lake City, Utah, USA",
+      "conference_dates": "November 19-20, 2026",
+      "conference_start": "2026-11-19",
+      "conference_end": "2026-11-20",
+      "evidence": {
+        "edition": {
+          "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/DB/sdm.yml",
+          "quote": "- year: 2026"
+        },
+        "location": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/DB/sdm.yml",
+            "quote": "place: Salt Lake City, Utah, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/DB/sdm.yml",
+            "quote": "date: November 19-20, 2026"
+          }
+        ]
+      },
+      "official_pages": [],
+      "source": "secondary",
+      "secondary": {
+        "id": "ccfddl",
+        "name": "ccfddl",
+        "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sdm.yml"
+      },
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "data mining",
+        "machine learning",
+        "statistics"
+      ]
+    },
+    {
+      "id": "globecom-2026",
+      "series": "globecom",
+      "year": 2026,
+      "name": "GLOBECOM 2026",
+      "website": "https://globecom2026.ieee-globecom.org/",
+      "dates_url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml",
+      "deadline": "2026-05-03",
+      "deadline_label": "Paper deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper deadline",
+          "date": "2026-05-03",
+          "date_text": "2026-05-03",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/NW/globecom.yml",
+              "quote": "deadline: '2026-05-03 23:59:59'"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-05-03",
+          "deadline_label": "Paper deadline"
+        }
+      ],
+      "location": "Macao, China",
+      "conference_dates": "December 7-11, 2026",
+      "conference_start": "2026-12-07",
+      "conference_end": "2026-12-11",
+      "evidence": {
+        "edition": {
+          "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/NW/globecom.yml",
+          "quote": "- year: 2026"
+        },
+        "location": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/NW/globecom.yml",
+            "quote": "place: Macao, China"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/NW/globecom.yml",
+            "quote": "date: December 7-11, 2026"
+          }
+        ]
+      },
+      "official_pages": [],
+      "source": "secondary",
+      "secondary": {
+        "id": "ccfddl",
+        "name": "ccfddl",
+        "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml"
+      },
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "communications",
+        "wireless",
+        "networking"
       ]
     },
     {
@@ -724,6 +904,7 @@
         "https://neurips.cc/Conferences/2026",
         "https://neurips.cc/Conferences/2026/Dates"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -794,6 +975,7 @@
       "official_pages": [
         "https://2026.emnlp.org/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -868,6 +1050,7 @@
         "https://www.corl.org/",
         "https://www.corl.org/contributions/instruction-for-authors"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -938,6 +1121,7 @@
       "official_pages": [
         "https://allerton.csl.illinois.edu/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -948,6 +1132,167 @@
         "computing",
         "information theory",
         "optimization"
+      ]
+    },
+    {
+      "id": "soda-2027",
+      "series": "soda",
+      "year": 2027,
+      "name": "SODA 2027",
+      "website": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+      "dates_url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/soda.yml",
+      "deadline": "2026-07-09",
+      "deadline_label": "Paper deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper deadline",
+          "date": "2026-07-09",
+          "date_text": "2026-07-09",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/CT/soda.yml",
+              "quote": "deadline: '2026-07-09 23:59:59'"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-07-09",
+          "deadline_label": "Paper deadline"
+        }
+      ],
+      "location": "Philadelphia, Pennsylvania, USA",
+      "conference_dates": "January 24-27, 2027",
+      "conference_start": "2027-01-24",
+      "conference_end": "2027-01-27",
+      "evidence": {
+        "edition": {
+          "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/CT/soda.yml",
+          "quote": "- year: 2027"
+        },
+        "location": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/CT/soda.yml",
+            "quote": "place: Philadelphia, Pennsylvania, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/CT/soda.yml",
+            "quote": "date: January 24-27, 2027"
+          }
+        ]
+      },
+      "official_pages": [],
+      "source": "secondary",
+      "secondary": {
+        "id": "ccfddl",
+        "name": "ccfddl",
+        "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/soda.yml"
+      },
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "algorithms",
+        "discrete mathematics",
+        "theoretical CS",
+        "combinatorial optimization"
+      ]
+    },
+    {
+      "id": "aaai-2027",
+      "series": "aaai",
+      "year": 2027,
+      "name": "AAAI 2027",
+      "website": "https://aaai.org/conference/aaai/aaai-27/",
+      "dates_url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml",
+      "deadline": "2026-07-28",
+      "deadline_label": "Paper deadline",
+      "abstract_deadline": "2026-07-21",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "track": "",
+          "label": "Abstract deadline",
+          "date": "2026-07-21",
+          "date_text": "2026-07-21",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml",
+              "quote": "abstract_deadline: '2026-07-21 23:59:59'"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper deadline",
+          "date": "2026-07-28",
+          "date_text": "2026-07-28",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml",
+              "quote": "deadline: '2026-07-28 23:59:59'"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-07-21",
+          "abstract_label": "Abstract deadline",
+          "deadline": "2026-07-28",
+          "deadline_label": "Paper deadline"
+        }
+      ],
+      "location": "Montréal, Québec, Canada",
+      "conference_dates": "February 16-23, 2027",
+      "conference_start": "2027-02-16",
+      "conference_end": "2027-02-23",
+      "evidence": {
+        "edition": {
+          "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml",
+          "quote": "- year: 2027"
+        },
+        "location": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml",
+            "quote": "place: Montréal, Québec, Canada"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml",
+            "quote": "date: February 16-23, 2027"
+          }
+        ]
+      },
+      "official_pages": [],
+      "source": "secondary",
+      "secondary": {
+        "id": "ccfddl",
+        "name": "ccfddl",
+        "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+      },
+      "origin": "directory",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "general AI",
+        "machine learning",
+        "reasoning",
+        "planning"
       ]
     },
     {
@@ -1022,6 +1367,7 @@
       "official_pages": [
         "https://infocom2027.ieee-infocom.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1092,6 +1438,7 @@
       "official_pages": [
         "https://2027.eacl.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1208,6 +1555,7 @@
         "https://wacv.thecvf.com/Conferences/2027",
         "https://wacv.thecvf.com/Conferences/2027/Dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1279,6 +1627,7 @@
         "https://2027.ieee-icra.org/",
         "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1362,6 +1711,7 @@
       "official_pages": [
         "https://humanrobotinteraction.org/2027/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1432,6 +1782,7 @@
         "https://2027.ieeeicassp.org/",
         "https://2027.ieeeicassp.org/important-dates/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1516,6 +1867,7 @@
         "https://iclr.cc/Conferences/2027",
         "https://iclr.cc/Conferences/2027/Dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1606,6 +1958,7 @@
       "official_pages": [
         "https://acc2027.a2c2.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1690,6 +2043,7 @@
         "https://aistats.org/aistats2027/",
         "https://aistats.org/aistats2027/dates.html"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1773,6 +2127,7 @@
       "official_pages": [
         "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1843,6 +2198,7 @@
         "https://2027.ieee-itw.org/",
         "https://2027.ieee-itw.org/call-papers"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1914,6 +2270,7 @@
         "https://algorithmiclearningtheory.org/alt2027/",
         "https://algorithmiclearningtheory.org/alt2027/call-for-papers/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -1984,6 +2341,7 @@
       "official_pages": [
         "https://2027.naacl.org/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2067,6 +2425,7 @@
         "https://www2027.thewebconf.org/",
         "https://www2027.thewebconf.org/important-dates/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2076,6 +2435,75 @@
         "data mining",
         "social networks",
         "search"
+      ]
+    },
+    {
+      "id": "ecc-2027",
+      "series": "ecc",
+      "year": 2027,
+      "name": "ECC 2027",
+      "website": "https://ecc27.euca-ecc.org/",
+      "dates_url": "https://ifac-control.org/conferences/ecc-2027/",
+      "deadline": "2026-10-31",
+      "deadline_label": "Submission deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Submission deadline",
+          "date": "2026-10-31",
+          "date_text": "31 OCT 2026",
+          "evidence": [
+            {
+              "url": "https://ifac-control.org/conferences/ecc-2027/",
+              "quote": "31 OCT 2026 Submission deadline"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-10-31",
+          "deadline_label": "Submission deadline"
+        }
+      ],
+      "location": null,
+      "conference_dates": "13-16 July 2027",
+      "conference_start": "2027-07-13",
+      "conference_end": "2027-07-16",
+      "evidence": {
+        "edition": {
+          "url": "https://ifac-control.org/conferences/ecc-2027/",
+          "quote": "ECC 2027 - The International Federation of Automatic Control"
+        },
+        "location": [],
+        "conference_dates": [
+          {
+            "url": "https://ifac-control.org/conferences/ecc-2027/",
+            "quote": "Start date 13-16 July 2027"
+          }
+        ]
+      },
+      "official_pages": [],
+      "source": "secondary",
+      "secondary": {
+        "id": "ifac",
+        "name": "IFAC conference calendar",
+        "url": "https://ifac-control.org/conferences/ecc-2027/"
+      },
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "control",
+        "estimation",
+        "optimization",
+        "systems theory"
       ]
     },
     {
@@ -2137,6 +2565,7 @@
       "official_pages": [
         "https://acm-stoc.org/stoc2027/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2221,6 +2650,7 @@
         "https://facctconference.org/",
         "https://facctconference.org/2027/cfp.html"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2305,6 +2735,7 @@
         "https://hscc-iccps2027.taylortjohnson.com/",
         "https://hscc-iccps2027.taylortjohnson.com/dates/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2375,6 +2806,7 @@
       "official_pages": [
         "https://l4dc.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2459,6 +2891,7 @@
         "https://cvpr.thecvf.com/Conferences/2027",
         "https://cvpr.thecvf.com/Conferences/2027/Dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2542,6 +2975,7 @@
       "official_pages": [
         "https://icaps27.icaps-conference.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2612,6 +3046,7 @@
       "official_pages": [
         "https://2027.aclweb.org/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2682,6 +3117,7 @@
         "https://2027.ieeeicme.org/",
         "https://2027.ieeeicme.org/about/important-dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2765,6 +3201,7 @@
       "official_pages": [
         "https://2027.ijcai.org/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2835,6 +3272,7 @@
       "official_pages": [
         "https://2027.ieee-isit.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2905,6 +3343,7 @@
       "official_pages": [
         "https://ismp2027.mathopt.nl/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -2989,6 +3428,7 @@
         "https://sigir2027.org/",
         "https://sigir2027.org/pages/submit-tracks.html"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3072,6 +3512,7 @@
         "https://icml.cc/Conferences/2027",
         "https://icml.cc/Conferences/2027/Dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3189,6 +3630,7 @@
         "https://kdd2027.kdd.org/",
         "https://kdd2027.kdd.org/research-track-call-for-papers/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3267,6 +3709,7 @@
       "official_pages": [
         "https://learningtheory.org/colt2027/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3337,6 +3780,7 @@
       "official_pages": [
         "https://ijcnn.org/2027"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3406,6 +3850,7 @@
       "official_pages": [
         "https://ec27.sigecom.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3476,6 +3921,7 @@
       "official_pages": [
         "https://eusipco2027.de/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3546,6 +3992,7 @@
       "official_pages": [
         "https://ccta2027.ieeecss.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3617,6 +4064,7 @@
         "https://interspeech2027.org/",
         "https://interspeech2027.org/calls/call_for_papers/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3701,6 +4149,7 @@
         "https://conferences.miccai.org/2027/en/",
         "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3771,6 +4220,7 @@
         "https://www.auai.org/uai2027/",
         "https://www.auai.org/uai2027/important_dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3842,6 +4292,7 @@
         "https://iccv.thecvf.com/Conferences/2027",
         "https://iccv.thecvf.com/Conferences/2027/Dates"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -3932,6 +4383,7 @@
       "official_pages": [
         "https://cdc2027.ieeecss.org/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -4004,6 +4456,7 @@
         "https://2027.ieeeicip.org/",
         "https://2027.ieeeicip.org/important-dates/"
       ],
+      "source": "official",
       "origin": "manual",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -4069,6 +4522,7 @@
       "official_pages": [
         "https://2027.emnlp.org/"
       ],
+      "source": "official",
       "origin": "rollover",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -4151,6 +4605,7 @@
       "official_pages": [
         "https://roboticsconference.org/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,
@@ -4234,6 +4689,7 @@
       "official_pages": [
         "https://ecai2027.org/"
       ],
+      "source": "official",
       "origin": "directory",
       "last_verified": "2026-12-23",
       "stale": false,

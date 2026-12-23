@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T01:17:16Z",
+  "generated_at": "2026-12-23T01:24:15Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {
@@ -25,7 +25,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-27/",
       "origin": "directory",
       "last_seen": "2026-12-21",
-      "status": "robots",
+      "status": "secondary",
       "name": "AAAI 2027"
     },
     {
@@ -283,7 +283,7 @@
       "url": "https://ecc27.euca-ecc.org/",
       "origin": "manual",
       "last_seen": "2026-12-23",
-      "status": "robots",
+      "status": "secondary",
       "name": "ECC 2027"
     },
     {
@@ -381,6 +381,22 @@
       "last_seen": "2026-12-23",
       "status": "collected",
       "name": "FOCS 2026"
+    },
+    {
+      "id": "globecom-2026",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "globecom",
+      "year": 2026,
+      "url": "https://globecom2026.ieee-globecom.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "secondary",
+      "name": "GLOBECOM 2026"
     },
     {
       "id": "globecom-2027",
@@ -834,6 +850,22 @@
       "name": "RSS 2027"
     },
     {
+      "id": "sdm-2026",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "sdm",
+      "year": 2026,
+      "url": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "secondary",
+      "name": "SDM 2026"
+    },
+    {
       "id": "sigir-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -849,6 +881,22 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "SIGIR 2027"
+    },
+    {
+      "id": "soda-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "soda",
+      "year": 2027,
+      "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "secondary",
+      "name": "SODA 2027"
     },
     {
       "id": "stoc-2027",
@@ -1279,12 +1327,30 @@
       "checked": "2026-12-23"
     },
     {
+      "series": "sdm",
+      "year": 2027,
+      "url": "https://www.siam.org/conferences-events/siam-conferences/sdm27/",
+      "guessed_from": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 403 for https://www.siam.org/conferences-events/siam-conferences/sdm27/)",
+      "checked": "2026-12-23"
+    },
+    {
       "series": "sigir",
       "year": 2028,
       "url": "https://sigir2028.org/",
       "guessed_from": "https://sigir2027.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "soda",
+      "year": 2028,
+      "url": "https://www.siam.org/conferences-events/siam-conferences/soda28/",
+      "guessed_from": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+      "status": "pending",
+      "detail": "not live yet (HTTP 403 for https://www.siam.org/conferences-events/siam-conferences/soda28/)",
       "checked": "2026-12-23"
     },
     {

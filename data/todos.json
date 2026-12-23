@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T01:17:16Z",
+  "generated_at": "2026-12-23T01:24:15Z",
   "todos": [
     {
       "scope": "source",
@@ -14,7 +14,8 @@
       "id": "aaai-2027",
       "kind": "robots",
       "url": "https://aaai.org/conference/aaai/aaai-27/",
-      "reason": "not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means"
+      "reason": "not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means Meanwhile its dates are shown from a secondary source (ccfddl).",
+      "secondary": "ccfddl"
     },
     {
       "scope": "conference",
@@ -28,7 +29,8 @@
       "id": "ecc-2027",
       "kind": "robots",
       "url": "https://ecc27.euca-ecc.org/",
-      "reason": "not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means"
+      "reason": "not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means Meanwhile its dates are shown from a secondary source (IFAC conference calendar).",
+      "secondary": "ifac"
     },
     {
       "scope": "conference",
@@ -36,6 +38,14 @@
       "kind": "partial",
       "url": "https://2027.emnlp.org/",
       "reason": "published without location: not found where the adapter reads them"
+    },
+    {
+      "scope": "conference",
+      "id": "globecom-2026",
+      "kind": "no-adapter",
+      "url": "https://globecom2026.ieee-globecom.org/",
+      "reason": "no official-site adapter for series 'globecom' yet; add confdl/official/globecom.py written against this site's pages Meanwhile its dates are shown from a secondary source (ccfddl).",
+      "secondary": "ccfddl"
     },
     {
       "scope": "conference",
@@ -71,6 +81,22 @@
       "kind": "not-published",
       "url": "https://neurips.cc/Conferences/FutureMeetings",
       "reason": "the 2027 home page is not published yet (HTTP 404 for https://neurips.cc/Conferences/2027)"
+    },
+    {
+      "scope": "conference",
+      "id": "sdm-2026",
+      "kind": "no-adapter",
+      "url": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
+      "reason": "no official-site adapter for series 'sdm' yet; add confdl/official/sdm.py written against this site's pages Meanwhile its dates are shown from a secondary source (ccfddl).",
+      "secondary": "ccfddl"
+    },
+    {
+      "scope": "conference",
+      "id": "soda-2027",
+      "kind": "no-adapter",
+      "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+      "reason": "no official-site adapter for series 'soda' yet; add confdl/official/soda.py written against this site's pages Meanwhile its dates are shown from a secondary source (ccfddl).",
+      "secondary": "ccfddl"
     }
   ]
 }

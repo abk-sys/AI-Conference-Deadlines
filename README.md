@@ -11,9 +11,9 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-23 01:17 UTC** · 23 upcoming · 29 passed
+Last refresh: **2026-12-23 01:24 UTC** · 23 upcoming · 34 passed
 
-Dates, locations and deadlines below were read from the official conference site; each paper deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. A conference with several submission rounds has one row per round. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page. *Standing* and *Areas* are editorial (`config/series.json`), not taken from any website.
+Dates, locations and deadlines below were read from the official conference site; each paper deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. A conference with several submission rounds has one row per round. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page. *Standing* and *Areas* are editorial (`config/series.json`), not taken from any website. Rows marked *unverified* come from a secondary listing because the official site cannot be read automatically; they are replaced as soon as it can. **This table is produced by an automated collector, which can make mistakes: verify every date on the conference's own website.**
 
 | Conference | Standing | Areas | Abstract | Full paper | Time left | Location | Conference dates |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@ Dates, locations and deadlines below were read from the official conference site
 | [HSCC+ICCPS 2027](https://hscc-iccps2027.taylortjohnson.com/) | ●●●●○ | hybrid systems, cyber-physical systems, verification, control | 2026-11-05 | [**2026-11-05**](https://hscc-iccps2027.taylortjohnson.com/dates/) | passed | Boulder, Colorado | May 17–20, 2027 |
 | [FAccT 2027](https://facctconference.org/) | ●●●●○ | fairness, accountability, transparency, AI ethics | 2026-10-27 | [**2026-11-03**](https://facctconference.org/2027/cfp.html) | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 |
 | [STOC 2027](https://acm-stoc.org/stoc2027/) | ●●●●● | theoretical CS, algorithms, complexity, optimization | — | [**2026-11-02**](https://acm-stoc.org/stoc2027/) | passed | Atlanta, Georgia, USA | June 6-11, 2027 |
+| [ECC 2027](https://ecc27.euca-ecc.org/) *(unverified, via [IFAC conference calendar](https://ifac-control.org/conferences/ecc-2027/))* | ●●●○○ | control, estimation, optimization, systems theory | — | [**2026-10-31**](https://ifac-control.org/conferences/ecc-2027/) | passed | — | 13-16 July 2027 |
 | [WWW 2027](https://www2027.thewebconf.org/) | ●●●●● | web, data mining, social networks, search | 2026-10-18 | [**2026-10-25**](https://www2027.thewebconf.org/important-dates/) | passed | Dublin Royal Convention Centre, Dublin, Ireland | May 12-14, 2027 |
 | [NAACL 2027](https://2027.naacl.org/) | ●●●●○ | NLP, language models, computational linguistics | — | [**2026-10-12**](https://2027.naacl.org/) | passed | San Francisco, California | June 1 - 5, 2027 |
 | [ALT 2027](https://algorithmiclearningtheory.org/alt2027/) | ●●●○○ | learning theory, online learning, statistics, optimization | — | [**2026-10-12**](https://algorithmiclearningtheory.org/alt2027/call-for-papers/) | passed | Leiden, Netherlands | March 9-12, 2027 |
@@ -67,12 +68,16 @@ Dates, locations and deadlines below were read from the official conference site
 | [WACV 2027](https://wacv.thecvf.com/) — Round 2 | ●●●○○ | computer vision, applications, video, biometrics | 2026-08-21 | [**2026-08-28**](https://wacv.thecvf.com/Conferences/2027/Dates) | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
 | [EACL 2027](https://2027.eacl.org/) | ●●●●○ | NLP, language models, computational linguistics | — | [**2026-08-03**](https://2027.eacl.org/) | passed | Athens, Greece | March 9-14, 2027 |
 | [INFOCOM 2027](https://infocom2027.ieee-infocom.org/) | ●●●●● | networking, communications, wireless, distributed systems | 2026-07-24 | [**2026-07-31**](https://infocom2027.ieee-infocom.org/) | passed | Honolulu, HI, USA | 24 - 27 May 2027 |
+| [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/) *(unverified, via [ccfddl](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml))* | ●●●●● | general AI, machine learning, reasoning, planning | 2026-07-21 | [**2026-07-28**](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml) | passed | Montréal, Québec, Canada | February 16-23, 2027 |
 | [KDD 2027](https://kdd2027.kdd.org/) — Research Track, First Cycle | ●●●●● | data mining, applied ML, graph learning, recommender systems | 2026-07-19 | [**2026-07-26**](https://kdd2027.kdd.org/research-track-call-for-papers/) | passed | San Jose, United States | August 1–5, 2027 |
+| [SODA 2027](https://www.siam.org/conferences-events/siam-conferences/soda27/) *(unverified, via [ccfddl](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/soda.yml))* | ●●●●● | algorithms, discrete mathematics, theoretical CS, combinatorial optimization | — | [**2026-07-09**](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/soda.yml) | passed | Philadelphia, Pennsylvania, USA | January 24-27, 2027 |
 | [WACV 2027](https://wacv.thecvf.com/) — Round 1 | ●●●○○ | computer vision, applications, video, biometrics | 2026-06-19 | [**2026-06-26**](https://wacv.thecvf.com/Conferences/2027/Dates) | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
 | [Allerton 2026](https://allerton.csl.illinois.edu/) | ●●●○○ | communication, control, computing, information theory, optimization | — | [**2026-06-15**](https://allerton.csl.illinois.edu/) | passed | Urbana, Illinois | September 15 – September 18, 2026 |
 | [CoRL 2026](https://www.corl.org/) | ●●●●○ | robot learning, reinforcement learning, imitation learning, manipulation | — | [**2026-05-28**](https://www.corl.org/contributions/instruction-for-authors) | passed | Austin, Texas, US | November 9-12, 2026 |
 | [EMNLP 2026](https://2026.emnlp.org/) | ●●●●● | NLP, language models, empirical methods | — | [**2026-05-25**](https://2026.emnlp.org/) | passed | Budapest, Hungary | October 24 - 29, 2026 |
 | [NeurIPS 2026](https://neurips.cc/) | ●●●●● | machine learning, deep learning, optimization, generative models | 2026-05-04 | [**2026-05-06**](https://neurips.cc/Conferences/2026/Dates) | passed | Sydney | Dec 6 - 12 |
+| [GLOBECOM 2026](https://globecom2026.ieee-globecom.org/) *(unverified, via [ccfddl](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml))* | ●●●○○ | communications, wireless, networking | — | [**2026-05-03**](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml) | passed | Macao, China | December 7-11, 2026 |
+| [SDM 2026](https://www.siam.org/conferences-events/siam-conferences/sdm26/) *(unverified, via [ccfddl](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sdm.yml))* | ●●●○○ | data mining, machine learning, statistics | 2026-04-10 | [**2026-04-17**](https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sdm.yml) | passed | Salt Lake City, Utah, USA | November 19-20, 2026 |
 | [FOCS 2026](https://focs.computer.org/2026/) | ●●●●● | theoretical CS, algorithms, complexity, optimization | — | [**2026-04-01**](https://focs.computer.org/2026/) | passed | New York City, USA | November 8-11, 2026 |
 | [ECCV 2026](https://eccv.ecva.net/) | ●●●●● | computer vision, 3D vision, deep learning, generative models | 2026-02-26 | [**2026-03-05**](https://eccv.ecva.net/Conferences/2026/Dates) | passed | Malmö, Sweden | September 8 – 12th, 2026 |
 
@@ -165,6 +170,23 @@ collected or shown. A confirmed site is then collected by the same adapter as an
   URL; a manual entry wins). AAMAS, CoRL, EACL, HRI, ICAPS, ICRA, L4DC, MICCAI and WWW are added this way.
 - `data/official_sites.json` is generated: do not edit it by hand.
 
+### Secondary sources (fallback only)
+
+Some official sites cannot be read automatically (robots.txt refusal, or the site rejects automated requests).
+For those, `config/sources.json` → `secondary` names a third-party listing per conference series, each with its
+own reader in `confdl/secondary/`:
+
+| Source | Used for | What is read |
+| --- | --- | --- |
+| `ccfddl` — [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) YAML files | AAAI, SODA, SIAM SDM, GLOBECOM | deadlines, place, dates of the edition |
+| `ifac` — [IFAC conference calendar](https://ifac-control.org/conferences/) | ECC | submission deadline, dates |
+
+A secondary source is consulted **only when the official site produced no record**. Its records carry
+`"source": "secondary"` and a link to the listing, are shown as *unverified*, and the conference stays in the TODO
+list. On the first run in which the official site can be read, the official record replaces the secondary one
+automatically. To add a fallback, add the series to `secondary`; to add a new listing, write
+`confdl/secondary/<name>.py` with a `lookup(ref, series, year, client)` function and register it.
+
 ### Standing, areas and submission rounds
 
 `config/series.json` holds, per conference series, a `rating` from 1 to 5 (shown as five dots) and `keywords`
@@ -223,15 +245,18 @@ Generated on every run: sources and conferences the tracker could not collect, a
 
 | Conference | Official site | Why | What is needed |
 | --- | --- | --- | --- |
-| aaai-2027 | https://aaai.org/conference/aaai/aaai-27/ | not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
+| aaai-2027 | https://aaai.org/conference/aaai/aaai-27/ | not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means Meanwhile its dates are shown from a secondary source (ccfddl). | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
 | acc-2028 | https://acc2028.a2c2.org/ | official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /ACC Manuscript Submission/ not found on https://acc2028.a2c2.org/ | Usually nothing (deadline not announced yet). If it is announced, update the adapter's label. |
-| ecc-2027 | https://ecc27.euca-ecc.org/ | not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
+| ecc-2027 | https://ecc27.euca-ecc.org/ | not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means Meanwhile its dates are shown from a secondary source (IFAC conference calendar). | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
 | emnlp-2027 | https://2027.emnlp.org/ | published without location: not found where the adapter reads them | Update the adapter's location / dates rule for the current page layout. |
+| globecom-2026 | https://globecom2026.ieee-globecom.org/ | no official-site adapter for series 'globecom' yet; add confdl/official/globecom.py written against this site's pages Meanwhile its dates are shown from a secondary source (ccfddl). | Write an adapter in `confdl/official/` for this site. |
 | globecom-2027 | https://globecom2027.ieee-globecom.org/ | not crawled: robots.txt is access-restricted (HTTP 401); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
 | icaps-2028 | https://icaps28.icaps-conference.org/ | official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /Paper submission deadline/ not found on https://icaps28.icaps-conference.org/ | Usually nothing (deadline not announced yet). If it is announced, update the adapter's label. |
 | icassp-2028 | https://2028.ieeeicassp.org/ | the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicassp.org/important-dates/) | Nothing — retried automatically on every run until the pages exist. |
 | icip-2028 | https://2028.ieeeicip.org/ | the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicip.org/important-dates/) | Nothing — retried automatically on every run until the pages exist. |
 | neurips-2027 | https://neurips.cc/Conferences/FutureMeetings | the 2027 home page is not published yet (HTTP 404 for https://neurips.cc/Conferences/2027) | Nothing — retried automatically on every run until the pages exist. |
+| sdm-2026 | https://www.siam.org/conferences-events/siam-conferences/sdm26/ | no official-site adapter for series 'sdm' yet; add confdl/official/sdm.py written against this site's pages Meanwhile its dates are shown from a secondary source (ccfddl). | Write an adapter in `confdl/official/` for this site. |
+| soda-2027 | https://www.siam.org/conferences-events/siam-conferences/soda27/ | no official-site adapter for series 'soda' yet; add confdl/official/soda.py written against this site's pages Meanwhile its dates are shown from a secondary source (ccfddl). | Write an adapter in `confdl/official/` for this site. |
 
 <details>
 <summary>Next-year sites guessed but not live yet (informational)</summary>
@@ -278,7 +303,9 @@ Generated on every run: sources and conferences the tracker could not collect, a
 | miccai | 2028 | https://conferences.miccai.org/2028/en/ | not live yet (HTTP 404 for https://conferences.miccai.org/2028/en/) |
 | naacl | 2028 | https://2028.naacl.org/ | not live yet (host does not exist or is unreachable) |
 | rss | 2028 | https://roboticsconference.org/ | reachable, but the page does not identify itself as the 2028 edition |
+| sdm | 2027 | https://www.siam.org/conferences-events/siam-conferences/sdm27/ | not live yet (HTTP 403 for https://www.siam.org/conferences-events/siam-conferences/sdm27/) |
 | sigir | 2028 | https://sigir2028.org/ | not live yet (host does not exist or is unreachable) |
+| soda | 2028 | https://www.siam.org/conferences-events/siam-conferences/soda28/ | not live yet (HTTP 403 for https://www.siam.org/conferences-events/siam-conferences/soda28/) |
 | stoc | 2028 | https://acm-stoc.org/stoc2028/ | not live yet (HTTP 404 for https://acm-stoc.org/stoc2028/) |
 | uai | 2028 | https://www.auai.org/uai2028/ | not live yet (HTTP 404 for https://www.auai.org/uai2028/) |
 | wacv | 2028 | https://wacv.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://wacv.thecvf.com/Conferences/2028) |

@@ -11,7 +11,7 @@ from pathlib import Path
 TABLE = ("<!-- CONFERENCES:START -->", "<!-- CONFERENCES:END -->")
 TODO = ("<!-- TODO:START -->", "<!-- TODO:END -->")
 AOE = dt.timezone(dt.timedelta(hours=-12))
-CSV_FIELDS = ["id", "name", "track", "abstract_deadline", "deadline", "deadline_label", "rating", "keywords",
+CSV_FIELDS = ["id", "name", "track", "abstract_deadline", "deadline", "deadline_label", "rating", "keywords", "source",
               "location", "conference_dates",
               "conference_start", "conference_end", "website", "dates_url", "deadline_evidence",
               "location_evidence", "last_verified", "stale"]
@@ -49,7 +49,8 @@ def table(rows: list[tuple[dict, dict]], now: dt.datetime) -> str:
            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for r, rd in rows:
         name = f"[{md(r['name'])}]({r['website']})" + (f" — {md(rd['track'])}" if rd["track"] else "") \
-               + (" ⚠ stale" if r["stale"] else "")
+               + (f" *(unverified, via [{md(r['secondary']['name'])}]({r['secondary']['url']}))*"
+                  if r.get("source") == "secondary" else "") + (" ⚠ stale" if r["stale"] else "")
         out.append(f"| {name} | {dots(r.get('rating'))} | {md(', '.join(r.get('keywords') or []))} | "
                    f"{rd['abstract_deadline'] or '—'} | [**{rd['deadline']}**]({r['dates_url']}) | "
                    f"{time_left(rd['deadline'], now)} | {md(r['location'])} | {md(r['conference_dates'])} |")
@@ -66,7 +67,10 @@ def readme_table(records: list[dict], now: dt.datetime) -> str:
            "links to the page it came from, and the quoted source text is in `data/conferences.json`. A conference "
            "with several submission rounds has one row per round. Deadlines are dates as stated by the conference "
            "(most are end of day, Anywhere on Earth) — always confirm on the official page. *Standing* and *Areas* "
-           "are editorial (`config/series.json`), not taken from any website.", ""]
+           "are editorial (`config/series.json`), not taken from any website. Rows marked *unverified* come from a "
+           "secondary listing because the official site cannot be read automatically; they are replaced as soon as "
+           "it can. **This table is produced by an automated collector, which can make mistakes: verify every date "
+           "on the conference's own website.**", ""]
     out.append(table(upcoming, now) if upcoming else "_No upcoming deadlines are currently published._")
     if passed:
         out += ["", "<details>", "<summary>Passed deadlines</summary>", "", table(passed[::-1], now), "", "</details>"]
@@ -133,6 +137,7 @@ def enrich(records: list[dict], series: dict) -> None:
     from .pipeline import rounds
     for r in records:
         r["rounds"] = rounds(r["deadlines"])
+        r.setdefault("source", "official")
         meta = series.get(r["series"], {})
         r["rating"], r["keywords"] = meta.get("rating"), meta.get("keywords", [])
 
@@ -146,7 +151,8 @@ def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:
     enrich(result["records"], series)
     conferences = {"schema_version": 2, "generated_at": stamp,
                    "note": "Deadlines, dates and locations are read from official conference pages; see each "
-                           "record's evidence. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are "
+                           "record's evidence; records with source 'secondary' come from the third-party listing named in "
+                           "'secondary' because the official site could not be read. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are "
                            "editorial (config/series.json), not taken from any website.",
                    "series": series,
                    "conferences": result["records"]}

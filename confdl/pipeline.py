@@ -11,6 +11,7 @@ from .http import CrawlRefused, FetchError, Unreachable
 from .official import ADAPTERS
 from .official.base import MAX_PAGES, Doc, Extraction, norm
 from .rollover import interval, probe
+from .secondary import SECONDARY
 
 KEEP_PAST_YEARS = 1      # drop inventory entries older than (current year - this)
 STALE_DAYS = 21          # how long a record survives transient fetch failures
@@ -234,6 +235,7 @@ def collect_site(site: dict, client, today: dt.date):
             "conference_dates": [e.as_dict() for e in ext.dates.evidence] if ext.dates else [],
         },
         "official_pages": [d.url for d in docs.values()],
+        "source": "official",
         "origin": site["origin"],
         "last_verified": today.isoformat(),
         "stale": False,
@@ -246,26 +248,92 @@ def collect_site(site: dict, client, today: dt.date):
     return record, todo, False
 
 
+def secondary_record(site: dict, config: dict, client, today: dt.date) -> dict | None:
+    """Record for ``site`` from the secondary source configured for its series, or ``None``.
+    Only called when the official site gave no record."""
+    ref = config.get("secondary", {}).get(site["series"])
+    source = SECONDARY.get((ref or {}).get("source"))
+    if source is None:
+        return None
+    try:
+        found = source.lookup(ref, site["series"], site["year"], client)
+    except FetchError:
+        return None
+    if not found:
+        return None
+    ev = lambda quote: [{"url": found["url"], "quote": quote}]      # noqa: E731
+    deadlines = sorted(({"kind": d["kind"], "track": d["track"], "label": d["label"], "date": d["date"].isoformat(),
+                         "date_text": d["date_text"], "evidence": ev(d["quote"])} for d in found["deadlines"]),
+                       key=lambda d: d["date"])
+    rds = rounds(deadlines)
+    last = rds[-1]
+    dates = found["dates"]
+    name = ADAPTERS[site["series"]].acronym if site["series"] in ADAPTERS else site["series"].upper()
+    return {
+        "id": site["id"], "series": site["series"], "year": site["year"], "name": f"{name} {site['year']}",
+        "website": site["url"], "dates_url": found["human_url"],
+        "deadline": last["deadline"], "deadline_label": last["deadline_label"],
+        "abstract_deadline": last["abstract_deadline"],
+        "deadlines": deadlines, "rounds": rds,
+        "location": found["location"][0] if found["location"] else None,
+        "conference_dates": dates[0] if dates else None,
+        "conference_start": dates[2][0].isoformat() if dates and dates[2] else None,
+        "conference_end": dates[2][1].isoformat() if dates and dates[2] else None,
+        "evidence": {"edition": ev(found["edition_quote"])[0],
+                     "location": ev(found["location"][1]) if found["location"] else [],
+                     "conference_dates": ev(dates[1]) if dates else []},
+        "official_pages": [],
+        "source": "secondary",
+        "secondary": {"id": ref["source"], "name": found["name"], "url": found["human_url"]},
+        "origin": site["origin"], "last_verified": today.isoformat(), "stale": False,
+    }
+
+
 # --------------------------------------------------------------------------
 # 3. whole run
 # --------------------------------------------------------------------------
 def run(config: dict, prev_inventory: list[dict], prev_records: list[dict], client, today: dt.date) -> dict:
     sites, todos = build_inventory(config, prev_inventory, client, today)
 
+    def collect_one(site):
+        record, todo, transient = collect_site(site, client, today)
+        if record is None:
+            record = secondary_record(site, config, client, today)
+            if record and todo:
+                todo["secondary"] = record["secondary"]["id"]
+                todo["reason"] += f" Meanwhile its dates are shown from a secondary source ({record['secondary']['name']})."
+        return record, todo, transient
+
+    def status(record, todo):
+        return ("collected" if record.get("source", "official") == "official" else "secondary") if record else todo["kind"]
+
     def collect(batch):
         with ThreadPoolExecutor(8) as pool:
-            return list(zip(batch, pool.map(lambda s: collect_site(s, client, today), batch)))
+            return list(zip(batch, pool.map(collect_one, batch)))
 
     results = collect(sorted(sites.values(), key=lambda s: s["id"]))
     for site, (record, todo, _) in results:
-        site["status"] = "collected" if record else todo["kind"]
+        site["status"] = status(record, todo)
     rollover = []
     if config.get("rollover", {}).get("enabled", True):
         rollover, added = roll_over(sites, client, today)
         more = collect(added)
         for site, (record, todo, _) in more:
-            site["status"] = "collected" if record else todo["kind"]
+            site["status"] = status(record, todo)
         results += more
+        # A next edition whose official site is not readable yet may already be in a secondary source.
+        stamp = today.isoformat()
+        for res in rollover:
+            slug = f"{res['series']}-{res['year']}"
+            if res["status"] == "live" or slug in sites or res["series"] not in config.get("secondary", {}):
+                continue
+            site = {"id": slug, "first_seen": stamp, "discovered_via": [], "series": res["series"], "year": res["year"],
+                    "url": res["url"], "origin": "rollover", "last_seen": stamp, "guessed_from": res.get("guessed_from")}
+            record = secondary_record(site, config, client, today)
+            if record:
+                site["status"] = "secondary"
+                sites[slug] = site
+                results.append((site, (record, None, False)))
 
     # An address that now serves a newer edition supersedes older entries at the same address.
     newest_at: dict[str, int] = {}

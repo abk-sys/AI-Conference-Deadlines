@@ -333,6 +333,70 @@ class Pipeline(unittest.TestCase):
         self.assertIsNone(parse_date("Deadline: 05/06/26"))
         self.assertEqual(parse_range("August 30 – September 3, 2027"), (dt.date(2027, 8, 30), dt.date(2027, 9, 3)))
 
+    CCFDDL = """- title: AAAI
+  confs:
+    - year: 2026
+      id: aaai26
+      link: https://aaai.org/conference/aaai/aaai-26/
+      timeline:
+        - abstract_deadline: '2025-07-25 23:59:59'
+          deadline: '2025-08-01 23:59:59'
+      timezone: UTC-12
+      date: January 22-25, 2026
+      place: Singapore EXPO
+    - year: 2027
+      id: aaai27
+      link: https://aaai.org/conference/aaai/aaai-27/
+      timeline:
+        - abstract_deadline: '2026-07-21 23:59:59'
+          deadline: '2026-07-28 23:59:59'
+          rebuttal_deadline: '2026-10-31 23:59:59'
+      timezone: UTC-12
+      date: February 16-23, 2027
+      place: Montréal, Québec, Canada
+"""
+    SECONDARY_CONFIG = {"directories": [], "rollover": {"enabled": False},
+                        "official_sites": [{"id": "aaai-2027", "url": "https://aaai.org/conference/aaai/aaai-27/"},
+                                           {"id": "icml-2027", "url": "https://icml.cc/"}],
+                        "secondary": {"aaai": {"source": "ccfddl", "ref": "AI/aaai"},
+                                      "icml": {"source": "ccfddl", "ref": "AI/icml"}}}
+
+    def test_secondary_source_is_used_only_while_the_official_site_is_unreadable(self):
+        raw = "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml"
+        c = FakeClient({raw: self.CCFDDL}, refuse={"https://aaai.org": "robots.txt disallows /"}).add_fixture("icml-2027")
+        out = run(self.SECONDARY_CONFIG, [], [], c, TODAY)
+        by_id = {r["id"]: r for r in out["records"]}
+        aaai = by_id["aaai-2027"]
+        self.assertEqual((aaai["source"], aaai["secondary"]["id"]), ("secondary", "ccfddl"))
+        self.assertEqual((aaai["abstract_deadline"], aaai["deadline"]), ("2026-07-21", "2026-07-28"))
+        self.assertEqual((aaai["location"], aaai["conference_end"]), ("Montréal, Québec, Canada", "2027-02-23"))
+        self.assertIn("github.com/ccfddl", aaai["dates_url"])
+        self.assertTrue(all(d["evidence"][0]["quote"] in self.CCFDDL for d in aaai["deadlines"]))
+        # the refusal stays on the TODO list, and the official site was never requested
+        self.assertEqual([(t["id"], t["kind"], t["secondary"]) for t in out["todos"]], [("aaai-2027", "robots", "ccfddl")])
+        self.assertFalse([u for u in c.requested if "aaai.org" in u])
+        # a readable official site is never replaced by the secondary source
+        self.assertEqual(by_id["icml-2027"]["source"], "official")
+        self.assertFalse([u for u in c.requested if u.endswith("icml.yml")])
+        self.assertIn("unverified, via [ccfddl]", render.readme_table(out["records"], dt.datetime(2026, 12, 18, tzinfo=dt.timezone.utc)))
+
+    def test_secondary_source_without_that_edition_publishes_nothing(self):
+        raw = "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference/AI/aaai.yml"
+        c = FakeClient({raw: self.CCFDDL.split("    - year: 2027")[0]}, refuse={"https://aaai.org": "robots.txt disallows /"})
+        cfg = self.SECONDARY_CONFIG | {"official_sites": self.SECONDARY_CONFIG["official_sites"][:1]}
+        out = run(cfg, [], [], c, TODAY)
+        self.assertEqual(out["records"], [])
+
+    def test_ifac_calendar_page(self):
+        from confdl.secondary import ifac
+        lines = ["ECC 2027 - The International Federation of Automatic Control", "Key dates", "31", "OCT 2026",
+                 "Submission deadline", "(Refer to conference website for more detail.)", "13", "JUL 2027", "Start date",
+                 "13-16 July 2027"]
+        got = ifac.parse(lines, "ecc", 2027)
+        self.assertEqual(got["deadlines"][0]["date"], dt.date(2026, 10, 31))
+        self.assertEqual(got["dates"][2], (dt.date(2027, 7, 13), dt.date(2027, 7, 16)))
+        self.assertIsNone(ifac.parse(lines, "ecc", 2028))
+
     def test_rendering(self):
         out = run(self.CONFIG, [], [], self.client(), TODAY)
         now = dt.datetime(2026, 12, 18, 6, 0, tzinfo=dt.timezone.utc)

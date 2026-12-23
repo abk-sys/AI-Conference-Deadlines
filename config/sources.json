@@ -57,6 +57,10 @@
       "url": "https://focs.computer.org/2026/"
     },
     {
+      "id": "globecom-2026",
+      "url": "https://globecom2026.ieee-globecom.org/"
+    },
+    {
       "id": "globecom-2027",
       "url": "https://globecom2027.ieee-globecom.org/"
     },
@@ -109,6 +113,14 @@
       "url": "https://neurips.cc/"
     },
     {
+      "id": "sdm-2026",
+      "url": "https://www.siam.org/conferences-events/siam-conferences/sdm26/"
+    },
+    {
+      "id": "soda-2027",
+      "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/"
+    },
+    {
       "id": "stoc-2027",
       "url": "https://acm-stoc.org/stoc2027/"
     },
@@ -119,5 +131,26 @@
   ],
   "rollover": {
     "enabled": true
+  },
+  "secondary": {
+    "aaai": {
+      "source": "ccfddl",
+      "ref": "AI/aaai"
+    },
+    "ecc": {
+      "source": "ifac"
+    },
+    "globecom": {
+      "source": "ccfddl",
+      "ref": "NW/globecom"
+    },
+    "sdm": {
+      "source": "ccfddl",
+      "ref": "DB/sdm"
+    },
+    "soda": {
+      "source": "ccfddl",
+      "ref": "CT/soda"
+    }
   }
 }

@@ -67,6 +67,10 @@
   .clock b { display: block; font: 600 1.9rem/1 var(--mono); font-variant-numeric: tabular-nums; }
   .clock span { display: block; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin-top: 7px; }
 
+  .notice { margin: -8px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--warm-bg); color: var(--ink);
+            border-left: 4px solid var(--warm); font-size: .9rem; }
+  .notice b { font-weight: 600; }
+  a.tag.via { background: var(--warm-bg); color: var(--warm); font-weight: 600; }
   .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
   .tools input { flex: 1 1 260px; padding: 11px 16px; border: 1px solid var(--line); border-radius: 999px;
                  background: var(--surface); color: var(--ink); font: inherit; }
@@ -173,6 +177,10 @@
     </div>
   </div>
 
+  <p class="notice" role="note"><b>Please verify before you rely on a date.</b> This page is put together by an
+     automated collector, and automated reading can make mistakes or miss a late change. Always confirm deadlines on
+     the conference's own website, which every entry links to.</p>
+
   <div class="tools">
     <input id="q" type="search" placeholder="Search a conference, area or city" aria-label="Search conferences">
     <span class="tally" id="tally"></span>
@@ -187,6 +195,9 @@
        Anywhere on Earth (UTC−12). Tentative entries are next editions that have not announced dates; they are placed by
        the previous edition's deadline and listed only once that edition has taken place. Confirm on the official page
        before you submit.</p>
+    <p>Where a conference's own site does not allow automated reading, its dates are taken from a secondary listing
+       instead. Those entries are marked "unverified" with a link to the listing, and switch back to the official
+       site automatically as soon as it can be read.</p>
     <p>The five dots are an editorial rating of a venue's standing in its own field, and the area labels are editorial
        too; neither comes from the conference sites.</p>
     <p id="untracked" hidden></p>
@@ -300,6 +311,7 @@ function row(e, now) {
   const main = el('div');
   const [name, info] = head(e, r.website);
   if (r.stale) name.append(el('span', 'tag', 'not re-checked recently'));
+  if (r.source === 'secondary') name.append(link(r.secondary.url, `unverified · via ${r.secondary.name}`, 'tag via'));
   const dues = el('div', 'dues');
   if (rd.abstract_deadline) dues.append(dueLine('Abstract', rd.abstract_deadline, e.phase === 'abstract' ? 'now' : 'gone'));
   const talkOnly = /abstract only/i.test(rd.track);
@@ -329,6 +341,7 @@ function tentativeRow(e) {
   if (e.rd.abstract_deadline) last.push(`abstract ${fmt(e.rd.abstract_deadline)}`);
   last.push(`full paper ${fmt(e.rd.deadline)}`);
   dues.append(el('span', 'due later', `Not announced. Last edition: ${last.join(', ')}`));
+  if (e.base.source === 'secondary') dues.append(link(e.base.secondary.url, `via ${e.base.secondary.name}`, 'src'));
   const meta = el('div', 'meta'); meta.append(el('span', null, e.why[0].toUpperCase() + e.why.slice(1)));
   main.append(name, info, dues, meta);
   const left = el('div', 'left'); left.append(el('span', 'chip', 'Tentative'));

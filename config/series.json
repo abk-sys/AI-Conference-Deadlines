@@ -444,6 +444,15 @@
         "perception"
       ]
     },
+    "sdm": {
+      "name": "SIAM SDM",
+      "rating": 3,
+      "keywords": [
+        "data mining",
+        "machine learning",
+        "statistics"
+      ]
+    },
     "sigir": {
       "name": "SIGIR",
       "rating": 5,
@@ -451,6 +460,16 @@
         "information retrieval",
         "search",
         "recommender systems"
+      ]
+    },
+    "soda": {
+      "name": "SODA",
+      "rating": 5,
+      "keywords": [
+        "algorithms",
+        "discrete mathematics",
+        "theoretical CS",
+        "combinatorial optimization"
       ]
     },
     "stoc": {
