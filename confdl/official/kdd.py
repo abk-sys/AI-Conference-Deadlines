@@ -33,7 +33,8 @@ class KDDAdapter(Adapter):
             for kind, word in (("abstract", "Abstract"), ("paper", "Paper")):
                 j = cfp.find(rf"{word} Deadline: .+", h, h + 4)
                 if j is not None:
-                    ok = out.deadline(kind, cfp, j, j, label=f"Research Track {m.group(1)}: {word} Deadline", span_from=h)
+                    ok = out.deadline(kind, cfp, j, j, label=f"Research Track {m.group(1)}: {word} Deadline", span_from=h,
+                                      track=f"Research Track, {m.group(1)}")
                     found = found or (ok and kind == "paper")
         if not found:
             out.miss("'KDD <year> <N> Cycle are:' block with a 'Paper Deadline:' line", cfp)

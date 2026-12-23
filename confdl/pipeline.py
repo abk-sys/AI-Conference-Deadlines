@@ -129,6 +129,26 @@ def verify(ext: Extraction, docs: dict[str, Doc]) -> list[str]:
     return problems
 
 
+def rounds(deadlines: list[dict]) -> list[dict]:
+    """Submission rounds of one edition: one entry per track / cycle that has a paper deadline,
+    each with its own abstract deadline when the site states one.  A conference with a single
+    call has exactly one round."""
+    out = []
+    for track in dict.fromkeys(d.get("track", "") for d in deadlines):
+        mine = [d for d in deadlines if d.get("track", "") == track]
+        papers = [d for d in mine if d["kind"] == "paper"]
+        if not papers:
+            continue
+        paper = max(papers, key=lambda d: d["date"])
+        abstracts = [d for d in mine if d["kind"] == "abstract" and d["date"] <= paper["date"]]
+        abstract = max(abstracts, key=lambda d: d["date"]) if abstracts else None
+        out.append({"track": track,
+                    "abstract_deadline": abstract["date"] if abstract else None,
+                    "abstract_label": abstract["label"] if abstract else None,
+                    "deadline": paper["date"], "deadline_label": paper["label"]})
+    return sorted(out, key=lambda r: r["deadline"])
+
+
 def _todo(site, kind, reason):
     return {"scope": "conference", "id": site["id"], "kind": kind, "url": site["url"], "reason": reason}
 
@@ -203,6 +223,7 @@ def collect_site(site: dict, client, today: dt.date):
         "deadline_label": primary.label,
         "abstract_deadline": abstract.date.isoformat() if abstract else None,
         "deadlines": [d.as_dict() for d in sorted(ext.deadlines, key=lambda d: d.date)],
+        "rounds": rounds([d.as_dict() for d in ext.deadlines]),
         "location": ext.location.value if ext.location else None,
         "conference_dates": ext.dates.value if ext.dates else None,
         "conference_start": ext.start.isoformat() if ext.start else None,

@@ -22,6 +22,9 @@ _RANGE = re.compile(r"\d(?:st|nd|rd|th)?\s*(?:[-–—]|\bto\b|\bthrough\b)\s*(?
 
 
 _SLASH = re.compile(r"\((\d{1,2})/(\d{1,2})\)")
+# "06/15/26": all-numeric.  Only read when one of the first two numbers is above 12, so that
+# month and day cannot be confused; "05/06/26" is refused rather than guessed.
+_NUMERIC = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})/((?:20)?\d{2})(?![\d/])")
 
 
 def _build(m: re.Match, default_year: int | None) -> dt.date | None:
@@ -52,6 +55,16 @@ def parse_date(text: str, default_year: int | None = None) -> dt.date | None:
                 days.add((int(m.group(1)), int(m.group(2))))
             except ValueError:
                 pass
+    for m in _NUMERIC.finditer(text):
+        a, b, y = int(m.group(1)), int(m.group(2)), int(m.group(3)) % 100 + 2000
+        if (a > 12) == (b > 12):
+            return None
+        month, day = (a, b) if b > 12 else (b, a)
+        try:
+            found.add(dt.date(y, month, day))
+            days.add((month, day))
+        except ValueError:
+            return None
     for rx in (_MDY, _DMY):
         for m in rx.finditer(text):
             days.add((m.group("mon").lower()[:3], int(m.group("day"))))
@@ -78,8 +91,12 @@ def parse_range(text: str, default_year: int | None = None) -> tuple[dt.date, dt
     if not months or len(months) > 2 or len(days) != 2:
         return None
 
+    month_first = months[0][0] < days[0][0]      # "August 30 – September 3" vs "29 November – 3 December"
+
     def month_for(pos: int) -> int:
-        return min(months, key=lambda mm: abs(mm[0] - pos))[1]
+        if month_first:
+            return [mm for mm in months if mm[0] < pos][-1][1]
+        return ([mm for mm in months if mm[0] > pos] or months[-1:])[0][1]
 
     if len(months) == 1:
         m1 = m2 = months[0][1]

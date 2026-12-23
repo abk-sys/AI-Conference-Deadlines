@@ -26,8 +26,8 @@ class WACVAdapter(Adapter):
         top = deadline_table_start(dates)
         # WACV runs two submission rounds, each with its own row.
         sec = dates.find(r"Paper Submission", top) or top
-        r1 = out.labelled("paper", dates, r"Round 1 Paper Submission Deadline", 1, start=sec)
-        r2 = out.labelled("paper", dates, r"Round 2 Paper Submissions?( Deadline)?", 1, start=sec, required=False)
-        out.labelled("abstract", dates, r"Round 1 Paper Registration Deadline", 1, start=sec, required=False)
+        r1 = out.labelled("paper", dates, r"Round 1 Paper Submission Deadline", 1, start=sec, track="Round 1")
+        r2 = out.labelled("paper", dates, r"Round 2 Paper Submissions?( Deadline)?", 1, start=sec, required=False, track="Round 2")
+        out.labelled("abstract", dates, r"Round 1 Paper Registration Deadline", 1, start=sec, required=False, track="Round 1")
         # "Round 2 New Paper Registration" / a one-line note / the date
-        out.labelled("abstract", dates, r"Round 2 New Paper Registration", 2, start=sec, required=False)
+        out.labelled("abstract", dates, r"Round 2 New Paper Registration", 2, start=sec, required=False, track="Round 2")

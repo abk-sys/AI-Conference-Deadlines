@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:23:15Z",
+  "generated_at": "2026-12-23T00:57:29Z",
   "note": "Generated inventory of official conference websites. Directory sources contribute only the id and URL; 'rollover' entries were guessed from the previous year's URL and confirmed live.",
   "directories": [
     {
@@ -40,9 +40,38 @@
       "year": 2027,
       "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "AAMAS 2027"
+    },
+    {
+      "id": "acc-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "acc",
+      "year": 2027,
+      "url": "https://acc2027.a2c2.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "ACC 2027"
+    },
+    {
+      "id": "acc-2028",
+      "first_seen": "2026-12-23",
+      "discovered_via": [],
+      "series": "acc",
+      "year": 2028,
+      "url": "https://acc2028.a2c2.org/",
+      "origin": "rollover",
+      "last_seen": "2026-12-23",
+      "guessed_from": "acc-2027",
+      "status": "no-deadline",
+      "name": "ACC 2028"
     },
     {
       "id": "acl-2027",
@@ -79,6 +108,54 @@
       "name": "AISTATS 2027"
     },
     {
+      "id": "allerton-2026",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "allerton",
+      "year": 2026,
+      "url": "https://allerton.csl.illinois.edu/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "Allerton 2026"
+    },
+    {
+      "id": "ccta-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "ccta",
+      "year": 2027,
+      "url": "https://ccta2027.ieeecss.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "CCTA 2027"
+    },
+    {
+      "id": "cdc-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "cdc",
+      "year": 2027,
+      "url": "https://cdc2027.ieeecss.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "CDC 2027"
+    },
+    {
       "id": "colt-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -107,7 +184,7 @@
       "year": 2026,
       "url": "https://www.corl.org/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "CoRL 2026"
     },
@@ -140,7 +217,7 @@
       "year": 2027,
       "url": "https://2027.eacl.org/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "EACL 2027"
     },
@@ -160,6 +237,22 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "ECAI 2027"
+    },
+    {
+      "id": "ecc-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "ecc",
+      "year": 2027,
+      "url": "https://ecc27.euca-ecc.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "robots",
+      "name": "ECC 2027"
     },
     {
       "id": "eccv-2026",
@@ -209,6 +302,22 @@
       "name": "EMNLP 2027"
     },
     {
+      "id": "eusipco-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "eusipco",
+      "year": 2027,
+      "url": "https://eusipco2027.de/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "EUSIPCO 2027"
+    },
+    {
       "id": "facct-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -226,6 +335,22 @@
       "name": "FAccT 2027"
     },
     {
+      "id": "globecom-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "globecom",
+      "year": 2027,
+      "url": "https://globecom2027.ieee-globecom.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "robots",
+      "name": "GLOBECOM 2027"
+    },
+    {
       "id": "hri-2027",
       "first_seen": "2026-12-22",
       "discovered_via": [
@@ -237,9 +362,25 @@
       "year": 2027,
       "url": "https://humanrobotinteraction.org/2027/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "HRI 2027"
+    },
+    {
+      "id": "hscc-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "hscc",
+      "year": 2027,
+      "url": "https://hscc-iccps2027.taylortjohnson.com/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "HSCC+ICCPS 2027"
     },
     {
       "id": "icaps-2027",
@@ -253,7 +394,7 @@
       "year": 2027,
       "url": "https://icaps27.icaps-conference.org/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "ICAPS 2027"
     },
@@ -318,6 +459,35 @@
       "name": "ICCV 2027"
     },
     {
+      "id": "icip-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "icip",
+      "year": 2027,
+      "url": "https://2027.ieeeicip.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "ICIP 2027"
+    },
+    {
+      "id": "icip-2028",
+      "first_seen": "2026-12-23",
+      "discovered_via": [],
+      "series": "icip",
+      "year": 2028,
+      "url": "https://2028.ieeeicip.org/",
+      "origin": "rollover",
+      "last_seen": "2026-12-23",
+      "guessed_from": "icip-2027",
+      "status": "not-published",
+      "name": "ICIP 2028"
+    },
+    {
       "id": "iclr-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -380,7 +550,7 @@
       "year": 2027,
       "url": "https://2027.ieee-icra.org/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "ICRA 2027"
     },
@@ -419,6 +589,22 @@
       "name": "IJCNN 2027"
     },
     {
+      "id": "infocom-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "infocom",
+      "year": 2027,
+      "url": "https://infocom2027.ieee-infocom.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "INFOCOM 2027"
+    },
+    {
       "id": "interspeech-2027",
       "first_seen": "2026-12-18",
       "discovered_via": [
@@ -434,6 +620,38 @@
       "last_seen": "2026-12-21",
       "status": "collected",
       "name": "Interspeech 2027"
+    },
+    {
+      "id": "isit-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "isit",
+      "year": 2027,
+      "url": "https://2027.ieee-isit.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "ISIT 2027"
+    },
+    {
+      "id": "itw-2027",
+      "first_seen": "2026-12-23",
+      "discovered_via": [
+        {
+          "source": "config/sources.json"
+        }
+      ],
+      "series": "itw",
+      "year": 2027,
+      "url": "https://2027.ieee-itw.org/",
+      "origin": "manual",
+      "last_seen": "2026-12-23",
+      "status": "collected",
+      "name": "ITW 2027"
     },
     {
       "id": "kdd-2027",
@@ -464,7 +682,7 @@
       "year": 2027,
       "url": "https://l4dc.org/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "L4DC 2027"
     },
@@ -480,7 +698,7 @@
       "year": 2027,
       "url": "https://conferences.miccai.org/2027/en/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "MICCAI 2027"
     },
@@ -513,7 +731,7 @@
       "year": 2026,
       "url": "https://neurips.cc/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "NeurIPS 2026"
     },
@@ -614,7 +832,7 @@
       "year": 2027,
       "url": "https://www2027.thewebconf.org/",
       "origin": "manual",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "collected",
       "name": "WWW 2027"
     }
@@ -627,7 +845,7 @@
       "guessed_from": "https://aaai.org/conference/aaai/aaai-27/",
       "status": "pending",
       "detail": "not checked: robots.txt asks for a 43200s crawl delay, above the 60s limit",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "aamas",
@@ -636,7 +854,16 @@
       "guessed_from": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://warwick.ac.uk/fac/sci/dcs/aamas2028/)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "acc",
+      "year": 2028,
+      "url": "https://acc2028.a2c2.org/",
+      "guessed_from": "https://acc2027.a2c2.org/",
+      "status": "live",
+      "detail": "page identifies itself: 'ACC 2028 – San francisco, CA, USA'",
+      "checked": "2026-12-23"
     },
     {
       "series": "acl",
@@ -645,7 +872,7 @@
       "guessed_from": "https://2027.aclweb.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "aistats",
@@ -654,7 +881,34 @@
       "guessed_from": "https://aistats.org/aistats2027/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://aistats.org/aistats2028/)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "allerton",
+      "year": 2027,
+      "url": "https://allerton.csl.illinois.edu/",
+      "guessed_from": "https://allerton.csl.illinois.edu/",
+      "status": "pending",
+      "detail": "reachable, but the page does not identify itself as the 2027 edition",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "ccta",
+      "year": 2028,
+      "url": "https://ccta2028.ieeecss.org/",
+      "guessed_from": "https://ccta2027.ieeecss.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "cdc",
+      "year": 2028,
+      "url": "https://cdc2028.ieeecss.org/",
+      "guessed_from": "https://cdc2027.ieeecss.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
     },
     {
       "series": "colt",
@@ -663,7 +917,7 @@
       "guessed_from": "https://learningtheory.org/colt2027/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://learningtheory.org/colt2028/)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "corl",
@@ -672,7 +926,7 @@
       "guessed_from": "https://www.corl.org/",
       "status": "pending",
       "detail": "reachable, but the page does not identify itself as the 2027 edition",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "cvpr",
@@ -681,7 +935,7 @@
       "guessed_from": "https://cvpr.thecvf.com/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://cvpr.thecvf.com/Conferences/2028)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "eacl",
@@ -690,7 +944,7 @@
       "guessed_from": "https://2027.eacl.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "ecai",
@@ -699,7 +953,16 @@
       "guessed_from": "https://ecai2027.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "ecc",
+      "year": 2028,
+      "url": "https://ecc28.euca-ecc.org/",
+      "guessed_from": "https://ecc27.euca-ecc.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
     },
     {
       "series": "eccv",
@@ -708,7 +971,7 @@
       "guessed_from": "https://eccv.ecva.net/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://eccv.ecva.net/Conferences/2028)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "emnlp",
@@ -717,7 +980,16 @@
       "guessed_from": "https://2027.emnlp.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "eusipco",
+      "year": 2028,
+      "url": "https://eusipco2028.de/",
+      "guessed_from": "https://eusipco2027.de/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
     },
     {
       "series": "facct",
@@ -726,7 +998,16 @@
       "guessed_from": "https://facctconference.org/",
       "status": "pending",
       "detail": "reachable, but the page does not identify itself as the 2028 edition",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "globecom",
+      "year": 2028,
+      "url": "https://globecom2028.ieee-globecom.org/",
+      "guessed_from": "https://globecom2027.ieee-globecom.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
     },
     {
       "series": "hri",
@@ -735,16 +1016,16 @@
       "guessed_from": "https://humanrobotinteraction.org/2027/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://humanrobotinteraction.org/2028/)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
-      "series": "icaps",
+      "series": "hscc",
       "year": 2028,
-      "url": "https://icaps28.icaps-conference.org/",
-      "guessed_from": "https://icaps27.icaps-conference.org/",
-      "status": "live",
-      "detail": "page identifies itself: 'ICAPS 2028'",
-      "checked": "2026-12-22"
+      "url": "https://hscc-iccps2028.taylortjohnson.com/",
+      "guessed_from": "https://hscc-iccps2027.taylortjohnson.com/",
+      "status": "pending",
+      "detail": "reachable, but the page does not identify itself as the 2028 edition",
+      "checked": "2026-12-23"
     },
     {
       "series": "iccv",
@@ -753,7 +1034,16 @@
       "guessed_from": "https://iccv.thecvf.com/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2029)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "icip",
+      "year": 2028,
+      "url": "https://2028.ieeeicip.org/",
+      "guessed_from": "https://2027.ieeeicip.org/",
+      "status": "live",
+      "detail": "page identifies itself: 'IEEE ICIP 2028'",
+      "checked": "2026-12-23"
     },
     {
       "series": "iclr",
@@ -762,7 +1052,7 @@
       "guessed_from": "https://iclr.cc/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://iclr.cc/Conferences/2028)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "icme",
@@ -771,7 +1061,7 @@
       "guessed_from": "https://2027.ieeeicme.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "icml",
@@ -780,7 +1070,7 @@
       "guessed_from": "https://icml.cc/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://icml.cc/Conferences/2028)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "icra",
@@ -789,7 +1079,7 @@
       "guessed_from": "https://2027.ieee-icra.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "ijcai",
@@ -798,7 +1088,7 @@
       "guessed_from": "https://2027.ijcai.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "ijcnn",
@@ -807,7 +1097,16 @@
       "guessed_from": "https://ijcnn.org/2027",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://ijcnn.org/2028)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "infocom",
+      "year": 2028,
+      "url": "https://infocom2028.ieee-infocom.org/",
+      "guessed_from": "https://infocom2027.ieee-infocom.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
     },
     {
       "series": "interspeech",
@@ -816,7 +1115,25 @@
       "guessed_from": "https://interspeech2027.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "isit",
+      "year": 2028,
+      "url": "https://2028.ieee-isit.org/",
+      "guessed_from": "https://2027.ieee-isit.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
+    },
+    {
+      "series": "itw",
+      "year": 2028,
+      "url": "https://2028.ieee-itw.org/",
+      "guessed_from": "https://2027.ieee-itw.org/",
+      "status": "pending",
+      "detail": "not live yet (host does not exist or is unreachable)",
+      "checked": "2026-12-23"
     },
     {
       "series": "kdd",
@@ -825,7 +1142,7 @@
       "guessed_from": "https://kdd2027.kdd.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "l4dc",
@@ -834,7 +1151,7 @@
       "guessed_from": "https://l4dc.org/",
       "status": "pending",
       "detail": "reachable, but the page does not identify itself as the 2028 edition",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "miccai",
@@ -843,7 +1160,7 @@
       "guessed_from": "https://conferences.miccai.org/2027/en/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://conferences.miccai.org/2028/en/)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "naacl",
@@ -852,7 +1169,7 @@
       "guessed_from": "https://2027.naacl.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "rss",
@@ -861,7 +1178,7 @@
       "guessed_from": "https://roboticsconference.org/",
       "status": "pending",
       "detail": "reachable, but the page does not identify itself as the 2028 edition",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "sigir",
@@ -870,7 +1187,7 @@
       "guessed_from": "https://sigir2027.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "uai",
@@ -879,7 +1196,7 @@
       "guessed_from": "https://www.auai.org/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://www.auai.org/uai2028/)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "wacv",
@@ -888,7 +1205,7 @@
       "guessed_from": "https://wacv.thecvf.com/",
       "status": "pending",
       "detail": "not live yet (HTTP 404 for https://wacv.thecvf.com/Conferences/2028)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "series": "www",
@@ -897,7 +1214,7 @@
       "guessed_from": "https://www2027.thewebconf.org/",
       "status": "pending",
       "detail": "not live yet (host does not exist or is unreachable)",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     }
   ]
 }

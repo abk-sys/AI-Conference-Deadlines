@@ -73,6 +73,10 @@
   .tools input::placeholder { color: var(--faint); }
   .tally { color: var(--muted); font-size: .9rem; }
   .tally b { color: var(--ink); font-weight: 600; }
+  .toggle { font: 600 .84rem var(--body); color: var(--accent); background: none; border: 1px solid var(--line);
+            border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .toggle:hover { border-color: var(--accent); }
+  .toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* timeline */
   .timeline { display: flex; flex-direction: column; gap: 10px; }
@@ -106,6 +110,20 @@
   .sub a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
   .tag { display: inline-block; font: 500 .7rem var(--body); padding: 2px 8px; border-radius: 999px; background: var(--track);
          color: var(--muted); margin-left: 8px; vertical-align: 3px; letter-spacing: 0; }
+  .info { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 6px; margin: 5px 0 7px; }
+  .dots { display: inline-flex; gap: 3px; margin-right: 6px; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid var(--faint); }
+  .dots i.on { background: var(--ink); border-color: var(--ink); }
+  .row.tentative .dots i.on { background: var(--muted); border-color: var(--muted); }
+  .kw { font-size: .72rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  .dues { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 18px; font-size: .95rem; margin-bottom: 3px; }
+  .due em { font-style: normal; font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 2px; }
+  .due.now { font-weight: 600; color: var(--ink); }
+  .due.later { color: var(--muted); }
+  .due.gone { color: var(--faint); text-decoration: line-through; text-decoration-color: var(--faint); }
+  .due.gone small { text-decoration: none; display: inline-block; }
+  .src { font-size: .8rem; color: var(--muted); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .to { font-size: .74rem; color: var(--muted); margin-top: 1px; }
   .left { text-align: right; }
   .left .n { font: 600 1.15rem var(--mono); color: var(--tone); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .left .n small { font: 500 .8rem var(--body); color: var(--muted); margin-left: 4px; }
@@ -126,6 +144,7 @@
     .clock { grid-template-columns: repeat(4, 1fr); }
     .clock b { font-size: 1.45rem; }
     .row { grid-template-columns: 56px 1fr; padding-right: 16px; }
+    .to { margin-top: 0; }
     .left { grid-column: 2; text-align: left; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
     .runway { flex: 1 1 80px; margin-top: 0; }
   }
@@ -140,7 +159,7 @@
 
   <div class="board" id="board" hidden>
     <div>
-      <div class="eyebrow">Next paper deadline</div>
+      <div class="eyebrow" id="b-eyebrow">Next deadline</div>
       <h2 id="b-name"></h2>
       <div class="what" id="b-what"></div>
       <div class="where" id="b-where"></div>
@@ -155,16 +174,22 @@
   </div>
 
   <div class="tools">
-    <input id="q" type="search" placeholder="Search a conference or a city" aria-label="Search conferences">
+    <input id="q" type="search" placeholder="Search a conference, area or city" aria-label="Search conferences">
     <span class="tally" id="tally"></span>
+    <button class="toggle" id="all" type="button">Show later deadlines</button>
   </div>
 
   <div class="timeline" id="timeline"></div>
 
   <footer>
-    <p>Every date and location comes from the conference's own website. Times count down to the end of the deadline
-       day, Anywhere on Earth (UTC−12). Entries marked tentative are editions whose official details are not available yet;
-       their month is only the month of the previous edition's deadline. Confirm on the official page before you submit.</p>
+    <p>Every date and location comes from the conference's own website. Each submission round is its own entry. The
+       countdown runs to the abstract deadline while it is open, then to the full-paper deadline, at the end of that day
+       Anywhere on Earth (UTC−12). Tentative entries are next editions that have not announced dates; they are placed by
+       the previous edition's deadline and listed only once that edition has taken place. Confirm on the official page
+       before you submit.</p>
+    <p>The five dots are an editorial rating of a venue's standing in its own field, and the area labels are editorial
+       too; neither comes from the conference sites.</p>
+    <p id="untracked" hidden></p>
     <p>Data, with the source text for every value: <a href="data/conferences.json">conferences.json</a> ·
        <a href="data/todos.json">todos.json</a> · <a href="data/official_sites.json">official_sites.json</a></p>
   </footer>
@@ -178,10 +203,8 @@ const utc = iso => new Date(iso + 'T12:00:00Z');
 const part = (iso, opt) => utc(iso).toLocaleDateString('en-GB', { ...opt, timeZone: 'UTC' });
 const fmt = iso => part(iso, { year: 'numeric', month: 'short', day: 'numeric' });
 const due = iso => new Date(iso + 'T23:59:59-12:00');   // end of day, Anywhere on Earth
-const shortUrl = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-const cell = (cls, content) => { const td = el('td', cls); td.append(content); return td; };
 const pad = n => String(n).padStart(2, '0');
-const DAY = 864e5, RUNWAY_DAYS = 120;
+const DAY = 864e5, RUNWAY_DAYS = 120, WINDOW_DAYS = 183;
 // How each "not collected" reason from data/todos.json reads on a tentative row.
 const WHY = {
   'robots': 'official site does not allow automated reading, check it directly',
@@ -192,78 +215,122 @@ const WHY = {
   'layout-changed': 'site layout changed, being updated',
   'fetch': 'site temporarily unreachable',
 };
-let records = [], todos = [], inventory = { sites: [], rollover_candidates: [] }, next = null;
+let records = [], series = {}, todos = [], inventory = { sites: [], rollover_candidates: [] }, next = null, showAll = false;
 
-function row(r, ms) {
-  const days = Math.floor(ms / DAY);
-  const li = el('div', 'row ' + (days < 14 ? 'hot' : days < 45 ? 'warm' : 'calm'));
+const roundsOf = r => r.rounds && r.rounds.length ? r.rounds
+  : [{ track: '', abstract_deadline: r.abstract_deadline, deadline: r.deadline, deadline_label: r.deadline_label }];
+const shift = (iso, years) => { const d = utc(iso); d.setUTCFullYear(d.getUTCFullYear() + years); return d.toISOString().slice(0, 10); };
+const seriesName = s => (series[s] && series[s].name) || s.toUpperCase();
 
-  const when = el('div', 'when');
-  when.append(el('div', 'm', part(r.deadline, { month: 'short' })), el('div', 'd', part(r.deadline, { day: 'numeric' })),
-              el('div', 'w', part(r.deadline, { weekday: 'short' })));
-
-  const main = el('div');
-  const name = el('div', 'conf'); name.append(link(r.website, r.name));
-  if (r.stale) name.append(el('span', 'tag', 'not re-checked recently'));
-  if (r.origin === 'rollover') name.append(el('span', 'tag', 'new site found automatically'));
-  const meta = el('div', 'meta');
-  meta.append(el('span', null, r.location || 'Location tentative'));
-  meta.append(el('span', null, r.conference_dates || 'Conference dates tentative'));
-  const sub = el('div', 'sub');
-  sub.append(link(r.dates_url, r.deadline_label.replace(/:$/, '')));
-  if (r.abstract_deadline) sub.append(` · abstract due ${fmt(r.abstract_deadline)}`);
-  const other = r.deadlines.filter(d => d.kind === 'paper' && d.date !== r.deadline);
-  if (other.length) sub.append(` · other rounds ${other.map(d => fmt(d.date)).join(', ')}`);
-  main.append(name, meta, sub);
-
-  const left = el('div', 'left');
-  const n = el('div', 'n', days >= 1 ? String(days) : `${Math.floor(ms / 36e5)}h ${pad(Math.floor(ms % 36e5 / 6e4))}m`);
-  n.append(el('small', null, days >= 1 ? (days === 1 ? 'day left' : 'days left') : 'left'));
-  const bar = el('div', 'runway'); const fill = el('i');
-  fill.style.width = Math.max(4, Math.round(100 * (1 - Math.min(days, RUNWAY_DAYS) / RUNWAY_DAYS))) + '%';
-  bar.append(fill); left.append(n, bar);
-  li.append(when, main, left);
-  return li;
+// One entry per submission round.  The date an entry counts down to is the abstract deadline
+// while that is still open, and the full-paper deadline afterwards.
+function confirmedEntries(now) {
+  const out = [];
+  for (const r of records) for (const rd of roundsOf(r)) {
+    if (due(rd.deadline) < now) continue;
+    const abstractOpen = rd.abstract_deadline && due(rd.abstract_deadline) >= now;
+    const target = abstractOpen ? rd.abstract_deadline : rd.deadline;
+    out.push({ kind: 'confirmed', r, rd, target, phase: abstractOpen ? 'abstract' : 'full paper', ms: due(target) - now,
+               name: r.name, rating: r.rating, keywords: r.keywords || [], text: `${r.name} ${rd.track} ${r.location || ''} ${(r.keywords || []).join(' ')}` });
+  }
+  return out;
 }
 
-// Next editions whose own site is not published (or not announced) yet.  The only thing shown
-// for them is the month of the previous edition's deadline, moved forward, and marked tentative.
-function tentativeList() {
-  const names = Object.fromEntries([...inventory.sites, ...records].filter(x => x.name).map(x => [x.series, x.name.replace(/ \d{4}$/, '')]));
-  const have = new Set(records.map(r => r.id)), seen = new Set(), out = [];
-  const add = (series, year, url, linked, why) => {
-    const id = `${series}-${year}`;
+// Next editions whose own details are not available yet.  An edition is listed only when the
+// previous edition has already taken place; its dates are the previous edition's, moved forward.
+function tentativeEntries(now) {
+  const have = new Set(records.map(r => r.id)), seen = new Set(), out = [], untracked = [];
+  const add = (s, year, url, linked, why) => {
+    const id = `${s}-${year}`;
     if (have.has(id) || seen.has(id)) return;
     seen.add(id);
-    const base = records.filter(r => r.series === series && r.year < year).sort((a, b) => b.year - a.year)[0];
-    let month = null;
-    if (base) { const d = utc(base.deadline); d.setUTCFullYear(d.getUTCFullYear() + (year - base.year)); month = d.toISOString().slice(0, 7); }
-    out.push({ id, name: `${names[series] || series.toUpperCase()} ${year}`, url, linked, why, base, month });
+    const name = `${seriesName(s)} ${year}`;
+    const base = records.filter(r => r.series === s && r.year < year).sort((a, b) => b.year - a.year)[0];
+    if (!base) { if (!untracked.some(x => x.series === s)) untracked.push({ series: s, name, url, why }); return; }
+    if (records.some(r => r.series === s && r.year > year)) return;
+    if (base.conference_end && due(base.conference_end) >= now) return;     // previous edition still to come
+    for (const rd of roundsOf(base)) {
+      const paper = shift(rd.deadline, year - base.year), abs = rd.abstract_deadline && shift(rd.abstract_deadline, year - base.year);
+      if (due(paper) < now) continue;
+      const target = abs && due(abs) >= now ? abs : paper;
+      const meta = series[s] || {};
+      out.push({ kind: 'tentative', name, url, linked, why, base, rd, target, ms: due(target) - now,
+                 rating: meta.rating, keywords: meta.keywords || [], text: `${name} ${rd.track} ${(meta.keywords || []).join(' ')}` });
+    }
   };
-  // 1. editions that are tracked but could not be collected (generated: data/todos.json)
   for (const t of todos.filter(t => t.scope === 'conference' && WHY[t.kind])) {
     const m = t.id.match(/^(.*)-(\d{4})$/);
     if (m) add(m[1], +m[2], t.url, t.kind !== 'not-published', WHY[t.kind]);
   }
-  // 2. next editions predicted from this year's address (generated: data/official_sites.json)
   for (const c of inventory.rollover_candidates)
     add(c.series, c.year, c.url, false, /not checked/.test(c.detail) ? WHY.robots : 'new site not published yet');
-  return out.sort((a, b) => (a.month || '9999').localeCompare(b.month || '9999') || a.name.localeCompare(b.name));
+  return { out, untracked };
 }
 
-function tentativeRow(t) {
+function dots(rating) {
+  const box = el('span', 'dots');
+  if (!rating) return box;
+  box.title = `Standing ${rating} of 5 (editorial rating)`;
+  box.setAttribute('role', 'img'); box.setAttribute('aria-label', box.title);
+  for (let i = 1; i <= 5; i++) box.append(el('i', i <= rating ? 'on' : ''));
+  return box;
+}
+
+function head(e, href) {
+  const name = el('div', 'conf'); name.append(href ? link(href, e.name) : e.name);
+  if (e.rd.track) name.append(el('span', 'tag', e.rd.track));
+  const info = el('div', 'info'); info.append(dots(e.rating));
+  for (const k of e.keywords) info.append(el('span', 'kw', k));
+  return [name, info];
+}
+
+function dueLine(label, iso, state) {
+  const s = el('span', 'due ' + state); s.append(el('em', null, label), ' ' + fmt(iso));
+  if (state === 'gone') s.append(el('small', null, ' passed'));
+  return s;
+}
+
+function row(e, now) {
+  const { r, rd } = e, days = Math.floor(e.ms / DAY);
+  const li = el('div', 'row ' + (days < 14 ? 'hot' : days < 45 ? 'warm' : 'calm'));
+  const when = el('div', 'when');
+  when.append(el('div', 'm', part(e.target, { month: 'short' })), el('div', 'd', part(e.target, { day: 'numeric' })),
+              el('div', 'w', part(e.target, { weekday: 'short' })));
+
+  const main = el('div');
+  const [name, info] = head(e, r.website);
+  if (r.stale) name.append(el('span', 'tag', 'not re-checked recently'));
+  const dues = el('div', 'dues');
+  if (rd.abstract_deadline) dues.append(dueLine('Abstract', rd.abstract_deadline, e.phase === 'abstract' ? 'now' : 'gone'));
+  dues.append(dueLine('Full paper', rd.deadline, e.phase === 'abstract' ? 'later' : 'now'));
+  dues.append(link(r.dates_url, 'official dates', 'src'));
+  const meta = el('div', 'meta');
+  meta.append(el('span', null, r.location || 'Location tentative'), el('span', null, r.conference_dates || 'Conference dates tentative'));
+  main.append(name, info, dues, meta);
+
+  const left = el('div', 'left');
+  const n = el('div', 'n', days >= 1 ? String(days) : `${Math.floor(e.ms / 36e5)}h ${pad(Math.floor(e.ms % 36e5 / 6e4))}m`);
+  n.append(el('small', null, days >= 1 ? (days === 1 ? 'day' : 'days') : ''));
+  const bar = el('div', 'runway'); const fill = el('i');
+  fill.style.width = Math.max(4, Math.round(100 * (1 - Math.min(days, RUNWAY_DAYS) / RUNWAY_DAYS))) + '%';
+  bar.append(fill); left.append(n, el('div', 'to', 'to ' + e.phase), bar);
+  li.append(when, main, left);
+  return li;
+}
+
+function tentativeRow(e) {
   const li = el('div', 'row tentative');
   const when = el('div', 'when');
-  if (t.month) when.append(el('div', 'm', 'around'), el('div', 'd', part(t.month + '-15', { month: 'short' })),
-                           el('div', 'w', t.month.slice(0, 4)));
-  else when.append(el('div', 'm', 'date'), el('div', 'd', 'TBA'));
+  when.append(el('div', 'm', 'around'), el('div', 'd', part(e.target, { month: 'short' })), el('div', 'w', e.target.slice(0, 4)));
   const main = el('div');
-  const name = el('div', 'conf'); name.append(t.linked ? link(t.url, t.name) : t.name);
-  const meta = el('div', 'meta');
-  meta.append(el('span', null, 'Deadline tentative'), el('span', null, 'Location tentative'), el('span', null, 'Conference dates tentative'));
-  const sub = el('div', 'sub');
-  sub.append(t.base ? `Last edition's deadline was ${fmt(t.base.deadline)} · ${t.why}` : t.why[0].toUpperCase() + t.why.slice(1));
-  main.append(name, meta, sub);
+  const [name, info] = head(e, e.linked ? e.url : null);
+  const dues = el('div', 'dues');
+  const last = [];
+  if (e.rd.abstract_deadline) last.push(`abstract ${fmt(e.rd.abstract_deadline)}`);
+  last.push(`full paper ${fmt(e.rd.deadline)}`);
+  dues.append(el('span', 'due later', `Not announced. Last edition: ${last.join(', ')}`));
+  const meta = el('div', 'meta'); meta.append(el('span', null, e.why[0].toUpperCase() + e.why.slice(1)));
+  main.append(name, info, dues, meta);
   const left = el('div', 'left'); left.append(el('span', 'chip', 'Tentative'));
   li.append(when, main, left);
   return li;
@@ -275,54 +342,60 @@ function monthHead(title, count) {
 
 function render() {
   const q = $('q').value.trim().toLowerCase(), now = Date.now();
-  const hit = r => !q || `${r.name} ${r.location || ''}`.toLowerCase().includes(q);
-  const rows = records.map(r => ({ r, ms: due(r.deadline) - now }));
-  const upcoming = rows.filter(x => x.ms >= 0).sort((a, b) => a.ms - b.ms);
-  const tentative = tentativeList();
+  const inWindow = e => showAll || e.ms <= WINDOW_DAYS * DAY;
+  const confirmed = confirmedEntries(now).filter(inWindow).sort((a, b) => a.ms - b.ms);
+  const { out: tent, untracked } = tentativeEntries(now);
+  const tentative = tent.filter(inWindow);
+  const all = [...confirmed, ...tentative].sort((a, b) => a.target.localeCompare(b.target) || (a.kind > b.kind ? 1 : -1) || a.name.localeCompare(b.name));
 
-  next = upcoming.length ? upcoming[0].r : null;
+  next = all.find(e => e.kind === 'confirmed') || null;
   $('board').hidden = !next;
   if (next) {
-    $('b-name').textContent = next.name;
-    $('b-what').textContent = `${next.deadline_label.replace(/:$/, '')}, ${part(next.deadline, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`;
-    $('b-where').textContent = [next.location, next.conference_dates].filter(Boolean).join(' · ');
-    $('b-links').replaceChildren(link(next.website, 'Official site', 'btn'), link(next.dates_url, 'Dates page', 'btn ghost'));
+    const { r, rd } = next;
+    $('b-eyebrow').textContent = next.phase === 'abstract' ? 'Next deadline · abstract' : 'Next deadline · full paper';
+    $('b-name').textContent = r.name + (rd.track ? ` · ${rd.track}` : '');
+    const long = iso => part(iso, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    $('b-what').textContent = next.phase === 'abstract'
+      ? `Abstract due ${long(rd.abstract_deadline)} · full paper due ${fmt(rd.deadline)}`
+      : `Full paper due ${long(rd.deadline)}`;
+    $('b-where').textContent = [r.location, r.conference_dates].filter(Boolean).join(' · ');
+    $('b-links').replaceChildren(link(r.website, 'Official site', 'btn'), link(r.dates_url, 'Dates page', 'btn ghost'));
     tick();
   }
 
-  const out = [], up = upcoming.filter(x => hit(x.r)), te = tentative.filter(hit);
+  const shown = all.filter(e => !q || e.text.toLowerCase().includes(q)), out = [];
   const label = iso => part(iso, { month: 'long', year: 'numeric' });
   let current = '';
-  for (const x of up) {
-    const m = label(x.r.deadline);
+  for (const e of shown) {
+    const m = label(e.target);
     if (m !== current) {
       current = m;
-      const n = up.filter(y => label(y.r.deadline) === m).length;
-      out.push(monthHead(m, n === 1 ? '1 deadline' : `${n} deadlines`));
+      const inMonth = shown.filter(y => label(y.target) === m);
+      const c = inMonth.filter(y => y.kind === 'confirmed').length, t = inMonth.length - c;
+      out.push(monthHead(m, [c && `${c} ${c === 1 ? 'deadline' : 'deadlines'}`, t && `${t} tentative`].filter(Boolean).join(' · ')));
     }
-    out.push(row(x.r, x.ms));
+    out.push(e.kind === 'confirmed' ? row(e, now) : tentativeRow(e));
   }
-  if (!up.length && !te.length) out.push(el('p', 'empty', q ? 'No conference matches your search.' : 'No deadlines are published right now.'));
-  current = '';
-  for (const t of te) {
-    const m = t.month ? label(t.month + '-15') : 'Date to be announced';
-    if (m !== current) {
-      current = m;
-      const n = te.filter(y => (y.month || '') === (t.month || '')).length;
-      out.push(monthHead(m, `${n} tentative`));
-    }
-    out.push(tentativeRow(t));
-  }
+  if (!shown.length) out.push(el('p', 'empty', q ? 'No conference matches your search.' : 'No deadlines are published for this period.'));
   $('timeline').replaceChildren(...out);
 
   const tally = $('tally'); tally.replaceChildren();
-  [[upcoming.length, 'confirmed'], [tentative.length, 'tentative']].forEach(([n, t], i) => {
+  [[confirmed.length, 'confirmed'], [tentative.length, 'tentative']].forEach(([n, t], i) => {
     if (i) tally.append(' · '); tally.append(el('b', null, n), ' ' + t); });
+  tally.append(showAll ? ' · all dates' : ' · next 6 months');
+  $('all').textContent = showAll ? 'Show next 6 months only' : 'Show later deadlines';
+
+  const u = $('untracked'); u.replaceChildren(); u.hidden = !untracked.length;
+  if (untracked.length) {
+    u.append('Not shown because their dates cannot be read: ');
+    untracked.forEach((x, i) => { if (i) u.append(', '); u.append(link(x.url, x.name), ` (${x.why})`); });
+    u.append('.');
+  }
 }
 
 function tick() {
   if (!next) return;
-  const ms = due(next.deadline) - Date.now();
+  const ms = due(next.target) - Date.now();
   if (ms < 0) return render();
   $('c-d').textContent = Math.floor(ms / DAY);
   $('c-h').textContent = pad(Math.floor(ms % DAY / 36e5));
@@ -334,7 +407,7 @@ async function load() {
   const get = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(u + ': HTTP ' + r.status); return r.json(); });
   try {
     const [c, t] = await Promise.all([get('data/conferences.json'), get('data/todos.json')]);
-    records = c.conferences; todos = t.todos;
+    records = c.conferences; series = c.series || {}; todos = t.todos;
     $('stamp').textContent = 'Checked against official sites on ' + new Date(c.generated_at)
       .toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
     inventory = await get('data/official_sites.json').catch(() => inventory);
@@ -345,6 +418,7 @@ async function load() {
   }
 }
 $('q').addEventListener('input', render);
+$('all').addEventListener('click', () => { showAll = !showAll; render(); });
 load();
 </script>
 </body>

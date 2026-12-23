@@ -11,51 +11,65 @@ official site**, and is published together with the exact text it was read from.
 
 <!-- CONFERENCES:START -->
 
-Last refresh: **2026-12-22 18:23 UTC** · 15 upcoming · 18 passed
+Last refresh: **2026-12-23 00:57 UTC** · 21 upcoming · 26 passed
 
-Every value below was read from the official conference site; each deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.
+Dates, locations and deadlines below were read from the official conference site; each paper deadline links to the page it came from, and the quoted source text is in `data/conferences.json`. A conference with several submission rounds has one row per round. Deadlines are dates as stated by the conference (most are end of day, Anywhere on Earth) — always confirm on the official page. *Standing* and *Areas* are editorial (`config/series.json`), not taken from any website.
 
-| Conference | Paper deadline | Time left | Location | Conference dates |
-| --- | --- | --- | --- | --- |
-| [ACL 2027](https://2027.aclweb.org/) | [**2027-01-04**](https://2027.aclweb.org/) | 13 d | Kyoto, Japan | August 17–22, 2027 |
-| [ICME 2027](https://2027.ieeeicme.org/) | [**2027-01-10**](https://2027.ieeeicme.org/about/important-dates) | 19 d | Xiamen, China | July 13-17, 2027 |
-| [IJCAI 2027](https://2027.ijcai.org/) | [**2027-01-11**](https://2027.ijcai.org/)<br>abstract 2027-01-04 | 20 d | Kyoto, Japan | August 7 to 13, 2027 |
-| [SIGIR 2027](https://sigir2027.org/) | [**2027-01-21**](https://sigir2027.org/pages/submit-tracks.html)<br>abstract 2027-01-14 | 30 d | San Jose, California, USA | July 19-24, 2027 |
-| [ICML 2027](https://icml.cc/) | [**2027-01-22**](https://icml.cc/Conferences/2027/Dates)<br>abstract 2027-01-14 | 31 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 |
-| [KDD 2027](https://kdd2027.kdd.org/) | [**2027-01-25**](https://kdd2027.kdd.org/research-track-call-for-papers/)<br>abstract 2027-01-18<br>also 2026-07-26 | 34 d | San Jose, United States | August 1–5, 2027 |
-| [COLT 2027](https://learningtheory.org/colt2027/) | [**2027-01-29**](https://learningtheory.org/colt2027/) | 38 d | Tokyo, JAPAN | June 28 to July 2 |
-| [IJCNN 2027](https://ijcnn.org/2027) | [**2027-01-31**](https://ijcnn.org/2027) | 40 d | Cape Town, South Africa | June 14 - 18, 2027 |
-| [Interspeech 2027](https://interspeech2027.org/) | [**2027-02-09**](https://interspeech2027.org/calls/call_for_papers/) | 49 d | São Paulo, Brazil | 29 August – 2 September 2027 |
-| [MICCAI 2027](https://conferences.miccai.org/2027/en/) | [**2027-02-25**](https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html)<br>abstract 2027-02-11 | 65 d | New Zealand International Convention Centre in Auckland | 27 September - 01 October 2027 |
-| [UAI 2027](https://www.auai.org/) | [**2027-02-26**](https://www.auai.org/uai2027/important_dates) | 66 d | Toronto, Canada | 16 – 20 August, 2027 |
-| [ICCV 2027](https://iccv.thecvf.com/) | [**2027-03-11**](https://iccv.thecvf.com/Conferences/2027/Dates) | 79 d | Hong Kong Convention and Expo Center | October 3–7, 2027 |
-| [EMNLP 2027](https://2027.emnlp.org/) | [**2027-04-05**](https://2027.emnlp.org/) | 104 d | — | November 2 - 7, 2027 |
-| [RSS 2027](https://roboticsconference.org/) | [**2027-04-16**](https://roboticsconference.org/)<br>abstract 2026-12-04 | 115 d | Athens, Greece | July 6–11, 2027 |
-| [ECAI 2027](https://ecai2027.org/) | [**2027-04-30**](https://ecai2027.org/)<br>abstract 2027-04-26 | 129 d | Athens, Greece | 2–7 October 2027 |
+| Conference | Standing | Areas | Abstract | Full paper | Time left | Location | Conference dates |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [ACL 2027](https://2027.aclweb.org/) | ●●●●● | NLP | — | [**2027-01-04**](https://2027.aclweb.org/) | 13 d | Kyoto, Japan | August 17–22, 2027 |
+| [ICME 2027](https://2027.ieeeicme.org/) | ●●●○○ | multimedia | — | [**2027-01-10**](https://2027.ieeeicme.org/about/important-dates) | 19 d | Xiamen, China | July 13-17, 2027 |
+| [IJCAI 2027](https://2027.ijcai.org/) | ●●●●● | general AI | 2027-01-04 | [**2027-01-11**](https://2027.ijcai.org/) | 20 d | Kyoto, Japan | August 7 to 13, 2027 |
+| [ISIT 2027](https://2027.ieee-isit.org/) | ●●●●● | information theory, coding | — | [**2027-01-15**](https://2027.ieee-isit.org/) | 24 d | Sorrento, Italy | June 27 to July 2 |
+| [SIGIR 2027](https://sigir2027.org/) | ●●●●● | information retrieval | 2027-01-14 | [**2027-01-21**](https://sigir2027.org/pages/submit-tracks.html) | 30 d | San Jose, California, USA | July 19-24, 2027 |
+| [ICML 2027](https://icml.cc/) | ●●●●● | machine learning | 2027-01-14 | [**2027-01-22**](https://icml.cc/Conferences/2027/Dates) | 31 d | Rio de Janeiro, Brazil | July 31 – August 6, 2027 |
+| [KDD 2027](https://kdd2027.kdd.org/) — Research Track, Second Cycle | ●●●●● | data mining, applied ML | 2027-01-18 | [**2027-01-25**](https://kdd2027.kdd.org/research-track-call-for-papers/) | 34 d | San Jose, United States | August 1–5, 2027 |
+| [COLT 2027](https://learningtheory.org/colt2027/) | ●●●●● | learning theory | — | [**2027-01-29**](https://learningtheory.org/colt2027/) | 38 d | Tokyo, JAPAN | June 28 to July 2 |
+| [IJCNN 2027](https://ijcnn.org/2027) | ●●●○○ | neural networks | — | [**2027-01-31**](https://ijcnn.org/2027) | 40 d | Cape Town, South Africa | June 14 - 18, 2027 |
+| [EUSIPCO 2027](https://eusipco2027.de/) | ●●●○○ | signal processing | — | [**2027-02-06**](https://eusipco2027.de/) | 46 d | Darmstadt, Germany | August 30 – September 3, 2027 |
+| [CCTA 2027](https://ccta2027.ieeecss.org/) | ●●○○○ | control, applications | — | [**2027-02-07**](https://ccta2027.ieeecss.org/) | 47 d | Hiroshima, Japan | August 23 - 25, 2027 |
+| [Interspeech 2027](https://interspeech2027.org/) | ●●●●○ | speech, audio | — | [**2027-02-09**](https://interspeech2027.org/calls/call_for_papers/) | 49 d | São Paulo, Brazil | 29 August – 2 September 2027 |
+| [MICCAI 2027](https://conferences.miccai.org/2027/en/) | ●●●●○ | medical imaging | 2027-02-11 | [**2027-02-25**](https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html) | 65 d | New Zealand International Convention Centre in Auckland | 27 September - 01 October 2027 |
+| [UAI 2027](https://www.auai.org/) | ●●●●○ | probabilistic ML, causality | — | [**2027-02-26**](https://www.auai.org/uai2027/important_dates) | 66 d | Toronto, Canada | 16 – 20 August, 2027 |
+| [ICCV 2027](https://iccv.thecvf.com/) | ●●●●● | computer vision | — | [**2027-03-11**](https://iccv.thecvf.com/Conferences/2027/Dates) | 79 d | Hong Kong Convention and Expo Center | October 3–7, 2027 |
+| [CDC 2027](https://cdc2027.ieeecss.org/) — Joint with L-CSS | ●●●●● | control, decision, optimization | — | [**2027-03-17**](https://cdc2027.ieeecss.org/) | 85 d | Lisboa, Portugal | December 14 - 17, 2027 |
+| [CDC 2027](https://cdc2027.ieeecss.org/) — CDC only | ●●●●● | control, decision, optimization | — | [**2027-03-31**](https://cdc2027.ieeecss.org/) | 99 d | Lisboa, Portugal | December 14 - 17, 2027 |
+| [ICIP 2027](https://2027.ieeeicip.org/) | ●●●○○ | image processing, signal processing | — | [**2027-03-31**](https://2027.ieeeicip.org/important-dates/) | 99 d | Singapore | 29 November – 3 December 2027 |
+| [EMNLP 2027](https://2027.emnlp.org/) | ●●●●● | NLP | — | [**2027-04-05**](https://2027.emnlp.org/) | 104 d | — | November 2 - 7, 2027 |
+| [RSS 2027](https://roboticsconference.org/) | ●●●●● | robotics | 2026-12-04 | [**2027-04-16**](https://roboticsconference.org/) | 115 d | Athens, Greece | July 6–11, 2027 |
+| [ECAI 2027](https://ecai2027.org/) | ●●●○○ | general AI | 2027-04-26 | [**2027-04-30**](https://ecai2027.org/) | 129 d | Athens, Greece | 2–7 October 2027 |
 
 <details>
 <summary>Passed deadlines</summary>
 
-| Conference | Paper deadline | Time left | Location | Conference dates |
-| --- | --- | --- | --- | --- |
-| [ICAPS 2027](https://icaps27.icaps-conference.org/) | [**2026-12-14**](https://icaps27.icaps-conference.org/)<br>abstract 2026-12-07 | passed | Columbia, SC, USA | June 27, 2027 to July 2, 2027 |
-| [CVPR 2027](https://cvpr.thecvf.com/) | [**2026-11-16**](https://cvpr.thecvf.com/Conferences/2027/Dates)<br>abstract 2026-11-10 | passed | Seattle WA | June 20–24, 2027 |
-| [L4DC 2027](https://l4dc.org/) | [**2026-11-13**](https://l4dc.org/) | passed | Stockholm, Sweden | June 16-18, 2027 |
-| [FAccT 2027](https://facctconference.org/) | [**2026-11-03**](https://facctconference.org/2027/cfp.html)<br>abstract 2026-10-27 | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 |
-| [WWW 2027](https://www2027.thewebconf.org/) | [**2026-10-25**](https://www2027.thewebconf.org/important-dates/)<br>abstract 2026-10-18 | passed | Dublin Royal Convention Centre, Dublin, Ireland | May 12-14, 2027 |
-| [NAACL 2027](https://2027.naacl.org/) | [**2026-10-12**](https://2027.naacl.org/) | passed | San Francisco, California | June 1 - 5, 2027 |
-| [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) | [**2026-10-08**](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)<br>abstract 2026-10-01 | passed | JW Marriott Hotel, Hanoi, Vietnam | 3–7 May 2027 |
-| [AISTATS 2027](https://aistats.org/aistats2027/) | [**2026-10-06**](https://aistats.org/aistats2027/dates.html)<br>abstract 2026-09-29 | passed | Montréal, Canada | May 3, 2027 - May 6, 2027 |
-| [ICLR 2027](https://iclr.cc/) | [**2026-09-25**](https://iclr.cc/Conferences/2027/Dates)<br>abstract 2026-09-18 | passed | California | April 26-30, 2027 |
-| [ICASSP 2027](https://2027.ieeeicassp.org/) | [**2026-09-23**](https://2027.ieeeicassp.org/important-dates/) | passed | Toronto, Canada | 16-21 May 2027 |
-| [HRI 2027](https://humanrobotinteraction.org/2027/) | [**2026-09-18**](https://humanrobotinteraction.org/2027/)<br>abstract 2026-09-11 | passed | Santa Clara, CA, USA | March 8–12, 2027 |
-| [ICRA 2027](https://2027.ieee-icra.org/) | [**2026-09-16**](https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/) | passed | Coex, Seoul, South Korea | May 24–28, 2027 |
-| [WACV 2027](https://wacv.thecvf.com/) | [**2026-08-28**](https://wacv.thecvf.com/Conferences/2027/Dates)<br>abstract 2026-08-21<br>also 2026-06-26 | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
-| [EACL 2027](https://2027.eacl.org/) | [**2026-08-03**](https://2027.eacl.org/) | passed | Athens, Greece | March 9-14, 2027 |
-| [CoRL 2026](https://www.corl.org/) | [**2026-05-28**](https://www.corl.org/contributions/instruction-for-authors) | passed | Austin, Texas, US | November 9-12, 2026 |
-| [EMNLP 2026](https://2026.emnlp.org/) | [**2026-05-25**](https://2026.emnlp.org/) | passed | Budapest, Hungary | October 24 - 29, 2026 |
-| [NeurIPS 2026](https://neurips.cc/) | [**2026-05-06**](https://neurips.cc/Conferences/2026/Dates)<br>abstract 2026-05-04 | passed | Sydney | Dec 6 - 12 |
-| [ECCV 2026](https://eccv.ecva.net/) | [**2026-03-05**](https://eccv.ecva.net/Conferences/2026/Dates)<br>abstract 2026-02-26 | passed | Malmö, Sweden | September 8 – 12th, 2026 |
+| Conference | Standing | Areas | Abstract | Full paper | Time left | Location | Conference dates |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [ICAPS 2027](https://icaps27.icaps-conference.org/) | ●●●●○ | planning, scheduling | 2026-12-07 | [**2026-12-14**](https://icaps27.icaps-conference.org/) | passed | Columbia, SC, USA | June 27, 2027 to July 2, 2027 |
+| [CVPR 2027](https://cvpr.thecvf.com/) | ●●●●● | computer vision | 2026-11-10 | [**2026-11-16**](https://cvpr.thecvf.com/Conferences/2027/Dates) | passed | Seattle WA | June 20–24, 2027 |
+| [L4DC 2027](https://l4dc.org/) | ●●●○○ | control, learning | — | [**2026-11-13**](https://l4dc.org/) | passed | Stockholm, Sweden | June 16-18, 2027 |
+| [HSCC+ICCPS 2027](https://hscc-iccps2027.taylortjohnson.com/) | ●●●●○ | hybrid systems, cyber-physical systems | 2026-11-05 | [**2026-11-05**](https://hscc-iccps2027.taylortjohnson.com/dates/) | passed | Boulder, Colorado | May 17–20, 2027 |
+| [FAccT 2027](https://facctconference.org/) | ●●●●○ | fairness, AI ethics | 2026-10-27 | [**2026-11-03**](https://facctconference.org/2027/cfp.html) | passed | Hilton Porto Gaia, Vila Nova de Gaia, Portugal | June 21–24, 2027 |
+| [WWW 2027](https://www2027.thewebconf.org/) | ●●●●● | web, data mining | 2026-10-18 | [**2026-10-25**](https://www2027.thewebconf.org/important-dates/) | passed | Dublin Royal Convention Centre, Dublin, Ireland | May 12-14, 2027 |
+| [NAACL 2027](https://2027.naacl.org/) | ●●●●○ | NLP | — | [**2026-10-12**](https://2027.naacl.org/) | passed | San Francisco, California | June 1 - 5, 2027 |
+| [ITW 2027](https://2027.ieee-itw.org/) | ●●●○○ | information theory | — | [**2026-10-11**](https://2027.ieee-itw.org/call-papers) | passed | Munich, Germany | April 05-08, 2027 |
+| [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) | ●●●●○ | multi-agent systems | 2026-10-01 | [**2026-10-08**](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) | passed | JW Marriott Hotel, Hanoi, Vietnam | 3–7 May 2027 |
+| [AISTATS 2027](https://aistats.org/aistats2027/) | ●●●●○ | machine learning, statistics | 2026-09-29 | [**2026-10-06**](https://aistats.org/aistats2027/dates.html) | passed | Montréal, Canada | May 3, 2027 - May 6, 2027 |
+| [ACC 2027](https://acc2027.a2c2.org/) — ACC only | ●●●●○ | control | — | [**2026-10-02**](https://acc2027.a2c2.org/) | passed | Philadelphia, PA, USA | July 7-9, 2027 |
+| [ICLR 2027](https://iclr.cc/) | ●●●●● | machine learning, representation learning | 2026-09-18 | [**2026-09-25**](https://iclr.cc/Conferences/2027/Dates) | passed | Moscone Center, San Francisco CA USA | April 26-30, 2027 |
+| [ICASSP 2027](https://2027.ieeeicassp.org/) | ●●●●○ | signal processing, speech, audio | — | [**2026-09-23**](https://2027.ieeeicassp.org/important-dates/) | passed | Toronto, Canada | 16-21 May 2027 |
+| [HRI 2027](https://humanrobotinteraction.org/2027/) | ●●●●○ | human-robot interaction | 2026-09-11 | [**2026-09-18**](https://humanrobotinteraction.org/2027/) | passed | Santa Clara, CA, USA | March 8–12, 2027 |
+| [ICRA 2027](https://2027.ieee-icra.org/) | ●●●●● | robotics | — | [**2026-09-16**](https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/) | passed | Coex, Seoul, South Korea | May 24–28, 2027 |
+| [ACC 2027](https://acc2027.a2c2.org/) — Joint with L-CSS | ●●●●○ | control | — | [**2026-09-11**](https://acc2027.a2c2.org/) | passed | Philadelphia, PA, USA | July 7-9, 2027 |
+| [WACV 2027](https://wacv.thecvf.com/) — Round 2 | ●●●○○ | computer vision, applications | 2026-08-21 | [**2026-08-28**](https://wacv.thecvf.com/Conferences/2027/Dates) | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
+| [EACL 2027](https://2027.eacl.org/) | ●●●●○ | NLP | — | [**2026-08-03**](https://2027.eacl.org/) | passed | Athens, Greece | March 9-14, 2027 |
+| [INFOCOM 2027](https://infocom2027.ieee-infocom.org/) | ●●●●● | networking, communications | 2026-07-24 | [**2026-07-31**](https://infocom2027.ieee-infocom.org/) | passed | Honolulu, HI, USA | 24 - 27 May 2027 |
+| [KDD 2027](https://kdd2027.kdd.org/) — Research Track, First Cycle | ●●●●● | data mining, applied ML | 2026-07-19 | [**2026-07-26**](https://kdd2027.kdd.org/research-track-call-for-papers/) | passed | San Jose, United States | August 1–5, 2027 |
+| [WACV 2027](https://wacv.thecvf.com/) — Round 1 | ●●●○○ | computer vision, applications | 2026-06-19 | [**2026-06-26**](https://wacv.thecvf.com/Conferences/2027/Dates) | passed | Disney Springs, Buena Vista, FL | Monday, Jan 4 through Friday, Jan 8, 2027 |
+| [Allerton 2026](https://allerton.csl.illinois.edu/) | ●●●○○ | communication, control, computing | — | [**2026-06-15**](https://allerton.csl.illinois.edu/) | passed | Urbana, Illinois | September 15 – September 18, 2026 |
+| [CoRL 2026](https://www.corl.org/) | ●●●●○ | robot learning | — | [**2026-05-28**](https://www.corl.org/contributions/instruction-for-authors) | passed | Austin, Texas, US | November 9-12, 2026 |
+| [EMNLP 2026](https://2026.emnlp.org/) | ●●●●● | NLP | — | [**2026-05-25**](https://2026.emnlp.org/) | passed | Budapest, Hungary | October 24 - 29, 2026 |
+| [NeurIPS 2026](https://neurips.cc/) | ●●●●● | machine learning, deep learning | 2026-05-04 | [**2026-05-06**](https://neurips.cc/Conferences/2026/Dates) | passed | Sydney | Dec 6 - 12 |
+| [ECCV 2026](https://eccv.ecva.net/) | ●●●●● | computer vision | 2026-02-26 | [**2026-03-05**](https://eccv.ecva.net/Conferences/2026/Dates) | passed | Malmö, Sweden | September 8 – 12th, 2026 |
 
 </details>
 
@@ -146,6 +160,17 @@ collected or shown. A confirmed site is then collected by the same adapter as an
   URL; a manual entry wins). AAMAS, CoRL, EACL, HRI, ICAPS, ICRA, L4DC, MICCAI and WWW are added this way.
 - `data/official_sites.json` is generated: do not edit it by hand.
 
+### Standing, areas and submission rounds
+
+`config/series.json` holds, per conference series, a `rating` from 1 to 5 (shown as five dots) and `keywords`
+(research areas). Both are **editorial**: the maintainer's judgement, not read from any official site or directory.
+Edit the file to change them.
+
+Each record in `data/conferences.json` has a `rounds` list, derived from its deadlines: one entry per submission
+round or track (for example the two KDD research-track cycles, or CDC with and without L-CSS), each with its own
+abstract and full-paper deadline. The website and the table above show one entry per round, and the website lists
+only deadlines in the next six months unless "Show later deadlines" is pressed.
+
 ### Adding a directory (Type A) site
 
 1. Create `confdl/discovery/<name>.py` with `discover(config, client) -> DiscoveryResult`. Return only
@@ -194,9 +219,13 @@ Generated on every run: sources and conferences the tracker could not collect, a
 | Conference | Official site | Why | What is needed |
 | --- | --- | --- | --- |
 | aaai-2027 | https://aaai.org/conference/aaai/aaai-27/ | not crawled: robots.txt asks for a 43200s crawl delay, above the 60s limit. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
+| acc-2028 | https://acc2028.a2c2.org/ | official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /ACC Manuscript Submission/ not found on https://acc2028.a2c2.org/ | Usually nothing (deadline not announced yet). If it is announced, update the adapter's label. |
+| ecc-2027 | https://ecc27.euca-ecc.org/ | not crawled: robots.txt is access-restricted (HTTP 403); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
 | emnlp-2027 | https://2027.emnlp.org/ | published without location: not found where the adapter reads them | Update the adapter's location / dates rule for the current page layout. |
+| globecom-2027 | https://globecom2027.ieee-globecom.org/ | not crawled: robots.txt is access-restricted (HTTP 401); treating site as disallowed. robots.txt is never bypassed; this conference needs data entered by other permitted means | Cannot be automated without violating robots.txt; needs a permitted data source or site-owner permission. |
 | icaps-2028 | https://icaps28.icaps-conference.org/ | official pages do not (yet) state a paper deadline in the place this adapter reads: paper deadline label /Paper submission deadline/ not found on https://icaps28.icaps-conference.org/ | Usually nothing (deadline not announced yet). If it is announced, update the adapter's label. |
 | icassp-2028 | https://2028.ieeeicassp.org/ | the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicassp.org/important-dates/) | Nothing — retried automatically on every run until the pages exist. |
+| icip-2028 | https://2028.ieeeicip.org/ | the 2028 dates page is not published yet (HTTP 404 for https://2028.ieeeicip.org/important-dates/) | Nothing — retried automatically on every run until the pages exist. |
 | neurips-2027 | https://neurips.cc/Conferences/FutureMeetings | the 2027 home page is not published yet (HTTP 404 for https://neurips.cc/Conferences/2027) | Nothing — retried automatically on every run until the pages exist. |
 
 <details>
@@ -208,15 +237,22 @@ Generated on every run: sources and conferences the tracker could not collect, a
 | aamas | 2028 | https://warwick.ac.uk/fac/sci/dcs/aamas2028/ | not live yet (HTTP 404 for https://warwick.ac.uk/fac/sci/dcs/aamas2028/) |
 | acl | 2028 | https://2028.aclweb.org/ | not live yet (host does not exist or is unreachable) |
 | aistats | 2028 | https://aistats.org/aistats2028/ | not live yet (HTTP 404 for https://aistats.org/aistats2028/) |
+| allerton | 2027 | https://allerton.csl.illinois.edu/ | reachable, but the page does not identify itself as the 2027 edition |
+| ccta | 2028 | https://ccta2028.ieeecss.org/ | not live yet (host does not exist or is unreachable) |
+| cdc | 2028 | https://cdc2028.ieeecss.org/ | not live yet (host does not exist or is unreachable) |
 | colt | 2028 | https://learningtheory.org/colt2028/ | not live yet (HTTP 404 for https://learningtheory.org/colt2028/) |
 | corl | 2027 | https://www.corl.org/ | reachable, but the page does not identify itself as the 2027 edition |
 | cvpr | 2028 | https://cvpr.thecvf.com/Conferences/2028 | not live yet (HTTP 404 for https://cvpr.thecvf.com/Conferences/2028) |
 | eacl | 2028 | https://2028.eacl.org/ | not live yet (host does not exist or is unreachable) |
 | ecai | 2028 | https://ecai2028.org/ | not live yet (host does not exist or is unreachable) |
+| ecc | 2028 | https://ecc28.euca-ecc.org/ | not live yet (host does not exist or is unreachable) |
 | eccv | 2028 | https://eccv.ecva.net/Conferences/2028 | not live yet (HTTP 404 for https://eccv.ecva.net/Conferences/2028) |
 | emnlp | 2028 | https://2028.emnlp.org/ | not live yet (host does not exist or is unreachable) |
+| eusipco | 2028 | https://eusipco2028.de/ | not live yet (host does not exist or is unreachable) |
 | facct | 2028 | https://facctconference.org/ | reachable, but the page does not identify itself as the 2028 edition |
+| globecom | 2028 | https://globecom2028.ieee-globecom.org/ | not live yet (host does not exist or is unreachable) |
 | hri | 2028 | https://humanrobotinteraction.org/2028/ | not live yet (HTTP 404 for https://humanrobotinteraction.org/2028/) |
+| hscc | 2028 | https://hscc-iccps2028.taylortjohnson.com/ | reachable, but the page does not identify itself as the 2028 edition |
 | iccv | 2029 | https://iccv.thecvf.com/Conferences/2029 | not live yet (HTTP 404 for https://iccv.thecvf.com/Conferences/2029) |
 | iclr | 2028 | https://iclr.cc/Conferences/2028 | not live yet (HTTP 404 for https://iclr.cc/Conferences/2028) |
 | icme | 2028 | https://2028.ieeeicme.org/ | not live yet (host does not exist or is unreachable) |
@@ -224,7 +260,10 @@ Generated on every run: sources and conferences the tracker could not collect, a
 | icra | 2028 | https://2028.ieee-icra.org/ | not live yet (host does not exist or is unreachable) |
 | ijcai | 2028 | https://2028.ijcai.org/ | not live yet (host does not exist or is unreachable) |
 | ijcnn | 2028 | https://ijcnn.org/2028 | not live yet (HTTP 404 for https://ijcnn.org/2028) |
+| infocom | 2028 | https://infocom2028.ieee-infocom.org/ | not live yet (host does not exist or is unreachable) |
 | interspeech | 2028 | https://interspeech2028.org/ | not live yet (host does not exist or is unreachable) |
+| isit | 2028 | https://2028.ieee-isit.org/ | not live yet (host does not exist or is unreachable) |
+| itw | 2028 | https://2028.ieee-itw.org/ | not live yet (host does not exist or is unreachable) |
 | kdd | 2028 | https://kdd2028.kdd.org/ | not live yet (host does not exist or is unreachable) |
 | l4dc | 2028 | https://l4dc.org/ | reachable, but the page does not identify itself as the 2028 edition |
 | miccai | 2028 | https://conferences.miccai.org/2028/en/ | not live yet (HTTP 404 for https://conferences.miccai.org/2028/en/) |

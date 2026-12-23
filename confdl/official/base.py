@@ -100,9 +100,10 @@ class Deadline:
     date_text: str       # the exact text the date was parsed from
     evidence: list[Evidence]
     default_year: int | None = None
+    track: str = ""      # submission round / track this deadline belongs to ("" = the only one)
 
     def as_dict(self):
-        return {"kind": self.kind, "label": self.label, "date": self.date.isoformat(),
+        return {"kind": self.kind, "track": self.track, "label": self.label, "date": self.date.isoformat(),
                 "date_text": self.date_text, "evidence": [e.as_dict() for e in self.evidence]}
 
 
@@ -134,7 +135,7 @@ class Extraction:
 
     def deadline(self, kind: str, doc: Doc, label_at: int, date_at: tuple[int, ...] | int,
                  default_year: int | None = None, extra: Evidence | None = None,
-                 label: str | None = None, span_from: int | None = None) -> bool:
+                 label: str | None = None, span_from: int | None = None, track: str = "") -> bool:
         """Record a deadline whose label is line ``label_at`` and whose date is written
         on line(s) ``date_at``.  The evidence is the contiguous run of lines covering both."""
         idx = (date_at,) if isinstance(date_at, int) else tuple(date_at)
@@ -150,7 +151,7 @@ class Extraction:
         if span_from is not None:
             lo = min(lo, span_from)
         ev = [Evidence(doc.url, doc.quote(lo, hi))] + ([extra] if extra else [])
-        self.deadlines.append(Deadline(kind, label or doc.lines[label_at], date, date_text, ev, default_year))
+        self.deadlines.append(Deadline(kind, label or doc.lines[label_at], date, date_text, ev, default_year, track))
         self.dates_url = self.dates_url or doc.url
         return True
 

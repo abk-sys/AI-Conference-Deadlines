@@ -16,6 +16,7 @@ from confdl.pipeline import collect_site, run, verify
 from confdl.rollover import bump_year, probe
 
 D = dt.date
+from confdl.pipeline import rounds as pipeline_rounds  # noqa: E402
 EXPECTED = json.loads((ROOT / "tests/expected.json").read_text(encoding="utf-8"))
 TODAY = D(2026, 12, 18)
 
@@ -316,17 +317,33 @@ class Pipeline(unittest.TestCase):
         much_later = run(self.CONFIG, first["sites"], first["records"], c, TODAY + dt.timedelta(days=40))
         self.assertEqual(much_later["records"], [])
 
+    def test_each_submission_round_is_its_own_entry(self):
+        docs = fixture_docs("kdd-2027")
+        ext = ADAPTERS["kdd"].run(docs, 2027)
+        got = pipeline_rounds([d.as_dict() for d in ext.deadlines])
+        self.assertEqual([(r["track"], r["abstract_deadline"], r["deadline"]) for r in got],
+                         [("Research Track, First Cycle", "2026-07-19", "2026-07-26"),
+                          ("Research Track, Second Cycle", "2027-01-18", "2027-01-25")])
+        one = pipeline_rounds([d.as_dict() for d in ADAPTERS["icml"].run(fixture_docs("icml-2027"), 2027).deadlines])
+        self.assertEqual([(r["track"], r["abstract_deadline"], r["deadline"]) for r in one],
+                         [("", "2027-01-14", "2027-01-22")])
+
+    def test_numeric_dates_are_read_only_when_unambiguous(self):
+        self.assertEqual(parse_date("Deadline: 06/15/26"), dt.date(2026, 6, 15))
+        self.assertIsNone(parse_date("Deadline: 05/06/26"))
+        self.assertEqual(parse_range("August 30 – September 3, 2027"), (dt.date(2027, 8, 30), dt.date(2027, 9, 3)))
+
     def test_rendering(self):
         out = run(self.CONFIG, [], [], self.client(), TODAY)
         now = dt.datetime(2026, 12, 18, 6, 0, tzinfo=dt.timezone.utc)
         table = render.readme_table(out["records"], now)
         self.assertIn("[ICML 2027](https://icml.cc/)", table)
-        self.assertIn("[**2027-01-22**](https://icml.cc/Conferences/2027/Dates)", table)
+        self.assertIn("| 2027-01-14 | [**2027-01-22**](https://icml.cc/Conferences/2027/Dates)", table)
         self.assertNotIn("Evidence", table)
         todo = render.readme_todo(out["todos"], out["rollover"])
         self.assertIn("aaai-2027", todo)
         self.assertIn("robots.txt", todo)
-        self.assertTrue(render.to_csv(out["records"]).startswith("id,name,deadline"))
+        self.assertTrue(render.to_csv(out["records"]).startswith("id,name,track,abstract_deadline,deadline"))
         text = render.replace_block("a\n<!-- TODO:START -->\nold\n<!-- TODO:END -->\nz", render.TODO, "new")
         self.assertEqual(text, "a\n<!-- TODO:START -->\n\nnew\n\n<!-- TODO:END -->\nz")
 

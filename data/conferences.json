@@ -1,7 +1,346 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T18:23:15Z",
-  "note": "All facts are read from official conference pages; see each record's evidence.",
+  "generated_at": "2026-12-23T00:57:29Z",
+  "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
+  "series": {
+    "aaai": {
+      "name": "AAAI",
+      "rating": 5,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    "aamas": {
+      "name": "AAMAS",
+      "rating": 4,
+      "keywords": [
+        "multi-agent systems"
+      ]
+    },
+    "acc": {
+      "name": "ACC",
+      "rating": 4,
+      "keywords": [
+        "control"
+      ]
+    },
+    "acl": {
+      "name": "ACL",
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "aistats": {
+      "name": "AISTATS",
+      "rating": 4,
+      "keywords": [
+        "machine learning",
+        "statistics"
+      ]
+    },
+    "allerton": {
+      "name": "Allerton",
+      "rating": 3,
+      "keywords": [
+        "communication",
+        "control",
+        "computing"
+      ]
+    },
+    "ccta": {
+      "name": "CCTA",
+      "rating": 2,
+      "keywords": [
+        "control",
+        "applications"
+      ]
+    },
+    "cdc": {
+      "name": "CDC",
+      "rating": 5,
+      "keywords": [
+        "control",
+        "decision",
+        "optimization"
+      ]
+    },
+    "colt": {
+      "name": "COLT",
+      "rating": 5,
+      "keywords": [
+        "learning theory"
+      ]
+    },
+    "corl": {
+      "name": "CoRL",
+      "rating": 4,
+      "keywords": [
+        "robot learning"
+      ]
+    },
+    "cvpr": {
+      "name": "CVPR",
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    "eacl": {
+      "name": "EACL",
+      "rating": 4,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "ecai": {
+      "name": "ECAI",
+      "rating": 3,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    "ecc": {
+      "name": "ECC",
+      "rating": 3,
+      "keywords": [
+        "control"
+      ]
+    },
+    "eccv": {
+      "name": "ECCV",
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    "emnlp": {
+      "name": "EMNLP",
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "eusipco": {
+      "name": "EUSIPCO",
+      "rating": 3,
+      "keywords": [
+        "signal processing"
+      ]
+    },
+    "facct": {
+      "name": "FAccT",
+      "rating": 4,
+      "keywords": [
+        "fairness",
+        "AI ethics"
+      ]
+    },
+    "globecom": {
+      "name": "GLOBECOM",
+      "rating": 3,
+      "keywords": [
+        "communications"
+      ]
+    },
+    "hri": {
+      "name": "HRI",
+      "rating": 4,
+      "keywords": [
+        "human-robot interaction"
+      ]
+    },
+    "hscc": {
+      "name": "HSCC+ICCPS",
+      "rating": 4,
+      "keywords": [
+        "hybrid systems",
+        "cyber-physical systems"
+      ]
+    },
+    "icaps": {
+      "name": "ICAPS",
+      "rating": 4,
+      "keywords": [
+        "planning",
+        "scheduling"
+      ]
+    },
+    "icassp": {
+      "name": "ICASSP",
+      "rating": 4,
+      "keywords": [
+        "signal processing",
+        "speech",
+        "audio"
+      ]
+    },
+    "iccv": {
+      "name": "ICCV",
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    "icip": {
+      "name": "ICIP",
+      "rating": 3,
+      "keywords": [
+        "image processing",
+        "signal processing"
+      ]
+    },
+    "iclr": {
+      "name": "ICLR",
+      "rating": 5,
+      "keywords": [
+        "machine learning",
+        "representation learning"
+      ]
+    },
+    "icme": {
+      "name": "ICME",
+      "rating": 3,
+      "keywords": [
+        "multimedia"
+      ]
+    },
+    "icml": {
+      "name": "ICML",
+      "rating": 5,
+      "keywords": [
+        "machine learning"
+      ]
+    },
+    "icra": {
+      "name": "ICRA",
+      "rating": 5,
+      "keywords": [
+        "robotics"
+      ]
+    },
+    "ijcai": {
+      "name": "IJCAI",
+      "rating": 5,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    "ijcnn": {
+      "name": "IJCNN",
+      "rating": 3,
+      "keywords": [
+        "neural networks"
+      ]
+    },
+    "infocom": {
+      "name": "INFOCOM",
+      "rating": 5,
+      "keywords": [
+        "networking",
+        "communications"
+      ]
+    },
+    "interspeech": {
+      "name": "Interspeech",
+      "rating": 4,
+      "keywords": [
+        "speech",
+        "audio"
+      ]
+    },
+    "isit": {
+      "name": "ISIT",
+      "rating": 5,
+      "keywords": [
+        "information theory",
+        "coding"
+      ]
+    },
+    "itw": {
+      "name": "ITW",
+      "rating": 3,
+      "keywords": [
+        "information theory"
+      ]
+    },
+    "kdd": {
+      "name": "KDD",
+      "rating": 5,
+      "keywords": [
+        "data mining",
+        "applied ML"
+      ]
+    },
+    "l4dc": {
+      "name": "L4DC",
+      "rating": 3,
+      "keywords": [
+        "control",
+        "learning"
+      ]
+    },
+    "miccai": {
+      "name": "MICCAI",
+      "rating": 4,
+      "keywords": [
+        "medical imaging"
+      ]
+    },
+    "naacl": {
+      "name": "NAACL",
+      "rating": 4,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "neurips": {
+      "name": "NeurIPS",
+      "rating": 5,
+      "keywords": [
+        "machine learning",
+        "deep learning"
+      ]
+    },
+    "rss": {
+      "name": "RSS",
+      "rating": 5,
+      "keywords": [
+        "robotics"
+      ]
+    },
+    "sigir": {
+      "name": "SIGIR",
+      "rating": 5,
+      "keywords": [
+        "information retrieval"
+      ]
+    },
+    "uai": {
+      "name": "UAI",
+      "rating": 4,
+      "keywords": [
+        "probabilistic ML",
+        "causality"
+      ]
+    },
+    "wacv": {
+      "name": "WACV",
+      "rating": 3,
+      "keywords": [
+        "computer vision",
+        "applications"
+      ]
+    },
+    "www": {
+      "name": "The Web Conference",
+      "rating": 5,
+      "keywords": [
+        "web",
+        "data mining"
+      ]
+    }
+  },
   "conferences": [
     {
       "id": "eccv-2026",
@@ -16,6 +355,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Paper registration deadline",
           "date": "2026-02-26",
           "date_text": "Feb 26 '26 10:00 PM UTC",
@@ -28,6 +368,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Main Conference Submission Deadline",
           "date": "2026-03-05",
           "date_text": "Mar 05 '26 10:00 PM UTC",
@@ -37,6 +378,15 @@
               "quote": "Main Conference Submission Deadline Mar 05 '26 10:00 PM UTC"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-02-26",
+          "abstract_label": "Paper registration deadline",
+          "deadline": "2026-03-05",
+          "deadline_label": "Main Conference Submission Deadline"
         }
       ],
       "location": "Malmö, Sweden",
@@ -66,8 +416,12 @@
         "https://eccv.ecva.net/Conferences/2026/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
     },
     {
       "id": "neurips-2026",
@@ -82,6 +436,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Paper Abstract Submission Deadline",
           "date": "2026-05-04",
           "date_text": "May 04 '26 (Anywhere on Earth)",
@@ -94,6 +449,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Full Paper Submission Deadline",
           "date": "2026-05-06",
           "date_text": "May 06 '26 (Anywhere on Earth)",
@@ -103,6 +459,15 @@
               "quote": "Full Paper Submission Deadline May 06 '26 (Anywhere on Earth)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-05-04",
+          "abstract_label": "Paper Abstract Submission Deadline",
+          "deadline": "2026-05-06",
+          "deadline_label": "Full Paper Submission Deadline"
         }
       ],
       "location": "Sydney",
@@ -132,8 +497,13 @@
         "https://neurips.cc/Conferences/2026/Dates"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "machine learning",
+        "deep learning"
+      ]
     },
     {
       "id": "emnlp-2026",
@@ -148,6 +518,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "ARR submission deadline (long & short papers)",
           "date": "2026-05-25",
           "date_text": "May 25, 2026",
@@ -157,6 +528,15 @@
               "quote": "ARR submission deadline (long & short papers) May 25, 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-05-25",
+          "deadline_label": "ARR submission deadline (long & short papers)"
         }
       ],
       "location": "Budapest, Hungary",
@@ -185,8 +565,12 @@
         "https://2026.emnlp.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
     },
     {
       "id": "corl-2026",
@@ -201,6 +585,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline",
           "date": "2026-05-28",
           "date_text": "Thursday (5/28) EOD",
@@ -214,6 +599,15 @@
               "quote": "CoRL 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-05-28",
+          "deadline_label": "Paper submission deadline"
         }
       ],
       "location": "Austin, Texas, US",
@@ -243,8 +637,162 @@
         "https://www.corl.org/contributions/instruction-for-authors"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "robot learning"
+      ]
+    },
+    {
+      "id": "allerton-2026",
+      "series": "allerton",
+      "year": 2026,
+      "name": "Allerton 2026",
+      "website": "https://allerton.csl.illinois.edu/",
+      "dates_url": "https://allerton.csl.illinois.edu/",
+      "deadline": "2026-06-15",
+      "deadline_label": "Paper Submission Deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper Submission Deadline",
+          "date": "2026-06-15",
+          "date_text": "Deadline: 06/15/26",
+          "evidence": [
+            {
+              "url": "https://allerton.csl.illinois.edu/",
+              "quote": "Key Information: P aper Submission Opens: 05/01/26 Deadline: 06/15/26"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-06-15",
+          "deadline_label": "Paper Submission Deadline"
+        }
+      ],
+      "location": "Urbana, Illinois",
+      "conference_dates": "September 15 – September 18, 2026",
+      "conference_start": "2026-09-15",
+      "conference_end": "2026-09-18",
+      "evidence": {
+        "edition": {
+          "url": "https://allerton.csl.illinois.edu/",
+          "quote": "The 2026 conference will be held at the"
+        },
+        "location": [
+          {
+            "url": "https://allerton.csl.illinois.edu/",
+            "quote": "Allerton Conference | September 15-19, 2026 at Urbana, Illinois | September 15 -18, 2026 | Illinois"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://allerton.csl.illinois.edu/",
+            "quote": "The 62nd Allerton Conference on Communication, Control, and Computing will be held September 15 – September 18, 2026"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://allerton.csl.illinois.edu/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "communication",
+        "control",
+        "computing"
+      ]
+    },
+    {
+      "id": "infocom-2027",
+      "series": "infocom",
+      "year": 2027,
+      "name": "INFOCOM 2027",
+      "website": "https://infocom2027.ieee-infocom.org/",
+      "dates_url": "https://infocom2027.ieee-infocom.org/",
+      "deadline": "2026-07-31",
+      "deadline_label": "Paper Submission Deadline",
+      "abstract_deadline": "2026-07-24",
+      "deadlines": [
+        {
+          "kind": "abstract",
+          "track": "",
+          "label": "Abstract Submission Deadline",
+          "date": "2026-07-24",
+          "date_text": "24 Jul 2026",
+          "evidence": [
+            {
+              "url": "https://infocom2027.ieee-infocom.org/",
+              "quote": "24 Jul 2026 Abstract Submission Deadline"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper Submission Deadline",
+          "date": "2026-07-31",
+          "date_text": "31 Jul 2026",
+          "evidence": [
+            {
+              "url": "https://infocom2027.ieee-infocom.org/",
+              "quote": "31 Jul 2026 Paper Submission Deadline"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-07-24",
+          "abstract_label": "Abstract Submission Deadline",
+          "deadline": "2026-07-31",
+          "deadline_label": "Paper Submission Deadline"
+        }
+      ],
+      "location": "Honolulu, HI, USA",
+      "conference_dates": "24 - 27 May 2027",
+      "conference_start": "2027-05-24",
+      "conference_end": "2027-05-27",
+      "evidence": {
+        "edition": {
+          "url": "https://infocom2027.ieee-infocom.org/",
+          "quote": "IEEE INFOCOM 2027"
+        },
+        "location": [
+          {
+            "url": "https://infocom2027.ieee-infocom.org/",
+            "quote": "IEEE INFOCOM 2027 Honolulu, HI, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://infocom2027.ieee-infocom.org/",
+            "quote": "IEEE INFOCOM 2027 Honolulu, HI, USA 24 - 27 May 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://infocom2027.ieee-infocom.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "networking",
+        "communications"
+      ]
     },
     {
       "id": "eacl-2027",
@@ -259,6 +807,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "ARR submission deadline (long & short papers):",
           "date": "2026-08-03",
           "date_text": "August 3, 2026",
@@ -268,6 +817,15 @@
               "quote": "ARR submission deadline (long & short papers): August 3, 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-08-03",
+          "deadline_label": "ARR submission deadline (long & short papers):"
         }
       ],
       "location": "Athens, Greece",
@@ -296,8 +854,12 @@
         "https://2027.eacl.org/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "NLP"
+      ]
     },
     {
       "id": "wacv-2027",
@@ -312,6 +874,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "Round 1",
           "label": "Round 1 Paper Registration Deadline",
           "date": "2026-06-19",
           "date_text": "Jun 19 '26 (Anywhere on Earth)",
@@ -324,6 +887,7 @@
         },
         {
           "kind": "paper",
+          "track": "Round 1",
           "label": "Round 1 Paper Submission Deadline",
           "date": "2026-06-26",
           "date_text": "Jun 26 '26 (Anywhere on Earth)",
@@ -336,6 +900,7 @@
         },
         {
           "kind": "abstract",
+          "track": "Round 2",
           "label": "Round 2 New Paper Registration",
           "date": "2026-08-21",
           "date_text": "Aug 21 '26 (Anywhere on Earth)",
@@ -348,6 +913,7 @@
         },
         {
           "kind": "paper",
+          "track": "Round 2",
           "label": "Round 2 Paper Submissions",
           "date": "2026-08-28",
           "date_text": "Aug 28 '26 (Anywhere on Earth)",
@@ -357,6 +923,22 @@
               "quote": "Round 2 Paper Submissions Aug 28 '26 (Anywhere on Earth)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "Round 1",
+          "abstract_deadline": "2026-06-19",
+          "abstract_label": "Round 1 Paper Registration Deadline",
+          "deadline": "2026-06-26",
+          "deadline_label": "Round 1 Paper Submission Deadline"
+        },
+        {
+          "track": "Round 2",
+          "abstract_deadline": "2026-08-21",
+          "abstract_label": "Round 2 New Paper Registration",
+          "deadline": "2026-08-28",
+          "deadline_label": "Round 2 Paper Submissions"
         }
       ],
       "location": "Disney Springs, Buena Vista, FL",
@@ -386,8 +968,13 @@
         "https://wacv.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "computer vision",
+        "applications"
+      ]
     },
     {
       "id": "icra-2027",
@@ -402,6 +989,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline:",
           "date": "2026-09-16",
           "date_text": "September 16, 2026 (23:59 PST)",
@@ -411,6 +999,15 @@
               "quote": "Paper submission deadline: September 16, 2026 (23:59 PST)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-09-16",
+          "deadline_label": "Paper submission deadline:"
         }
       ],
       "location": "Coex, Seoul, South Korea",
@@ -440,8 +1037,12 @@
         "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "robotics"
+      ]
     },
     {
       "id": "hri-2027",
@@ -456,6 +1057,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract Submission Deadline",
           "date": "2026-09-11",
           "date_text": "September 11, 2026",
@@ -468,6 +1070,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Submission Deadline",
           "date": "2026-09-18",
           "date_text": "September 18, 2026",
@@ -477,6 +1080,15 @@
               "quote": "Submission Deadline September 18, 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-09-11",
+          "abstract_label": "Abstract Submission Deadline",
+          "deadline": "2026-09-18",
+          "deadline_label": "Submission Deadline"
         }
       ],
       "location": "Santa Clara, CA, USA",
@@ -505,8 +1117,12 @@
         "https://humanrobotinteraction.org/2027/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "human-robot interaction"
+      ]
     },
     {
       "id": "icassp-2027",
@@ -521,6 +1137,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Full Paper Submission Deadline",
           "date": "2026-09-23",
           "date_text": "23 Sep 2026",
@@ -530,6 +1147,15 @@
               "quote": "23 Sep 2026 schedule 10:16 am Full Paper Submission Deadline"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-09-23",
+          "deadline_label": "Full Paper Submission Deadline"
         }
       ],
       "location": "Toronto, Canada",
@@ -559,8 +1185,14 @@
         "https://2027.ieeeicassp.org/important-dates/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "signal processing",
+        "speech",
+        "audio"
+      ]
     },
     {
       "id": "iclr-2027",
@@ -575,6 +1207,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract Deadline",
           "date": "2026-09-18",
           "date_text": "Sep 18 '26 (Anywhere on Earth)",
@@ -587,6 +1220,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper Deadline",
           "date": "2026-09-25",
           "date_text": "Sep 25 '26 (Anywhere on Earth)",
@@ -598,7 +1232,16 @@
           ]
         }
       ],
-      "location": "California",
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-09-18",
+          "abstract_label": "Abstract Deadline",
+          "deadline": "2026-09-25",
+          "deadline_label": "Paper Deadline"
+        }
+      ],
+      "location": "Moscone Center, San Francisco CA USA",
       "conference_dates": "April 26-30, 2027",
       "conference_start": "2027-04-26",
       "conference_end": "2027-04-30",
@@ -610,13 +1253,13 @@
         "location": [
           {
             "url": "https://iclr.cc/Conferences/2027",
-            "quote": "ICLR 2027 The Fifteenth International Conference on Learning Representations California"
+            "quote": "ICLR 2027 The Fifteenth International Conference on Learning Representations Moscone Center, San Francisco CA USA"
           }
         ],
         "conference_dates": [
           {
             "url": "https://iclr.cc/Conferences/2027",
-            "quote": "ICLR 2027 The Fifteenth International Conference on Learning Representations California April 26-30, 2027"
+            "quote": "ICLR 2027 The Fifteenth International Conference on Learning Representations Moscone Center, San Francisco CA USA April 26-30, 2027"
           }
         ]
       },
@@ -625,8 +1268,100 @@
         "https://iclr.cc/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "machine learning",
+        "representation learning"
+      ]
+    },
+    {
+      "id": "acc-2027",
+      "series": "acc",
+      "year": 2027,
+      "name": "ACC 2027",
+      "website": "https://acc2027.a2c2.org/",
+      "dates_url": "https://acc2027.a2c2.org/",
+      "deadline": "2026-10-02",
+      "deadline_label": "ACC Manuscript Submission",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "Joint with L-CSS",
+          "label": "Joint ACC + L-CSS Manuscript Submission",
+          "date": "2026-09-11",
+          "date_text": "September 11, 2026",
+          "evidence": [
+            {
+              "url": "https://acc2027.a2c2.org/",
+              "quote": "September 11, 2026 Joint ACC + L-CSS Manuscript Submission"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "track": "ACC only",
+          "label": "ACC Manuscript Submission",
+          "date": "2026-10-02",
+          "date_text": "October 2, 2026",
+          "evidence": [
+            {
+              "url": "https://acc2027.a2c2.org/",
+              "quote": "October 2, 2026 ACC Manuscript Submission"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "Joint with L-CSS",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-09-11",
+          "deadline_label": "Joint ACC + L-CSS Manuscript Submission"
+        },
+        {
+          "track": "ACC only",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-10-02",
+          "deadline_label": "ACC Manuscript Submission"
+        }
+      ],
+      "location": "Philadelphia, PA, USA",
+      "conference_dates": "July 7-9, 2027",
+      "conference_start": "2027-07-07",
+      "conference_end": "2027-07-09",
+      "evidence": {
+        "edition": {
+          "url": "https://acc2027.a2c2.org/",
+          "quote": "ACC 2027"
+        },
+        "location": [
+          {
+            "url": "https://acc2027.a2c2.org/",
+            "quote": "American Control Conference July 7-9, 2027, Philadelphia, PA, USA"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://acc2027.a2c2.org/",
+            "quote": "American Control Conference July 7-9, 2027, Philadelphia, PA, USA"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://acc2027.a2c2.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "control"
+      ]
     },
     {
       "id": "aistats-2027",
@@ -641,6 +1376,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract submission deadline:",
           "date": "2026-09-29",
           "date_text": "September 29, 2026",
@@ -653,6 +1389,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline:",
           "date": "2026-10-06",
           "date_text": "October 6, 2026",
@@ -662,6 +1399,15 @@
               "quote": "Paper submission deadline: October 6, 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-09-29",
+          "abstract_label": "Abstract submission deadline:",
+          "deadline": "2026-10-06",
+          "deadline_label": "Paper submission deadline:"
         }
       ],
       "location": "Montréal, Canada",
@@ -691,8 +1437,13 @@
         "https://aistats.org/aistats2027/dates.html"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "machine learning",
+        "statistics"
+      ]
     },
     {
       "id": "aamas-2027",
@@ -707,6 +1458,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract Deadline:",
           "date": "2026-10-01",
           "date_text": "1 Oct 2026",
@@ -719,6 +1471,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper Deadline:",
           "date": "2026-10-08",
           "date_text": "8 Oct 2026",
@@ -728,6 +1481,15 @@
               "quote": "Paper Deadline: 8 Oct 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-10-01",
+          "abstract_label": "Abstract Deadline:",
+          "deadline": "2026-10-08",
+          "deadline_label": "Paper Deadline:"
         }
       ],
       "location": "JW Marriott Hotel, Hanoi, Vietnam",
@@ -756,8 +1518,80 @@
         "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "multi-agent systems"
+      ]
+    },
+    {
+      "id": "itw-2027",
+      "series": "itw",
+      "year": 2027,
+      "name": "ITW 2027",
+      "website": "https://2027.ieee-itw.org/",
+      "dates_url": "https://2027.ieee-itw.org/call-papers",
+      "deadline": "2026-10-11",
+      "deadline_label": "Paper submission deadline:",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper submission deadline:",
+          "date": "2026-10-11",
+          "date_text": "October 11, 2026",
+          "evidence": [
+            {
+              "url": "https://2027.ieee-itw.org/call-papers",
+              "quote": "Paper submission deadline: October 11, 2026"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-10-11",
+          "deadline_label": "Paper submission deadline:"
+        }
+      ],
+      "location": "Munich, Germany",
+      "conference_dates": "April 05-08, 2027",
+      "conference_start": "2027-04-05",
+      "conference_end": "2027-04-08",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieee-itw.org/",
+          "quote": "Welcome to the 2027 IEEE Information Theory Workshop (IEEE ITW’27). The ITW’27 will be held in Munich, Germany between April 05-08, 2027."
+        },
+        "location": [
+          {
+            "url": "https://2027.ieee-itw.org/",
+            "quote": "Welcome to the 2027 IEEE Information Theory Workshop (IEEE ITW’27). The ITW’27 will be held in Munich, Germany between April 05-08, 2027."
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieee-itw.org/",
+            "quote": "Welcome to the 2027 IEEE Information Theory Workshop (IEEE ITW’27). The ITW’27 will be held in Munich, Germany between April 05-08, 2027."
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieee-itw.org/",
+        "https://2027.ieee-itw.org/call-papers"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "information theory"
+      ]
     },
     {
       "id": "naacl-2027",
@@ -772,6 +1606,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Main submission deadline (ARR)",
           "date": "2026-10-12",
           "date_text": "October 12, 2026",
@@ -781,6 +1616,15 @@
               "quote": "Main submission deadline (ARR) October 12, 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-10-12",
+          "deadline_label": "Main submission deadline (ARR)"
         }
       ],
       "location": "San Francisco, California",
@@ -809,8 +1653,12 @@
         "https://2027.naacl.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "NLP"
+      ]
     },
     {
       "id": "www-2027",
@@ -825,6 +1673,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract Submission",
           "date": "2026-10-18",
           "date_text": "18 October 2026",
@@ -837,6 +1686,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper Submission",
           "date": "2026-10-25",
           "date_text": "25 October 2026",
@@ -846,6 +1696,15 @@
               "quote": "Paper Submission 25 October 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-10-18",
+          "abstract_label": "Abstract Submission",
+          "deadline": "2026-10-25",
+          "deadline_label": "Paper Submission"
         }
       ],
       "location": "Dublin Royal Convention Centre, Dublin, Ireland",
@@ -875,8 +1734,13 @@
         "https://www2027.thewebconf.org/important-dates/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "web",
+        "data mining"
+      ]
     },
     {
       "id": "facct-2027",
@@ -891,6 +1755,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract submission deadline:",
           "date": "2026-10-27",
           "date_text": "October 27, 2026",
@@ -903,6 +1768,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline:",
           "date": "2026-11-03",
           "date_text": "November 3, 2026",
@@ -912,6 +1778,15 @@
               "quote": "Paper submission deadline: November 3, 2026"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-10-27",
+          "abstract_label": "Abstract submission deadline:",
+          "deadline": "2026-11-03",
+          "deadline_label": "Paper submission deadline:"
         }
       ],
       "location": "Hilton Porto Gaia, Vila Nova de Gaia, Portugal",
@@ -941,8 +1816,95 @@
         "https://facctconference.org/2027/cfp.html"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "fairness",
+        "AI ethics"
+      ]
+    },
+    {
+      "id": "hscc-2027",
+      "series": "hscc",
+      "year": 2027,
+      "name": "HSCC+ICCPS 2027",
+      "website": "https://hscc-iccps2027.taylortjohnson.com/",
+      "dates_url": "https://hscc-iccps2027.taylortjohnson.com/dates/",
+      "deadline": "2026-11-05",
+      "deadline_label": "Paper submission deadline",
+      "abstract_deadline": "2026-11-05",
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper submission deadline",
+          "date": "2026-11-05",
+          "date_text": "November 5, 2026",
+          "evidence": [
+            {
+              "url": "https://hscc-iccps2027.taylortjohnson.com/dates/",
+              "quote": "Paper submission deadline November 5, 2026"
+            }
+          ]
+        },
+        {
+          "kind": "abstract",
+          "track": "",
+          "label": "Abstract registration deadline",
+          "date": "2026-11-05",
+          "date_text": "November 5, 2026",
+          "evidence": [
+            {
+              "url": "https://hscc-iccps2027.taylortjohnson.com/dates/",
+              "quote": "Abstract registration deadline October 29, 2026 replaced by November 5, 2026"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-11-05",
+          "abstract_label": "Abstract registration deadline",
+          "deadline": "2026-11-05",
+          "deadline_label": "Paper submission deadline"
+        }
+      ],
+      "location": "Boulder, Colorado",
+      "conference_dates": "May 17–20, 2027",
+      "conference_start": "2027-05-17",
+      "conference_end": "2027-05-20",
+      "evidence": {
+        "edition": {
+          "url": "https://hscc-iccps2027.taylortjohnson.com/",
+          "quote": "HSCC+ICCPS 2027"
+        },
+        "location": [
+          {
+            "url": "https://hscc-iccps2027.taylortjohnson.com/",
+            "quote": "Conference May 17–20, 2027 Boulder, Colorado"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://hscc-iccps2027.taylortjohnson.com/",
+            "quote": "Conference May 17–20, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://hscc-iccps2027.taylortjohnson.com/",
+        "https://hscc-iccps2027.taylortjohnson.com/dates/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "hybrid systems",
+        "cyber-physical systems"
+      ]
     },
     {
       "id": "l4dc-2027",
@@ -957,6 +1919,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission",
           "date": "2026-11-13",
           "date_text": "Paper submission: Nov 13, 2026 (FIRM!!)",
@@ -966,6 +1929,15 @@
               "quote": "Paper submission: Nov 13, 2026 (FIRM!!)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2026-11-13",
+          "deadline_label": "Paper submission"
         }
       ],
       "location": "Stockholm, Sweden",
@@ -994,8 +1966,13 @@
         "https://l4dc.org/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "control",
+        "learning"
+      ]
     },
     {
       "id": "cvpr-2027",
@@ -1010,6 +1987,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Paper Registration Deadline",
           "date": "2026-11-10",
           "date_text": "Nov 10 '26 (Anywhere on Earth)",
@@ -1022,6 +2000,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Submission Deadline",
           "date": "2026-11-16",
           "date_text": "Nov 16 '26 (Anywhere on Earth)",
@@ -1031,6 +2010,15 @@
               "quote": "Submission Deadline Nov 16 '26 (Anywhere on Earth)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-11-10",
+          "abstract_label": "Paper Registration Deadline",
+          "deadline": "2026-11-16",
+          "deadline_label": "Submission Deadline"
         }
       ],
       "location": "Seattle WA",
@@ -1060,8 +2048,12 @@
         "https://cvpr.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
     },
     {
       "id": "icaps-2027",
@@ -1076,6 +2068,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract submission deadline",
           "date": "2026-12-07",
           "date_text": "Dec 7, 2026",
@@ -1088,6 +2081,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline",
           "date": "2026-12-14",
           "date_text": "Dec 14, 2026",
@@ -1097,6 +2091,15 @@
               "quote": "Dec 14, 2026 Paper submission deadline"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-12-07",
+          "abstract_label": "Abstract submission deadline",
+          "deadline": "2026-12-14",
+          "deadline_label": "Paper submission deadline"
         }
       ],
       "location": "Columbia, SC, USA",
@@ -1125,8 +2128,13 @@
         "https://icaps27.icaps-conference.org/"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "planning",
+        "scheduling"
+      ]
     },
     {
       "id": "acl-2027",
@@ -1141,6 +2149,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "ARR submission deadline",
           "date": "2027-01-04",
           "date_text": "January 4, 2027",
@@ -1150,6 +2159,15 @@
               "quote": "ARR submission deadline January 4, 2027"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-01-04",
+          "deadline_label": "ARR submission deadline"
         }
       ],
       "location": "Kyoto, Japan",
@@ -1178,8 +2196,12 @@
         "https://2027.aclweb.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
     },
     {
       "id": "icme-2027",
@@ -1194,6 +2216,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Regular Paper Submission Deadline",
           "date": "2027-01-10",
           "date_text": "Jan 10, 2027",
@@ -1203,6 +2226,15 @@
               "quote": "Jan 10, 2027 Regular Paper Submission Deadline"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-01-10",
+          "deadline_label": "Regular Paper Submission Deadline"
         }
       ],
       "location": "Xiamen, China",
@@ -1232,8 +2264,12 @@
         "https://2027.ieeeicme.org/about/important-dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "multimedia"
+      ]
     },
     {
       "id": "ijcai-2027",
@@ -1248,6 +2284,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract submission deadline:",
           "date": "2027-01-04",
           "date_text": "January 4, 2027",
@@ -1260,6 +2297,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Full paper submission deadline:",
           "date": "2027-01-11",
           "date_text": "January 11, 2027",
@@ -1269,6 +2307,15 @@
               "quote": "Full paper submission deadline: January 11, 2027"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2027-01-04",
+          "abstract_label": "Abstract submission deadline:",
+          "deadline": "2027-01-11",
+          "deadline_label": "Full paper submission deadline:"
         }
       ],
       "location": "Kyoto, Japan",
@@ -1297,8 +2344,80 @@
         "https://2027.ijcai.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    {
+      "id": "isit-2027",
+      "series": "isit",
+      "year": 2027,
+      "name": "ISIT 2027",
+      "website": "https://2027.ieee-isit.org/",
+      "dates_url": "https://2027.ieee-isit.org/",
+      "deadline": "2027-01-15",
+      "deadline_label": "Paper submission deadline:",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Paper submission deadline:",
+          "date": "2027-01-15",
+          "date_text": "January 15, 2027 (23:59 AoE)",
+          "evidence": [
+            {
+              "url": "https://2027.ieee-isit.org/",
+              "quote": "Paper submission deadline: January 10, 2027 (23:59 AoE) January 15, 2027 (23:59 AoE)"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-01-15",
+          "deadline_label": "Paper submission deadline:"
+        }
+      ],
+      "location": "Sorrento, Italy",
+      "conference_dates": "June 27 to July 2",
+      "conference_start": "2027-06-27",
+      "conference_end": "2027-07-02",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieee-isit.org/",
+          "quote": "Home | ISIT 2027 | IEEE International Symposium on Information Theory"
+        },
+        "location": [
+          {
+            "url": "https://2027.ieee-isit.org/",
+            "quote": "Please join us for the 2027 IEEE International Symposium on Information Theory (ISIT 2027) that will be held in person from June 27 to July 2 in Sorrento, Italy."
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieee-isit.org/",
+            "quote": "Please join us for the 2027 IEEE International Symposium on Information Theory (ISIT 2027) that will be held in person from June 27 to July 2 in Sorrento, Italy."
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieee-isit.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "information theory",
+        "coding"
+      ]
     },
     {
       "id": "sigir-2027",
@@ -1313,6 +2432,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Full paper abstract submission",
           "date": "2027-01-14",
           "date_text": "14 January 2027",
@@ -1325,6 +2445,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Full paper submission",
           "date": "2027-01-21",
           "date_text": "21 January 2027",
@@ -1334,6 +2455,15 @@
               "quote": "Full paper submission 21 January 2027"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2027-01-14",
+          "abstract_label": "Full paper abstract submission",
+          "deadline": "2027-01-21",
+          "deadline_label": "Full paper submission"
         }
       ],
       "location": "San Jose, California, USA",
@@ -1363,8 +2493,12 @@
         "https://sigir2027.org/pages/submit-tracks.html"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "information retrieval"
+      ]
     },
     {
       "id": "icml-2027",
@@ -1379,6 +2513,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Abstract Submission Deadline",
           "date": "2027-01-14",
           "date_text": "Jan 14 '27 (Anywhere on Earth)",
@@ -1391,6 +2526,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Full Paper Submission Deadline",
           "date": "2027-01-22",
           "date_text": "Jan 22 '27 (Anywhere on Earth)",
@@ -1400,6 +2536,15 @@
               "quote": "Full Paper Submission Deadline Jan 22 '27 (Anywhere on Earth)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2027-01-14",
+          "abstract_label": "Abstract Submission Deadline",
+          "deadline": "2027-01-22",
+          "deadline_label": "Full Paper Submission Deadline"
         }
       ],
       "location": "Rio de Janeiro, Brazil",
@@ -1429,8 +2574,12 @@
         "https://icml.cc/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "machine learning"
+      ]
     },
     {
       "id": "kdd-2027",
@@ -1445,6 +2594,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "Research Track, First Cycle",
           "label": "Research Track First Cycle: Abstract Deadline",
           "date": "2026-07-19",
           "date_text": "Abstract Deadline: July 19, 2026",
@@ -1457,6 +2607,7 @@
         },
         {
           "kind": "paper",
+          "track": "Research Track, First Cycle",
           "label": "Research Track First Cycle: Paper Deadline",
           "date": "2026-07-26",
           "date_text": "Paper Deadline: July 26, 2026",
@@ -1469,6 +2620,7 @@
         },
         {
           "kind": "abstract",
+          "track": "Research Track, Second Cycle",
           "label": "Research Track Second Cycle: Abstract Deadline",
           "date": "2027-01-18",
           "date_text": "Abstract Deadline: January 18, 2027",
@@ -1481,6 +2633,7 @@
         },
         {
           "kind": "paper",
+          "track": "Research Track, Second Cycle",
           "label": "Research Track Second Cycle: Paper Deadline",
           "date": "2027-01-25",
           "date_text": "Paper Deadline: January 25, 2027",
@@ -1490,6 +2643,22 @@
               "quote": "KDD 2027 Second Cycle are: Abstract Deadline: January 18, 2027 Paper Deadline: January 25, 2027"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "Research Track, First Cycle",
+          "abstract_deadline": "2026-07-19",
+          "abstract_label": "Research Track First Cycle: Abstract Deadline",
+          "deadline": "2026-07-26",
+          "deadline_label": "Research Track First Cycle: Paper Deadline"
+        },
+        {
+          "track": "Research Track, Second Cycle",
+          "abstract_deadline": "2027-01-18",
+          "abstract_label": "Research Track Second Cycle: Abstract Deadline",
+          "deadline": "2027-01-25",
+          "deadline_label": "Research Track Second Cycle: Paper Deadline"
         }
       ],
       "location": "San Jose, United States",
@@ -1519,8 +2688,13 @@
         "https://kdd2027.kdd.org/research-track-call-for-papers/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "data mining",
+        "applied ML"
+      ]
     },
     {
       "id": "colt-2027",
@@ -1535,6 +2709,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Submission deadline",
           "date": "2027-01-29",
           "date_text": "January 29, Anywhere on Earth",
@@ -1548,6 +2723,15 @@
               "quote": "All dates are in 2027."
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-01-29",
+          "deadline_label": "Submission deadline"
         }
       ],
       "location": "Tokyo, JAPAN",
@@ -1580,8 +2764,12 @@
         "https://learningtheory.org/colt2027/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "learning theory"
+      ]
     },
     {
       "id": "ijcnn-2027",
@@ -1596,6 +2784,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Regular Papers Deadline",
           "date": "2027-01-31",
           "date_text": "Jan 31, 2027",
@@ -1605,6 +2794,15 @@
               "quote": "Jan 31, 2027 Regular Papers Deadline"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-01-31",
+          "deadline_label": "Regular Papers Deadline"
         }
       ],
       "location": "Cape Town, South Africa",
@@ -1633,8 +2831,147 @@
         "https://ijcnn.org/2027"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "neural networks"
+      ]
+    },
+    {
+      "id": "eusipco-2027",
+      "series": "eusipco",
+      "year": 2027,
+      "name": "EUSIPCO 2027",
+      "website": "https://eusipco2027.de/",
+      "dates_url": "https://eusipco2027.de/",
+      "deadline": "2027-02-06",
+      "deadline_label": "Conference Paper Submission Deadline",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Conference Paper Submission Deadline",
+          "date": "2027-02-06",
+          "date_text": "FEB 06, 2027",
+          "evidence": [
+            {
+              "url": "https://eusipco2027.de/",
+              "quote": "FEB 06, 2027 Conference Paper Submission Deadline"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-02-06",
+          "deadline_label": "Conference Paper Submission Deadline"
+        }
+      ],
+      "location": "Darmstadt, Germany",
+      "conference_dates": "August 30 – September 3, 2027",
+      "conference_start": "2027-08-30",
+      "conference_end": "2027-09-03",
+      "evidence": {
+        "edition": {
+          "url": "https://eusipco2027.de/",
+          "quote": "EUSIPCO 2027"
+        },
+        "location": [
+          {
+            "url": "https://eusipco2027.de/",
+            "quote": "Signal Processing Conference. August 30 – September 3, 2027 in Darmstadt, Germany"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://eusipco2027.de/",
+            "quote": "Signal Processing Conference. August 30 – September 3, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://eusipco2027.de/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "signal processing"
+      ]
+    },
+    {
+      "id": "ccta-2027",
+      "series": "ccta",
+      "year": 2027,
+      "name": "CCTA 2027",
+      "website": "https://ccta2027.ieeecss.org/",
+      "dates_url": "https://ccta2027.ieeecss.org/",
+      "deadline": "2027-02-07",
+      "deadline_label": "Full Paper Submission Date",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Full Paper Submission Date",
+          "date": "2027-02-07",
+          "date_text": "Feb 07, 2027",
+          "evidence": [
+            {
+              "url": "https://ccta2027.ieeecss.org/",
+              "quote": "Feb 07, 2027 Full Paper Submission Date"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-02-07",
+          "deadline_label": "Full Paper Submission Date"
+        }
+      ],
+      "location": "Hiroshima, Japan",
+      "conference_dates": "August 23 - 25, 2027",
+      "conference_start": "2027-08-23",
+      "conference_end": "2027-08-25",
+      "evidence": {
+        "edition": {
+          "url": "https://ccta2027.ieeecss.org/",
+          "quote": "CCTA 2027"
+        },
+        "location": [
+          {
+            "url": "https://ccta2027.ieeecss.org/",
+            "quote": "Hiroshima, Japan | August 23 - 25, 2027"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://ccta2027.ieeecss.org/",
+            "quote": "Hiroshima, Japan | August 23 - 25, 2027"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://ccta2027.ieeecss.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 2,
+      "keywords": [
+        "control",
+        "applications"
+      ]
     },
     {
       "id": "interspeech-2027",
@@ -1649,6 +2986,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline",
           "date": "2027-02-09",
           "date_text": "09 Feb 2027",
@@ -1658,6 +2996,15 @@
               "quote": "09 Feb 2027 Paper submission deadline"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-02-09",
+          "deadline_label": "Paper submission deadline"
         }
       ],
       "location": "São Paulo, Brazil",
@@ -1687,8 +3034,13 @@
         "https://interspeech2027.org/calls/call_for_papers/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "speech",
+        "audio"
+      ]
     },
     {
       "id": "miccai-2027",
@@ -1703,6 +3055,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Paper Abstract Registration (Intention to Submit)",
           "date": "2027-02-11",
           "date_text": "Thursday, February 11, 2027, 23:59 Pacific Standard Time (PST)",
@@ -1715,6 +3068,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Main Conference Paper Submission (Including Supplementary Material)",
           "date": "2027-02-25",
           "date_text": "Thursday, February 25, 2027, 23:59 Pacific Standard Time (PST)",
@@ -1724,6 +3078,15 @@
               "quote": "Thursday, February 25, 2027, 23:59 Pacific Standard Time (PST) 25 Thursday February 2027 23:59 Pacific Standard Time (PST) Main Conference Paper Submission (Including Supplementary Material)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2027-02-11",
+          "abstract_label": "Paper Abstract Registration (Intention to Submit)",
+          "deadline": "2027-02-25",
+          "deadline_label": "Main Conference Paper Submission (Including Supplementary Material)"
         }
       ],
       "location": "New Zealand International Convention Centre in Auckland",
@@ -1753,8 +3116,12 @@
         "https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html"
       ],
       "origin": "manual",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "medical imaging"
+      ]
     },
     {
       "id": "uai-2027",
@@ -1769,6 +3136,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Paper submission deadline (incl. supp. material)",
           "date": "2027-02-26",
           "date_text": "February 26th, 2027 (23:59 Anywhere on Earth, AoE)",
@@ -1778,6 +3146,15 @@
               "quote": "Paper submission deadline (incl. supp. material) February 26th, 2027 (23:59 Anywhere on Earth, AoE)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-02-26",
+          "deadline_label": "Paper submission deadline (incl. supp. material)"
         }
       ],
       "location": "Toronto, Canada",
@@ -1807,8 +3184,13 @@
         "https://www.auai.org/uai2027/important_dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 4,
+      "keywords": [
+        "probabilistic ML",
+        "causality"
+      ]
     },
     {
       "id": "iccv-2027",
@@ -1823,6 +3205,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "Submission Deadline",
           "date": "2027-03-11",
           "date_text": "Mar 11 '27 (Anywhere on Earth)",
@@ -1832,6 +3215,15 @@
               "quote": "Submission Deadline Mar 11 '27 (Anywhere on Earth)"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-03-11",
+          "deadline_label": "Submission Deadline"
         }
       ],
       "location": "Hong Kong Convention and Expo Center",
@@ -1861,8 +3253,170 @@
         "https://iccv.thecvf.com/Conferences/2027/Dates"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    {
+      "id": "cdc-2027",
+      "series": "cdc",
+      "year": 2027,
+      "name": "CDC 2027",
+      "website": "https://cdc2027.ieeecss.org/",
+      "dates_url": "https://cdc2027.ieeecss.org/",
+      "deadline": "2027-03-17",
+      "deadline_label": "Initial Submissions (L-CSS + CDC)",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "Joint with L-CSS",
+          "label": "Initial Submissions (L-CSS + CDC)",
+          "date": "2027-03-17",
+          "date_text": "March 17, 2027",
+          "evidence": [
+            {
+              "url": "https://cdc2027.ieeecss.org/",
+              "quote": "Initial Submissions (L-CSS + CDC) March 17, 2027"
+            }
+          ]
+        },
+        {
+          "kind": "paper",
+          "track": "CDC only",
+          "label": "Initial Submissions (CDC only)",
+          "date": "2027-03-31",
+          "date_text": "March 31, 2027",
+          "evidence": [
+            {
+              "url": "https://cdc2027.ieeecss.org/",
+              "quote": "Initial Submissions (CDC only) March 31, 2027"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "Joint with L-CSS",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-03-17",
+          "deadline_label": "Initial Submissions (L-CSS + CDC)"
+        },
+        {
+          "track": "CDC only",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-03-31",
+          "deadline_label": "Initial Submissions (CDC only)"
+        }
+      ],
+      "location": "Lisboa, Portugal",
+      "conference_dates": "December 14 - 17, 2027",
+      "conference_start": "2027-12-14",
+      "conference_end": "2027-12-17",
+      "evidence": {
+        "edition": {
+          "url": "https://cdc2027.ieeecss.org/",
+          "quote": "CDC 2027"
+        },
+        "location": [
+          {
+            "url": "https://cdc2027.ieeecss.org/",
+            "quote": "December 14 - 17, 2027 | Lisboa, Portugal"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://cdc2027.ieeecss.org/",
+            "quote": "December 14 - 17, 2027 | Lisboa, Portugal"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://cdc2027.ieeecss.org/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "control",
+        "decision",
+        "optimization"
+      ]
+    },
+    {
+      "id": "icip-2027",
+      "series": "icip",
+      "year": 2027,
+      "name": "ICIP 2027",
+      "website": "https://2027.ieeeicip.org/",
+      "dates_url": "https://2027.ieeeicip.org/important-dates/",
+      "deadline": "2027-03-31",
+      "deadline_label": "Regular & Special Session Paper Submission Deadline (6 pages inclusive)",
+      "abstract_deadline": null,
+      "deadlines": [
+        {
+          "kind": "paper",
+          "track": "",
+          "label": "Regular & Special Session Paper Submission Deadline (6 pages inclusive)",
+          "date": "2027-03-31",
+          "date_text": "31 March 2027",
+          "evidence": [
+            {
+              "url": "https://2027.ieeeicip.org/important-dates/",
+              "quote": "Regular & Special Session Paper Submission Deadline (6 pages inclusive) 31 March 2027"
+            }
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-03-31",
+          "deadline_label": "Regular & Special Session Paper Submission Deadline (6 pages inclusive)"
+        }
+      ],
+      "location": "Singapore",
+      "conference_dates": "29 November – 3 December 2027",
+      "conference_start": "2027-11-29",
+      "conference_end": "2027-12-03",
+      "evidence": {
+        "edition": {
+          "url": "https://2027.ieeeicip.org/",
+          "quote": "IEEE ICIP 2027"
+        },
+        "location": [
+          {
+            "url": "https://2027.ieeeicip.org/",
+            "quote": "29 November – 3 December 2027, Singapore"
+          }
+        ],
+        "conference_dates": [
+          {
+            "url": "https://2027.ieeeicip.org/",
+            "quote": "29 November – 3 December 2027, Singapore"
+          }
+        ]
+      },
+      "official_pages": [
+        "https://2027.ieeeicip.org/",
+        "https://2027.ieeeicip.org/important-dates/"
+      ],
+      "origin": "manual",
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "image processing",
+        "signal processing"
+      ]
     },
     {
       "id": "emnlp-2027",
@@ -1877,6 +3431,7 @@
       "deadlines": [
         {
           "kind": "paper",
+          "track": "",
           "label": "ARR submission deadline (long & short papers)",
           "date": "2027-04-05",
           "date_text": "April 5, 2027",
@@ -1886,6 +3441,15 @@
               "quote": "ARR submission deadline (long & short papers) April 5, 2027"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": null,
+          "abstract_label": null,
+          "deadline": "2027-04-05",
+          "deadline_label": "ARR submission deadline (long & short papers)"
         }
       ],
       "location": null,
@@ -1909,8 +3473,12 @@
         "https://2027.emnlp.org/"
       ],
       "origin": "rollover",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
     },
     {
       "id": "rss-2027",
@@ -1925,6 +3493,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Extended Abstract submission deadline",
           "date": "2026-12-04",
           "date_text": "December 4, 2026",
@@ -1937,6 +3506,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Final paper submission deadline",
           "date": "2027-04-16",
           "date_text": "April 16, 2027",
@@ -1946,6 +3516,15 @@
               "quote": "April 16, 2027 11:59pm AoE Final paper submission deadline"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2026-12-04",
+          "abstract_label": "Extended Abstract submission deadline",
+          "deadline": "2027-04-16",
+          "deadline_label": "Final paper submission deadline"
         }
       ],
       "location": "Athens, Greece",
@@ -1974,8 +3553,12 @@
         "https://roboticsconference.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 5,
+      "keywords": [
+        "robotics"
+      ]
     },
     {
       "id": "ecai-2027",
@@ -1990,6 +3573,7 @@
       "deadlines": [
         {
           "kind": "abstract",
+          "track": "",
           "label": "Main Track abstract submission",
           "date": "2027-04-26",
           "date_text": "Monday, 26 April 2027",
@@ -2002,6 +3586,7 @@
         },
         {
           "kind": "paper",
+          "track": "",
           "label": "Main Track full paper submission",
           "date": "2027-04-30",
           "date_text": "Friday, 30 April 2027",
@@ -2011,6 +3596,15 @@
               "quote": "Main Track full paper submission Friday, 30 April 2027"
             }
           ]
+        }
+      ],
+      "rounds": [
+        {
+          "track": "",
+          "abstract_deadline": "2027-04-26",
+          "abstract_label": "Main Track abstract submission",
+          "deadline": "2027-04-30",
+          "deadline_label": "Main Track full paper submission"
         }
       ],
       "location": "Athens, Greece",
@@ -2039,8 +3633,12 @@
         "https://ecai2027.org/"
       ],
       "origin": "directory",
-      "last_verified": "2026-12-22",
-      "stale": false
+      "last_verified": "2026-12-23",
+      "stale": false,
+      "rating": 3,
+      "keywords": [
+        "general AI"
+      ]
     }
   ]
 }

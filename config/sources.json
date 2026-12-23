@@ -13,6 +13,22 @@
       "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/"
     },
     {
+      "id": "acc-2027",
+      "url": "https://acc2027.a2c2.org/"
+    },
+    {
+      "id": "allerton-2026",
+      "url": "https://allerton.csl.illinois.edu/"
+    },
+    {
+      "id": "ccta-2027",
+      "url": "https://ccta2027.ieeecss.org/"
+    },
+    {
+      "id": "cdc-2027",
+      "url": "https://cdc2027.ieeecss.org/"
+    },
+    {
       "id": "corl-2026",
       "url": "https://www.corl.org/"
     },
@@ -21,16 +37,48 @@
       "url": "https://2027.eacl.org/"
     },
     {
+      "id": "ecc-2027",
+      "url": "https://ecc27.euca-ecc.org/"
+    },
+    {
+      "id": "eusipco-2027",
+      "url": "https://eusipco2027.de/"
+    },
+    {
+      "id": "globecom-2027",
+      "url": "https://globecom2027.ieee-globecom.org/"
+    },
+    {
       "id": "hri-2027",
       "url": "https://humanrobotinteraction.org/2027/"
+    },
+    {
+      "id": "hscc-2027",
+      "url": "https://hscc-iccps2027.taylortjohnson.com/"
     },
     {
       "id": "icaps-2027",
       "url": "https://icaps27.icaps-conference.org/"
     },
     {
+      "id": "icip-2027",
+      "url": "https://2027.ieeeicip.org/"
+    },
+    {
       "id": "icra-2027",
       "url": "https://2027.ieee-icra.org/"
+    },
+    {
+      "id": "infocom-2027",
+      "url": "https://infocom2027.ieee-infocom.org/"
+    },
+    {
+      "id": "isit-2027",
+      "url": "https://2027.ieee-isit.org/"
+    },
+    {
+      "id": "itw-2027",
+      "url": "https://2027.ieee-itw.org/"
     },
     {
       "id": "l4dc-2027",

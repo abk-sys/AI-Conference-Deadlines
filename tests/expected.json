@@ -1,4 +1,42 @@
 {
+ "aamas-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-10-01",
+    "Abstract Deadline:"
+   ],
+   [
+    "paper",
+    "2026-10-08",
+    "Paper Deadline:"
+   ]
+  ],
+  "location": "JW Marriott Hotel, Hanoi, Vietnam",
+  "conference_dates": "3–7 May 2027",
+  "conference_start": "2027-05-03",
+  "conference_end": "2027-05-07"
+ },
+ "acc-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-09-11",
+    "Joint ACC + L-CSS Manuscript Submission"
+   ],
+   [
+    "paper",
+    "2026-10-02",
+    "ACC Manuscript Submission"
+   ]
+  ],
+  "location": "Philadelphia, PA, USA",
+  "conference_dates": "July 7-9, 2027",
+  "conference_start": "2027-07-07",
+  "conference_end": "2027-07-09"
+ },
  "acl-2027": {
   "edition": 2027,
   "deadlines": [
@@ -32,6 +70,53 @@
   "conference_start": "2027-05-03",
   "conference_end": "2027-05-06"
  },
+ "allerton-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "paper",
+    "2026-06-15",
+    "Paper Submission Deadline"
+   ]
+  ],
+  "location": "Urbana, Illinois",
+  "conference_dates": "September 15 – September 18, 2026",
+  "conference_start": "2026-09-15",
+  "conference_end": "2026-09-18"
+ },
+ "ccta-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-02-07",
+    "Full Paper Submission Date"
+   ]
+  ],
+  "location": "Hiroshima, Japan",
+  "conference_dates": "August 23 - 25, 2027",
+  "conference_start": "2027-08-23",
+  "conference_end": "2027-08-25"
+ },
+ "cdc-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-03-17",
+    "Initial Submissions (L-CSS + CDC)"
+   ],
+   [
+    "paper",
+    "2027-03-31",
+    "Initial Submissions (CDC only)"
+   ]
+  ],
+  "location": "Lisboa, Portugal",
+  "conference_dates": "December 14 - 17, 2027",
+  "conference_start": "2027-12-14",
+  "conference_end": "2027-12-17"
+ },
  "colt-2027": {
   "edition": 2027,
   "deadlines": [
@@ -45,6 +130,20 @@
   "conference_dates": "June 28 to July 2",
   "conference_start": "2027-06-28",
   "conference_end": "2027-07-02"
+ },
+ "corl-2026": {
+  "edition": 2026,
+  "deadlines": [
+   [
+    "paper",
+    "2026-05-28",
+    "Paper submission deadline"
+   ]
+  ],
+  "location": "Austin, Texas, US",
+  "conference_dates": "November 9-12, 2026",
+  "conference_start": "2026-11-09",
+  "conference_end": "2026-11-12"
  },
  "cvpr-2027": {
   "edition": 2027,
@@ -64,6 +163,20 @@
   "conference_dates": "June 20–24, 2027",
   "conference_start": "2027-06-20",
   "conference_end": "2027-06-24"
+ },
+ "eacl-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-08-03",
+    "ARR submission deadline (long & short papers):"
+   ]
+  ],
+  "location": "Athens, Greece",
+  "conference_dates": "March 9-14, 2027",
+  "conference_start": "2027-03-09",
+  "conference_end": "2027-03-14"
  },
  "ecai-2027": {
   "edition": 2027,
@@ -117,6 +230,20 @@
   "conference_start": "2026-10-24",
   "conference_end": "2026-10-29"
  },
+ "eusipco-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-02-06",
+    "Conference Paper Submission Deadline"
+   ]
+  ],
+  "location": "Darmstadt, Germany",
+  "conference_dates": "August 30 – September 3, 2027",
+  "conference_start": "2027-08-30",
+  "conference_end": "2027-09-03"
+ },
  "facct-2027": {
   "edition": 2027,
   "deadlines": [
@@ -135,6 +262,63 @@
   "conference_dates": "June 21–24, 2027",
   "conference_start": "2027-06-21",
   "conference_end": "2027-06-24"
+ },
+ "hri-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-09-11",
+    "Abstract Submission Deadline"
+   ],
+   [
+    "paper",
+    "2026-09-18",
+    "Submission Deadline"
+   ]
+  ],
+  "location": "Santa Clara, CA, USA",
+  "conference_dates": "March 8–12, 2027",
+  "conference_start": "2027-03-08",
+  "conference_end": "2027-03-12"
+ },
+ "hscc-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-11-05",
+    "Abstract registration deadline"
+   ],
+   [
+    "paper",
+    "2026-11-05",
+    "Paper submission deadline"
+   ]
+  ],
+  "location": "Boulder, Colorado",
+  "conference_dates": "May 17–20, 2027",
+  "conference_start": "2027-05-17",
+  "conference_end": "2027-05-20"
+ },
+ "icaps-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-12-07",
+    "Abstract submission deadline"
+   ],
+   [
+    "paper",
+    "2026-12-14",
+    "Paper submission deadline"
+   ]
+  ],
+  "location": "Columbia, SC, USA",
+  "conference_dates": "June 27, 2027 to July 2, 2027",
+  "conference_start": "2027-06-27",
+  "conference_end": "2027-07-02"
  },
  "icassp-2027": {
   "edition": 2027,
@@ -157,6 +341,20 @@
   "conference_dates": "October 3–7, 2027",
   "conference_start": "2027-10-03",
   "conference_end": "2027-10-07"
+ },
+ "icip-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-03-31",
+    "Regular & Special Session Paper Submission Deadline (6 pages inclusive)"
+   ]
+  ],
+  "location": "Singapore",
+  "conference_dates": "29 November – 3 December 2027",
+  "conference_start": "2027-11-29",
+  "conference_end": "2027-12-03"
  },
  "iclr-2027": {
   "edition": 2027,
@@ -210,6 +408,20 @@
   "conference_start": "2027-07-31",
   "conference_end": "2027-08-06"
  },
+ "icra-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-09-16",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Coex, Seoul, South Korea",
+  "conference_dates": "May 24–28, 2027",
+  "conference_start": "2027-05-24",
+  "conference_end": "2027-05-28"
+ },
  "ijcai-2027": {
   "edition": 2027,
   "deadlines": [
@@ -243,6 +455,25 @@
   "conference_start": "2027-06-14",
   "conference_end": "2027-06-18"
  },
+ "infocom-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2026-07-24",
+    "Abstract Submission Deadline"
+   ],
+   [
+    "paper",
+    "2026-07-31",
+    "Paper Submission Deadline"
+   ]
+  ],
+  "location": "Honolulu, HI, USA",
+  "conference_dates": "24 - 27 May 2027",
+  "conference_start": "2027-05-24",
+  "conference_end": "2027-05-27"
+ },
  "interspeech-2027": {
   "edition": 2027,
   "deadlines": [
@@ -256,6 +487,34 @@
   "conference_dates": "29 August – 2 September 2027",
   "conference_start": "2027-08-29",
   "conference_end": "2027-09-02"
+ },
+ "isit-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2027-01-15",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Sorrento, Italy",
+  "conference_dates": "June 27 to July 2",
+  "conference_start": "2027-06-27",
+  "conference_end": "2027-07-02"
+ },
+ "itw-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-10-11",
+    "Paper submission deadline:"
+   ]
+  ],
+  "location": "Munich, Germany",
+  "conference_dates": "April 05-08, 2027",
+  "conference_start": "2027-04-05",
+  "conference_end": "2027-04-08"
  },
  "kdd-2027": {
   "edition": 2027,
@@ -285,6 +544,39 @@
   "conference_dates": "August 1–5, 2027",
   "conference_start": "2027-08-01",
   "conference_end": "2027-08-05"
+ },
+ "l4dc-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "paper",
+    "2026-11-13",
+    "Paper submission"
+   ]
+  ],
+  "location": "Stockholm, Sweden",
+  "conference_dates": "June 16-18, 2027",
+  "conference_start": "2027-06-16",
+  "conference_end": "2027-06-18"
+ },
+ "miccai-2027": {
+  "edition": 2027,
+  "deadlines": [
+   [
+    "abstract",
+    "2027-02-11",
+    "Paper Abstract Registration (Intention to Submit)"
+   ],
+   [
+    "paper",
+    "2027-02-25",
+    "Main Conference Paper Submission (Including Supplementary Material)"
+   ]
+  ],
+  "location": "New Zealand International Convention Centre in Auckland",
+  "conference_dates": "27 September - 01 October 2027",
+  "conference_start": "2027-09-27",
+  "conference_end": "2027-10-01"
  },
  "naacl-2027": {
   "edition": 2027,
@@ -399,138 +691,6 @@
   "conference_dates": "Monday, Jan 4 through Friday, Jan 8, 2027",
   "conference_start": "2027-01-04",
   "conference_end": "2027-01-08"
- },
- "icra-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "paper",
-    "2026-09-16",
-    "Paper submission deadline:"
-   ]
-  ],
-  "location": "Coex, Seoul, South Korea",
-  "conference_dates": "May 24–28, 2027",
-  "conference_start": "2027-05-24",
-  "conference_end": "2027-05-28"
- },
- "aamas-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "abstract",
-    "2026-10-01",
-    "Abstract Deadline:"
-   ],
-   [
-    "paper",
-    "2026-10-08",
-    "Paper Deadline:"
-   ]
-  ],
-  "location": "JW Marriott Hotel, Hanoi, Vietnam",
-  "conference_dates": "3–7 May 2027",
-  "conference_start": "2027-05-03",
-  "conference_end": "2027-05-07"
- },
- "corl-2026": {
-  "edition": 2026,
-  "deadlines": [
-   [
-    "paper",
-    "2026-05-28",
-    "Paper submission deadline"
-   ]
-  ],
-  "location": "Austin, Texas, US",
-  "conference_dates": "November 9-12, 2026",
-  "conference_start": "2026-11-09",
-  "conference_end": "2026-11-12"
- },
- "eacl-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "paper",
-    "2026-08-03",
-    "ARR submission deadline (long & short papers):"
-   ]
-  ],
-  "location": "Athens, Greece",
-  "conference_dates": "March 9-14, 2027",
-  "conference_start": "2027-03-09",
-  "conference_end": "2027-03-14"
- },
- "hri-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "abstract",
-    "2026-09-11",
-    "Abstract Submission Deadline"
-   ],
-   [
-    "paper",
-    "2026-09-18",
-    "Submission Deadline"
-   ]
-  ],
-  "location": "Santa Clara, CA, USA",
-  "conference_dates": "March 8–12, 2027",
-  "conference_start": "2027-03-08",
-  "conference_end": "2027-03-12"
- },
- "icaps-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "abstract",
-    "2026-12-07",
-    "Abstract submission deadline"
-   ],
-   [
-    "paper",
-    "2026-12-14",
-    "Paper submission deadline"
-   ]
-  ],
-  "location": "Columbia, SC, USA",
-  "conference_dates": "June 27, 2027 to July 2, 2027",
-  "conference_start": "2027-06-27",
-  "conference_end": "2027-07-02"
- },
- "l4dc-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "paper",
-    "2026-11-13",
-    "Paper submission"
-   ]
-  ],
-  "location": "Stockholm, Sweden",
-  "conference_dates": "June 16-18, 2027",
-  "conference_start": "2027-06-16",
-  "conference_end": "2027-06-18"
- },
- "miccai-2027": {
-  "edition": 2027,
-  "deadlines": [
-   [
-    "abstract",
-    "2027-02-11",
-    "Paper Abstract Registration (Intention to Submit)"
-   ],
-   [
-    "paper",
-    "2027-02-25",
-    "Main Conference Paper Submission (Including Supplementary Material)"
-   ]
-  ],
-  "location": "New Zealand International Convention Centre in Auckland",
-  "conference_dates": "27 September - 01 October 2027",
-  "conference_start": "2027-09-27",
-  "conference_end": "2027-10-01"
  },
  "www-2027": {
   "edition": 2027,

@@ -11,7 +11,8 @@ from pathlib import Path
 TABLE = ("<!-- CONFERENCES:START -->", "<!-- CONFERENCES:END -->")
 TODO = ("<!-- TODO:START -->", "<!-- TODO:END -->")
 AOE = dt.timezone(dt.timedelta(hours=-12))
-CSV_FIELDS = ["id", "name", "deadline", "abstract_deadline", "deadline_label", "location", "conference_dates",
+CSV_FIELDS = ["id", "name", "track", "abstract_deadline", "deadline", "deadline_label", "rating", "keywords",
+              "location", "conference_dates",
               "conference_start", "conference_end", "website", "dates_url", "deadline_evidence",
               "location_evidence", "last_verified", "stale"]
 
@@ -25,41 +26,47 @@ def md(text) -> str:
     return str(text or "—").replace("|", "\\|").replace("\n", " ").replace("<", "&lt;")
 
 
-def primary(rec: dict) -> dict:
-    return next(d for d in rec["deadlines"] if d["kind"] == "paper" and d["date"] == rec["deadline"])
-
-
-def time_left(rec: dict, now: dt.datetime) -> str:
-    end = dt.datetime.combine(dt.date.fromisoformat(rec["deadline"]), dt.time(23, 59, 59), AOE)
+def time_left(date: str, now: dt.datetime) -> str:
+    end = dt.datetime.combine(dt.date.fromisoformat(date), dt.time(23, 59, 59), AOE)
     left = end - now
     if left.total_seconds() < 0:
         return "passed"
     return f"{left.days} d" if left.days else f"{left.seconds // 3600} h"
 
 
-def table(records: list[dict], now: dt.datetime) -> str:
-    rows = ["| Conference | Paper deadline | Time left | Location | Conference dates |",
-            "| --- | --- | --- | --- | --- |"]
-    for r in records:
-        dl = f"[**{r['deadline']}**]({r['dates_url']})"
-        if r["abstract_deadline"]:
-            dl += f"<br>abstract {r['abstract_deadline']}"
-        others = [d for d in r["deadlines"] if d["kind"] == "paper" and d["date"] != r["deadline"]]
-        if others:
-            dl += "<br>also " + ", ".join(d["date"] for d in others)
-        name = f"[{md(r['name'])}]({r['website']})" + (" ⚠ stale" if r["stale"] else "")
-        rows.append(f"| {name} | {dl} | {time_left(r, now)} | {md(r['location'])} | {md(r['conference_dates'])} |")
-    return "\n".join(rows)
+def entries(records: list[dict]) -> list[tuple[dict, dict]]:
+    """One (record, round) pair per submission round, ordered by paper deadline."""
+    out = [(r, rd) for r in records for rd in r["rounds"]]
+    return sorted(out, key=lambda e: (e[1]["deadline"], e[0]["id"]))
+
+
+def dots(rating) -> str:
+    return "●" * rating + "○" * (5 - rating) if rating else "—"
+
+
+def table(rows: list[tuple[dict, dict]], now: dt.datetime) -> str:
+    out = ["| Conference | Standing | Areas | Abstract | Full paper | Time left | Location | Conference dates |",
+           "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for r, rd in rows:
+        name = f"[{md(r['name'])}]({r['website']})" + (f" — {md(rd['track'])}" if rd["track"] else "") \
+               + (" ⚠ stale" if r["stale"] else "")
+        out.append(f"| {name} | {dots(r.get('rating'))} | {md(', '.join(r.get('keywords') or []))} | "
+                   f"{rd['abstract_deadline'] or '—'} | [**{rd['deadline']}**]({r['dates_url']}) | "
+                   f"{time_left(rd['deadline'], now)} | {md(r['location'])} | {md(r['conference_dates'])} |")
+    return "\n".join(out)
 
 
 def readme_table(records: list[dict], now: dt.datetime) -> str:
-    upcoming = [r for r in records if time_left(r, now) != "passed"]
-    passed = [r for r in records if time_left(r, now) == "passed"]
+    rows = entries(records)
+    upcoming = [e for e in rows if time_left(e[1]["deadline"], now) != "passed"]
+    passed = [e for e in rows if time_left(e[1]["deadline"], now) == "passed"]
     out = [f"Last refresh: **{now.astimezone(dt.timezone.utc):%Y-%m-%d %H:%M} UTC** · "
            f"{len(upcoming)} upcoming · {len(passed)} passed", "",
-           "Every value below was read from the official conference site; each deadline links to the page it "
-           "came from, and the quoted source text is in `data/conferences.json`. Deadlines are dates as stated by "
-           "the conference (most are end of day, Anywhere on Earth) — always confirm on the official page.", ""]
+           "Dates, locations and deadlines below were read from the official conference site; each paper deadline "
+           "links to the page it came from, and the quoted source text is in `data/conferences.json`. A conference "
+           "with several submission rounds has one row per round. Deadlines are dates as stated by the conference "
+           "(most are end of day, Anywhere on Earth) — always confirm on the official page. *Standing* and *Areas* "
+           "are editorial (`config/series.json`), not taken from any website.", ""]
     out.append(table(upcoming, now) if upcoming else "_No upcoming deadlines are currently published._")
     if passed:
         out += ["", "<details>", "<summary>Passed deadlines</summary>", "", table(passed[::-1], now), "", "</details>"]
@@ -111,17 +118,37 @@ def to_csv(records: list[dict]) -> str:
     buf = io.StringIO()
     w = csv.DictWriter(buf, CSV_FIELDS, extrasaction="ignore", lineterminator="\n")
     w.writeheader()
-    for r in records:
+    for r, rd in entries(records):
         loc = r["evidence"]["location"]
-        w.writerow(r | {"deadline_evidence": primary(r)["evidence"][0]["quote"],
-                        "location_evidence": loc[0]["quote"] if loc else ""})
+        paper = next(d for d in r["deadlines"] if d["kind"] == "paper" and d["date"] == rd["deadline"]
+                     and d.get("track", "") == rd["track"])
+        w.writerow(r | rd | {"keywords": "; ".join(r.get("keywords") or []),
+                             "deadline_evidence": paper["evidence"][0]["quote"],
+                             "location_evidence": loc[0]["quote"] if loc else ""})
     return buf.getvalue()
+
+
+def enrich(records: list[dict], series: dict) -> None:
+    """Add the derived submission rounds and the editorial series metadata to each record."""
+    from .pipeline import rounds
+    for r in records:
+        r["rounds"] = rounds(r["deadlines"])
+        meta = series.get(r["series"], {})
+        r["rating"], r["keywords"] = meta.get("rating"), meta.get("keywords", [])
 
 
 def write_all(root: Path, config: dict, result: dict, now: dt.datetime) -> None:
     stamp = now.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        series = json.loads((root / "config/series.json").read_text(encoding="utf-8"))["series"]
+    except (OSError, ValueError, KeyError):
+        series = {}
+    enrich(result["records"], series)
     conferences = {"schema_version": 2, "generated_at": stamp,
-                   "note": "All facts are read from official conference pages; see each record's evidence.",
+                   "note": "Deadlines, dates and locations are read from official conference pages; see each "
+                           "record's evidence. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are "
+                           "editorial (config/series.json), not taken from any website.",
+                   "series": series,
                    "conferences": result["records"]}
     dump(root / "data/conferences.json", conferences)
     (root / "data/conferences.csv").write_text(to_csv(result["records"]), encoding="utf-8", newline="\n")

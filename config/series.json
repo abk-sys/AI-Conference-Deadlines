@@ -1,0 +1,342 @@
+{
+  "note": "Editorial metadata, one entry per conference series. 'rating' (1-5) is the maintainer's own judgement of the venue's standing in its field and 'keywords' its research areas. Neither is read from an official conference site or from a directory; edit freely.",
+  "series": {
+    "aaai": {
+      "name": "AAAI",
+      "rating": 5,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    "aamas": {
+      "name": "AAMAS",
+      "rating": 4,
+      "keywords": [
+        "multi-agent systems"
+      ]
+    },
+    "acc": {
+      "name": "ACC",
+      "rating": 4,
+      "keywords": [
+        "control"
+      ]
+    },
+    "acl": {
+      "name": "ACL",
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "aistats": {
+      "name": "AISTATS",
+      "rating": 4,
+      "keywords": [
+        "machine learning",
+        "statistics"
+      ]
+    },
+    "allerton": {
+      "name": "Allerton",
+      "rating": 3,
+      "keywords": [
+        "communication",
+        "control",
+        "computing"
+      ]
+    },
+    "ccta": {
+      "name": "CCTA",
+      "rating": 2,
+      "keywords": [
+        "control",
+        "applications"
+      ]
+    },
+    "cdc": {
+      "name": "CDC",
+      "rating": 5,
+      "keywords": [
+        "control",
+        "decision",
+        "optimization"
+      ]
+    },
+    "colt": {
+      "name": "COLT",
+      "rating": 5,
+      "keywords": [
+        "learning theory"
+      ]
+    },
+    "corl": {
+      "name": "CoRL",
+      "rating": 4,
+      "keywords": [
+        "robot learning"
+      ]
+    },
+    "cvpr": {
+      "name": "CVPR",
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    "eacl": {
+      "name": "EACL",
+      "rating": 4,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "ecai": {
+      "name": "ECAI",
+      "rating": 3,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    "ecc": {
+      "name": "ECC",
+      "rating": 3,
+      "keywords": [
+        "control"
+      ]
+    },
+    "eccv": {
+      "name": "ECCV",
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    "emnlp": {
+      "name": "EMNLP",
+      "rating": 5,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "eusipco": {
+      "name": "EUSIPCO",
+      "rating": 3,
+      "keywords": [
+        "signal processing"
+      ]
+    },
+    "facct": {
+      "name": "FAccT",
+      "rating": 4,
+      "keywords": [
+        "fairness",
+        "AI ethics"
+      ]
+    },
+    "globecom": {
+      "name": "GLOBECOM",
+      "rating": 3,
+      "keywords": [
+        "communications"
+      ]
+    },
+    "hri": {
+      "name": "HRI",
+      "rating": 4,
+      "keywords": [
+        "human-robot interaction"
+      ]
+    },
+    "hscc": {
+      "name": "HSCC+ICCPS",
+      "rating": 4,
+      "keywords": [
+        "hybrid systems",
+        "cyber-physical systems"
+      ]
+    },
+    "icaps": {
+      "name": "ICAPS",
+      "rating": 4,
+      "keywords": [
+        "planning",
+        "scheduling"
+      ]
+    },
+    "icassp": {
+      "name": "ICASSP",
+      "rating": 4,
+      "keywords": [
+        "signal processing",
+        "speech",
+        "audio"
+      ]
+    },
+    "iccv": {
+      "name": "ICCV",
+      "rating": 5,
+      "keywords": [
+        "computer vision"
+      ]
+    },
+    "icip": {
+      "name": "ICIP",
+      "rating": 3,
+      "keywords": [
+        "image processing",
+        "signal processing"
+      ]
+    },
+    "iclr": {
+      "name": "ICLR",
+      "rating": 5,
+      "keywords": [
+        "machine learning",
+        "representation learning"
+      ]
+    },
+    "icme": {
+      "name": "ICME",
+      "rating": 3,
+      "keywords": [
+        "multimedia"
+      ]
+    },
+    "icml": {
+      "name": "ICML",
+      "rating": 5,
+      "keywords": [
+        "machine learning"
+      ]
+    },
+    "icra": {
+      "name": "ICRA",
+      "rating": 5,
+      "keywords": [
+        "robotics"
+      ]
+    },
+    "ijcai": {
+      "name": "IJCAI",
+      "rating": 5,
+      "keywords": [
+        "general AI"
+      ]
+    },
+    "ijcnn": {
+      "name": "IJCNN",
+      "rating": 3,
+      "keywords": [
+        "neural networks"
+      ]
+    },
+    "infocom": {
+      "name": "INFOCOM",
+      "rating": 5,
+      "keywords": [
+        "networking",
+        "communications"
+      ]
+    },
+    "interspeech": {
+      "name": "Interspeech",
+      "rating": 4,
+      "keywords": [
+        "speech",
+        "audio"
+      ]
+    },
+    "isit": {
+      "name": "ISIT",
+      "rating": 5,
+      "keywords": [
+        "information theory",
+        "coding"
+      ]
+    },
+    "itw": {
+      "name": "ITW",
+      "rating": 3,
+      "keywords": [
+        "information theory"
+      ]
+    },
+    "kdd": {
+      "name": "KDD",
+      "rating": 5,
+      "keywords": [
+        "data mining",
+        "applied ML"
+      ]
+    },
+    "l4dc": {
+      "name": "L4DC",
+      "rating": 3,
+      "keywords": [
+        "control",
+        "learning"
+      ]
+    },
+    "miccai": {
+      "name": "MICCAI",
+      "rating": 4,
+      "keywords": [
+        "medical imaging"
+      ]
+    },
+    "naacl": {
+      "name": "NAACL",
+      "rating": 4,
+      "keywords": [
+        "NLP"
+      ]
+    },
+    "neurips": {
+      "name": "NeurIPS",
+      "rating": 5,
+      "keywords": [
+        "machine learning",
+        "deep learning"
+      ]
+    },
+    "rss": {
+      "name": "RSS",
+      "rating": 5,
+      "keywords": [
+        "robotics"
+      ]
+    },
+    "sigir": {
+      "name": "SIGIR",
+      "rating": 5,
+      "keywords": [
+        "information retrieval"
+      ]
+    },
+    "uai": {
+      "name": "UAI",
+      "rating": 4,
+      "keywords": [
+        "probabilistic ML",
+        "causality"
+      ]
+    },
+    "wacv": {
+      "name": "WACV",
+      "rating": 3,
+      "keywords": [
+        "computer vision",
+        "applications"
+      ]
+    },
+    "www": {
+      "name": "The Web Conference",
+      "rating": 5,
+      "keywords": [
+        "web",
+        "data mining"
+      ]
+    }
+  }
+}
