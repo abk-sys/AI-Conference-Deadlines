@@ -1,14 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:29:44Z",
+  "generated_at": "2026-12-24T08:34:52Z",
   "todos": [
-    {
-      "scope": "source",
-      "id": "opencurious",
-      "kind": "discovery-failed",
-      "url": "https://www.opencurious.com/ai-conference-deadlines",
-      "reason": "directory could not be parsed reliably (HTTP 402 for https://www.opencurious.com/ai-conference-deadlines); previously discovered sites were kept, nothing was guessed"
-    },
     {
       "scope": "conference",
       "id": "aaai-2027",

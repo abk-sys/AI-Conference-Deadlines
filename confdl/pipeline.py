@@ -150,6 +150,15 @@ def rounds(deadlines: list[dict]) -> list[dict]:
     return sorted(out, key=lambda r: r["deadline"])
 
 
+def unsafe_urls(record: dict) -> list[str]:
+    """Addresses in a record that are not plain http(s) web addresses.  Such a record is not
+    published: everything the website turns into a link has to be an ordinary web link."""
+    urls = [record["website"], record["dates_url"], *record.get("official_pages", [])]
+    if record.get("secondary"):
+        urls.append(record["secondary"]["url"])
+    return [u for u in urls if not isinstance(u, str) or urlsplit(u).scheme not in ("http", "https") or not urlsplit(u).netloc]
+
+
 def _todo(site, kind, reason):
     return {"scope": "conference", "id": site["id"], "kind": kind, "url": site["url"], "reason": reason}
 
@@ -351,6 +360,9 @@ def run(config: dict, prev_inventory: list[dict], prev_records: list[dict], clie
             if (today - last).days <= STALE_DAYS:
                 record = old[site["id"]] | {"stale": True}
                 site["status"] = "stale"
+        if record and unsafe_urls(record):
+            todos.append(_todo(site, "unsafe-url", f"not published: {unsafe_urls(record)[0]!r} is not a web address"))
+            site["status"], record = "unsafe-url", None
         if record:
             records.append(record)
         if todo:

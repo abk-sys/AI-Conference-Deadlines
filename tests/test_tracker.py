@@ -397,6 +397,17 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(got["dates"][2], (dt.date(2027, 7, 13), dt.date(2027, 7, 16)))
         self.assertIsNone(ifac.parse(lines, "ecc", 2028))
 
+    def test_only_web_addresses_are_published(self):
+        from confdl.pipeline import unsafe_urls
+        rec = run(self.CONFIG, [], [], self.client(), TODAY)["records"][0]
+        self.assertEqual(unsafe_urls(rec), [])
+        self.assertEqual(unsafe_urls(rec | {"dates_url": "javascript:alert(1)"}), ["javascript:alert(1)"])
+        self.assertEqual(unsafe_urls(rec | {"website": "data:text/html,x"}), ["data:text/html,x"])
+
+    def test_scraped_text_cannot_become_markdown_markup(self):
+        self.assertEqual(render.md("[x](http://evil) | `a`"), "\\[x\\](http://evil) \\| \\`a\\`")
+        self.assertEqual(render.md("<script>"), "&lt;script>")
+
     def test_rendering(self):
         out = run(self.CONFIG, [], [], self.client(), TODAY)
         now = dt.datetime(2026, 12, 18, 6, 0, tzinfo=dt.timezone.utc)
