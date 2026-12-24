@@ -37,6 +37,7 @@ a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline
 .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
 .top h1 { font: 800 1.35rem/1.2 var(--display); letter-spacing: -0.02em; margin: 0; }
 .top .stamp { color: var(--muted); font-size: .86rem; }
+.top .scope { margin: 4px 0 0; color: var(--muted); font-size: .86rem; max-width: 62ch; }
 
 /* next-deadline board */
 .board { background: var(--board); color: var(--board-ink); border-radius: 22px; padding: 30px 32px; box-shadow: var(--shadow);

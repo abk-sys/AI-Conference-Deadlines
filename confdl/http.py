@@ -17,8 +17,8 @@ import zlib
 from dataclasses import dataclass
 from urllib.parse import urlsplit, urlunsplit
 
-USER_AGENT = "ai-conference-deadlines-bot/2.0 (polite; respects robots.txt)"
-ROBOTS_TOKEN = "ai-conference-deadlines-bot"
+USER_AGENT = "conference-deadlines-bot/2.0 (polite; respects robots.txt)"
+ROBOTS_TOKEN = "conference-deadlines-bot"
 DEFAULT_DELAY = 2.0      # seconds between requests to one host when robots.txt is silent
 MAX_CRAWL_DELAY = 60.0   # refuse hosts that ask for more than this
 MAX_BYTES = 6_000_000

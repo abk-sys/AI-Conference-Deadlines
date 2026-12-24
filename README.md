@@ -1,8 +1,10 @@
-# AI Conference Deadlines
+# Conference Deadlines
 
-An automated tracker of AI-conference paper deadlines. Directory websites are used **only to find official
-conference websites**; every deadline, date and location shown here is read from the conference's **own
-official site**, and is published together with the exact text it was read from.
+An automated tracker of paper deadlines for conferences in AI, machine learning, vision, language, robotics, control, signal processing, information theory, networking, theory, optimization.
+Directory websites are used **only to find official conference websites**; deadlines, dates and locations are
+read from the conference's **own official site** and published together with the exact text they were read from.
+Only where an official site cannot be read automatically is a secondary listing used instead, clearly marked as
+unverified (see [Secondary sources](#secondary-sources-fallback-only)).
 
 - Website: <https://abk-sys.github.io/AI-Conference-Deadlines/> (`index.html`, served by GitHub Pages from the repository root)
 - Data: [`data/conferences.json`](data/conferences.json) · [`data/conferences.csv`](data/conferences.csv)
