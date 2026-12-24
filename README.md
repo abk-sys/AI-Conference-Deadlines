@@ -6,7 +6,7 @@ read from the conference's **own official site** and published together with the
 Only where an official site cannot be read automatically is a secondary listing used instead, clearly marked as
 unverified (see [Secondary sources](#secondary-sources-fallback-only)).
 
-- Website: <https://abk-sys.github.io/AI-Conference-Deadlines/> (`index.html`, served by GitHub Pages from the repository root)
+- Website: <https://abk-sys.github.io/Conference-Deadlines/> (`index.html`, served by GitHub Pages from the repository root)
 - Data: [`data/conferences.json`](data/conferences.json) · [`data/conferences.csv`](data/conferences.csv)
 - Official-site inventory: [`data/official_sites.json`](data/official_sites.json)
 - Outstanding work: [`data/todos.json`](data/todos.json) and the [TODO](#todo) section below
