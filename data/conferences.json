@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T12:38:22Z",
+  "generated_at": "2026-12-25T12:24:27Z",
   "note": "Deadlines, dates and locations are read from official conference pages; see each record's evidence; records with source 'secondary' come from the third-party listing named in 'secondary' because the official site could not be read. 'rounds' is derived from 'deadlines'. 'rating' and 'keywords' are editorial (config/series.json), not taken from any website.",
   "series": {
     "aaai": {
@@ -640,7 +640,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -712,7 +712,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -800,7 +800,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/DB/sdm.yml"
       },
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -874,7 +874,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/NW/globecom.yml"
       },
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -959,7 +959,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1031,7 +1031,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1107,7 +1107,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1179,7 +1179,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -1254,7 +1254,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/CT/soda.yml"
       },
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1342,7 +1342,7 @@
         "url": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
       },
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1427,7 +1427,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1499,7 +1499,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1617,7 +1617,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -1690,7 +1690,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -1775,7 +1775,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1848,7 +1848,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -1934,7 +1934,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -2026,7 +2026,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2111,7 +2111,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2196,7 +2196,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2268,7 +2268,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2341,7 +2341,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2413,7 +2413,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2498,7 +2498,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -2568,7 +2568,7 @@
         "url": "https://ifac-control.org/conferences/ecc-2027/"
       },
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2640,7 +2640,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -2726,7 +2726,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2812,7 +2812,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -2884,7 +2884,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -2970,7 +2970,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3055,7 +3055,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -3127,7 +3127,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3199,7 +3199,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -3284,7 +3284,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3356,7 +3356,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3428,7 +3428,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -3514,7 +3514,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3599,7 +3599,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3718,7 +3718,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3798,7 +3798,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -3870,7 +3870,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -3941,7 +3941,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4013,7 +4013,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -4085,7 +4085,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 2,
       "keywords": [
@@ -4158,7 +4158,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -4244,7 +4244,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -4316,7 +4316,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 4,
       "keywords": [
@@ -4389,7 +4389,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4481,7 +4481,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4554,7 +4554,7 @@
       ],
       "source": "official",
       "origin": "manual",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
@@ -4620,7 +4620,7 @@
       ],
       "source": "official",
       "origin": "rollover",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4704,7 +4704,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 5,
       "keywords": [
@@ -4789,7 +4789,7 @@
       ],
       "source": "official",
       "origin": "directory",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-25",
       "stale": false,
       "rating": 3,
       "keywords": [
